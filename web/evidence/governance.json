@@ -272,6 +272,38 @@
       }
     ],
     "refreshRestoredOriginal": true,
-    "limitations": "Provider readback was delayed; three case results initially unresolved then reconciled without resubmitting. First unrepaired request returned 502 but independently found its native trace. Live cross-project, actual physical devices, public judge path remain outstanding."
+    "limitations": "Provider readback was delayed; three case results initially unresolved then reconciled without resubmitting. First unrepaired request returned 502 but independently found its native trace. Live cross-project, actual physical devices, public judge path remain outstanding.",
+    "latestPatch": {
+      "deployment": "dpl_6abDB7v2gh5Y7DwG11zjBuXfWzBM",
+      "date": "2026-12-28",
+      "verifiedBeforeRelease": true,
+      "unresolvedAttempt": {
+        "trace": "0e3e1e2e1b3299b8fb183cea0db03443",
+        "nativeMessageCount": 0,
+        "decision": "UNRESOLVED"
+      },
+      "fixedReadback": [
+        {
+          "test": "Revocation v2",
+          "trace": "408e1478566183ec543a656afb02331c",
+          "outcome": "HOLD",
+          "reconciledAutomatically": true
+        },
+        {
+          "test": "Wrong project v3",
+          "trace": "05ea09954ddd014f5fca2ea4fb44b875",
+          "outcome": "HOLD",
+          "reconciledAutomatically": true
+        },
+        {
+          "test": "Relevant separate agent v3",
+          "trace": "092fb54f3c23385935c252220032b2ec",
+          "outcome": "USE_GUIDANCE",
+          "reconciledAutomatically": true
+        }
+      ],
+      "activeVersion": 3,
+      "activeHash": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd"
+    }
   }
 }

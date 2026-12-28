@@ -2,7 +2,7 @@
 
 **Correct once. Carry it forward.** Cotext governs shared guidance for AI annotation workflows. A reviewer promotes a scoped correction; independent logical agents retrieve the current immutable policy, respect exceptions and version revocation, and record the reason for each authorization through Meko Cloud backed by YugabyteDB.
 
-This is a private development preview, not a submitted entry. Native results: 14/14 scoped governance fixtures, zero unsafe applications, four revocation checks, independent checkpoint readback. A simple version-aware rule file matched the accuracy; the benefit is durable cross-agent audit and recovery. In a separate 48-run local-model holdout, fixed rubric 12/16 (3 false approvals), versioned file and Meko's historical verified v2 guidance 13/16 each (0 false approvals). [Methods and limitations](docs/VALIDATION.md). [Continuation](docs/CONTINUATION.md).
+This is a [private development preview](https://cotext-validation-ngkmc6y99-ifem1s-projects.vercel.app/), not a submitted entry. The latest hosted desktop flow has verified approval, version revocation, scope/exception hold, native trace reconciliation and refresh recovery. 15 unit tests pass. Native results: 14/14 scoped governance fixtures, zero unsafe applications, four revocation checks, independent checkpoint readback. A simple version-aware rule file matched the accuracy; the benefit is durable cross-agent audit and recovery. In a separate 48-run local-model holdout, fixed rubric 12/16 (3 false approvals), versioned file and Meko's historical verified v2 guidance 13/16 each (0 false approvals). [Methods and limitations](docs/VALIDATION.md). [Continuation](docs/CONTINUATION.md).
 
 ## Run
 
