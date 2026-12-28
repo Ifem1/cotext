@@ -48,6 +48,7 @@ jobs:
           for i in {1..15}; do curl --fail --silent http://127.0.0.1:8001/ >/dev/null && break; sleep 1; done
           .qa/bin/python test/browser/private-recovery-qa.py
           .qa/bin/python test/browser/v2-private-recovery-qa.py
+          .qa/bin/python test/browser/v3-review-qa.py
       - name: Hosted public judge smoke test (read-only, no paid API)
         if: matrix.browser == 'chromium'
         env:

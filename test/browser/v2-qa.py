@@ -1,7 +1,7 @@
 from playwright.sync_api import sync_playwright
 import json, os, re
 from pathlib import Path
-url=os.environ.get('COTEXT_V2_URL','http://127.0.0.1:8000/v2/')
+url=os.environ.get('COTEXT_V2_URL','http://127.0.0.1:8000/')
 engine=os.environ.get('COTEXT_BROWSER','chromium')
 results=[]
 Path('qa-results/screens').mkdir(parents=True,exist_ok=True)

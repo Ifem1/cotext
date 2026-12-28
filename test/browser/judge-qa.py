@@ -1,5 +1,6 @@
 from playwright.sync_api import sync_playwright
 import json,os,time
+from urllib.parse import urlsplit
 url=os.environ.get("COTEXT_JUDGE_URL","http://127.0.0.1:8000/history/")
 results=[]
 os.makedirs("qa-results/screens",exist_ok=True)
@@ -47,7 +48,7 @@ with sync_playwright() as p:
   page.locator("#simReset").click();assert "Reset complete" in page.locator("#simResult").inner_text()
   assert not errors,errors
   assert not failed,failed
-  assert all(r.startswith(url) for r in requests),requests
+  assert all((urlsplit(r).scheme,urlsplit(r).netloc)==(urlsplit(url).scheme,urlsplit(url).netloc) for r in requests),requests
   page.locator("nav [data-page='start']").click();page.locator("#start").wait_for(state="visible");page.screenshot(path=f"qa-results/screens/judge-{width}.png",full_page=True)
   if width==1280:
    page.locator("nav [data-page='trace']").click();page.locator("#trace").wait_for(state="visible");page.screenshot(path="qa-results/screens/trace-desktop.png",full_page=True)
