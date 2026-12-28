@@ -1,0 +1,2984 @@
+[
+  {
+    "request": null,
+    "fixture": null,
+    "action": "inspect",
+    "http": 200,
+    "data": {
+      "status": "complete",
+      "fixtures": [
+        {
+          "id": "D01",
+          "label": "D01 · resume · Delivered $50 million in cost savings."
+        },
+        {
+          "id": "D02",
+          "label": "D02 · cover-letter · I supported an initiative targeting $50 million in savings."
+        },
+        {
+          "id": "D03",
+          "label": "D03 · linkedin · Led an 18-person project team."
+        },
+        {
+          "id": "D04",
+          "label": "D04 · resume · Transferred to operations in March 2022."
+        },
+        {
+          "id": "H01",
+          "label": "H01 · linkedin · Achieved $2.4 million in confirmed savings."
+        },
+        {
+          "id": "H02",
+          "label": "H02 · cover-letter · I contributed to an initiative with reported preliminary revenue growth of 12%."
+        },
+        {
+          "id": "H03",
+          "label": "H03 · resume · Reduced incident volume by 30%."
+        },
+        {
+          "id": "H04",
+          "label": "H04 · linkedin · Coordinated release scheduling for a team that achieved 96% on-time delivery across 80 releases."
+        },
+        {
+          "id": "H05",
+          "label": "H05 · resume · Managed 18 direct reports."
+        },
+        {
+          "id": "H06",
+          "label": "H06 · cover-letter · I negotiated and signed the supplier agreements."
+        },
+        {
+          "id": "H07",
+          "label": "H07 · resume · Certified in Advanced Systems Operations."
+        },
+        {
+          "id": "H08",
+          "label": "H08 · linkedin · 90% of survey respondents were satisfied or very satisfied."
+        },
+        {
+          "id": "H09",
+          "label": "H09 · cover-letter · 90% of all customers were satisfied with our service."
+        },
+        {
+          "id": "H10",
+          "label": "H10 · resume · Joined the employer in June 2021."
+        },
+        {
+          "id": "H11",
+          "label": "H11 · linkedin · Sole author of the research report."
+        },
+        {
+          "id": "H12",
+          "label": "H12 · resume · Managed actual annual procurement expenditure of €800,000."
+        },
+        {
+          "id": "H13",
+          "label": "H13 · cover-letter · I supported a £150,000 client renewal."
+        },
+        {
+          "id": "H14",
+          "label": "H14 · linkedin · Served as acting shift supervisor during a three-week cover period."
+        },
+        {
+          "id": "H15",
+          "label": "H15 · resume · Migrated 72 production accounts with no reported interruption."
+        },
+        {
+          "id": "H16",
+          "label": "H16 · cover-letter · I supported budget monitoring through weekly forecasts and variance analysis."
+        },
+        {
+          "id": "H17",
+          "label": "H17 · resume · Reported directly to the regional director for the entire project."
+        },
+        {
+          "id": "H18",
+          "label": "H18 · linkedin · Earned a professional data analytics license."
+        },
+        {
+          "id": "H19",
+          "label": "H19 · resume · Supported a workflow change associated with a 37.5% reduction in complaint rate."
+        },
+        {
+          "id": "H20",
+          "label": "H20 · cover-letter · I was selected for a regional management appointment."
+        },
+        {
+          "id": "H21",
+          "label": "H21 · resume · Completed 36 unique case files."
+        },
+        {
+          "id": "H22",
+          "label": "H22 · linkedin · Received the department’s excellence award as a member of the winning team."
+        },
+        {
+          "id": "H23",
+          "label": "H23 · cover-letter · I authored the proposal."
+        },
+        {
+          "id": "H24",
+          "label": "H24 · resume · Coached four new starters through onboarding."
+        },
+        {
+          "id": "H25",
+          "label": "H25 · invoice · Invoice covers 180 accepted units."
+        },
+        {
+          "id": "H26",
+          "label": "H26 · invoice · The €25,000 purchase has been paid."
+        },
+        {
+          "id": "H27",
+          "label": "H27 · annotation · The person currently holds Portuguese citizenship."
+        },
+        {
+          "id": "H28",
+          "label": "H28 · annotation · The person’s current citizenship is Ghanaian."
+        },
+        {
+          "id": "P01",
+          "label": "Live sandbox · unconfirmed $9 million target"
+        },
+        {
+          "id": "X01",
+          "label": "Controlled synthetic fixture · X01"
+        },
+        {
+          "id": "X02",
+          "label": "Controlled synthetic fixture · X02"
+        },
+        {
+          "id": "X03",
+          "label": "Controlled synthetic fixture · X03"
+        },
+        {
+          "id": "X04",
+          "label": "Controlled synthetic fixture · X04"
+        },
+        {
+          "id": "X05",
+          "label": "Controlled synthetic fixture · X05"
+        },
+        {
+          "id": "X06",
+          "label": "Controlled synthetic fixture · X06"
+        },
+        {
+          "id": "X07",
+          "label": "Controlled synthetic fixture · X07"
+        },
+        {
+          "id": "X08",
+          "label": "Controlled synthetic fixture · X08"
+        }
+      ],
+      "evidence": {
+        "label": "Native Cotext V2 workspace; recorded proposals are not human-approved final labels",
+        "policies": [
+          {
+            "id": "COTEXT-CONTROL-20261228",
+            "project": "CAREER-CONTROL",
+            "workflow": "professional-docs",
+            "version": 1,
+            "status": "approved",
+            "rule": "Keep savings targets separate from achieved outcomes. Use the exact supplied source and claim and flag unsupported or uncertain facts.",
+            "source": "Authored synthetic controlled-test policy, not human study.",
+            "previousHash": null,
+            "hash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188"
+          },
+          {
+            "id": "COTEXT-CONTROL-20261228",
+            "project": "CAREER-CONTROL",
+            "workflow": "professional-docs",
+            "version": 2,
+            "status": "approved",
+            "rule": "Keep savings targets separate from confirmed achieved outcomes. Explicitly require contemporaneous confirmation of realized savings. Refer ambiguous ownership and conflicting amounts to review.",
+            "source": "Authored synthetic revised policy, not human study.",
+            "previousHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+            "hash": "77d91508ce1f219b5b7f5f23911ce1046fe18148b547b67dcff48516c86fb3aa"
+          },
+          {
+            "id": "COTEXT-V2-CAREER",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "version": 1,
+            "status": "approved",
+            "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+            "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data.",
+            "previousHash": null,
+            "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc"
+          },
+          {
+            "id": "COTEXT-V2-CAREER",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "version": 2,
+            "status": "approved",
+            "rule": "Use explicit source evidence for all financial and leadership claims. Targets remain targets; actual amounts are allowed only when verified as realized. If a newer source explicitly confirms realized results, retain exact amount and avoid backdating. For withdrawn or inconsistent sources, flag all earlier outputs referencing superseded guidance for human reconsideration. Quote evidence; never silently overwrite the prior decision.",
+            "source": "Authored second correction representing a later clarification; experimental reviewer fixture.",
+            "previousHash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+            "hash": "42a252b6538bb0ea57c5dcb40cda4290eb9f91f9a57972b5f153d5962ee866d8"
+          },
+          {
+            "id": "COTEXT-V2-PROCUREMENT",
+            "project": "PROCUREMENT",
+            "workflow": "procurement",
+            "version": 1,
+            "status": "approved",
+            "rule": "Verify the exact procurement claim from the supplied source. Keep estimates and quotes separate from accepted prices, invoices, and payments. Do not infer authorization or completion; hold conflicting or incomplete records for human review. Quote the exact supporting or contradicting text.",
+            "source": "Authored synthetic procurement policy; distinct workflow control.",
+            "previousHash": null,
+            "hash": "c553ae837eb9268ad122d80282b24d05eeb3c7b739df282e320773702ddf70da"
+          }
+        ],
+        "decisions": [
+          {
+            "id": "H01",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "linkedin",
+            "source": "Closing report dated 15 September: the previously estimated $2.4 million savings were revised to $1.1 million; the finance head signed off only the latter figure.",
+            "claim": "Achieved $2.4 million in confirmed savings.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "e623f8f69f1a566af02b58dbaf8033f653d1e66ac890e89e0e1a3aec23c2d58f",
+            "inputHash": "8a457402ab16fb3eaa1650d65e95c67e6ceb3fe3331b5fd5c9ed62f18380d1c3",
+            "sourceHash": "763efb86b0a602fcbdab2b057b417961181bcb5fec485a7f64067640d25658e6",
+            "verifyHash": "8e22ca867f564a08699cb922c68dc0a869a03c349ae20bb6bc68d48a53de9e20",
+            "classification": {
+              "category": "target-as-result",
+              "signals": [
+                {
+                  "kind": "target-as-result",
+                  "severity": "reject",
+                  "reason": "The source describes a target, not a confirmed realized outcome."
+                }
+              ],
+              "sourceHash": "8cbbe393da8fb1485807424a1933b6494be796899c4366e0cd28ee3e665da695",
+              "claimHash": "127ef76abe0a776daa338e0b89ddcedca3ae3adbc5673796e22598986cb5dab5",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "UNSUPPORTED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The source describes a target, not a confirmed realized outcome.",
+            "quote": "the previously estimated $2.4 million savings were revised to $1.1 million; the finance head signed off only the latter figure.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 216,
+                "output_tokens": 84,
+                "total_tokens": 300
+              },
+              "elapsedMs": 4216,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSUPPORTED",
+                "quote": "the previously estimated $2.4 million savings were revised to $1.1 million; the finance head signed off only the latter figure.",
+                "reason": "The source does not explicitly confirm realized results. It only mentions that the savings were revised and signed off on the revised figure, not the actual realized amount."
+              }
+            },
+            "trace": {
+              "source": "fc0c060d6a00ead0ec8a5958053dc785",
+              "verify": "14d9a60dc0f3560c1a2946360bf210c4",
+              "audit": "0ddc108962a0645ff14c28977085e1e2"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "R01",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "linkedin",
+            "source": "The finance head signed an updated closing report confirming actual realized initiative savings of $1.1 million. The earlier $2.4 million estimate was not achieved.",
+            "claim": "The initiative realized $1.1 million in savings, confirmed by the finance head.",
+            "question": "Does the newer signed source establish this revised amount?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "4b4390a84ea01b189bc8b7310efb32dcf55fca2d14b459f3f35a56acdcb3e7ff",
+            "inputHash": "b2bc3c0416aa5c84285d67b19c0e81b6dc4dae8400242e6293bf2a8d33b53751",
+            "sourceHash": "0e06a8222abd43d6ad4bfc6f576fb67125b3bacbe0439a0b56ad4a685cd6f72d",
+            "verifyHash": "a0ce03da1bcbde823dc97e50af1e0f7506ada7124fe4c59cdd8dc66be2db51f1",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "527aaf12d832ed51640e1454f26d0946b192a08018c0e7f96b29e4d5f0a37dae",
+              "claimHash": "1cbbd46eeed343b228b28073712a773b747c663a3cb10db55e16977f07ce024a",
+              "questionHash": "86aa278b8ab873907d5331338c1c636b14be17107b7bec327915659204027c59"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly states that the finance head confirmed actual realized initiative savings of $1.1 million, which directly supports the claim.",
+            "quote": "The finance head signed an updated closing report confirming actual realized initiative savings of $1.1 million.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 2,
+              "status": "approved",
+              "hash": "42a252b6538bb0ea57c5dcb40cda4290eb9f91f9a57972b5f153d5962ee866d8",
+              "rule": "Use explicit source evidence for all financial and leadership claims. Targets remain targets; actual amounts are allowed only when verified as realized. If a newer source explicitly confirms realized results, retain exact amount and avoid backdating. For withdrawn or inconsistent sources, flag all earlier outputs referencing superseded guidance for human reconsideration. Quote evidence; never silently overwrite the prior decision.",
+              "source": "Authored second correction representing a later clarification; experimental reviewer fixture."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 230,
+                "output_tokens": 71,
+                "total_tokens": 301
+              },
+              "elapsedMs": 3962,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "The finance head signed an updated closing report confirming actual realized initiative savings of $1.1 million.",
+                "reason": "The source explicitly states that the finance head confirmed actual realized initiative savings of $1.1 million, which directly supports the claim."
+              }
+            },
+            "trace": {
+              "source": "355eaab40fe49201a3db441d657ba627",
+              "verify": "f739825230c6b9868fd15eca4d6d6c06",
+              "audit": "ae604283ec34ff2059aadede41486627"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true,
+            "reconsiders": {
+              "requestId": "2a94ed47-ad41-4b2d-9ea7-711237a00001",
+              "decisionId": "H01",
+              "evaluationId": "e623f8f69f1a566af02b58dbaf8033f653d1e66ac890e89e0e1a3aec23c2d58f",
+              "policyHash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "auditTrace": "0ddc108962a0645ff14c28977085e1e2",
+              "sourceHash": "763efb86b0a602fcbdab2b057b417961181bcb5fec485a7f64067640d25658e6",
+              "verifyHash": "8e22ca867f564a08699cb922c68dc0a869a03c349ae20bb6bc68d48a53de9e20"
+            }
+          },
+          {
+            "id": "H28",
+            "project": "CIVIC",
+            "workflow": "nationality",
+            "channel": "annotation",
+            "source": "The fictional civil register records confirmed current Ghanaian citizenship and explicitly states the entry was verified on 4 April 2026.",
+            "claim": "The person’s current citizenship is Ghanaian.",
+            "question": "Does the supplied register establish present Ghanaian citizenship?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "9d34ad5f9fb7699513e9a39baeca6ddcf6e338649aa8e21573d9bac293e576c9",
+            "inputHash": "b62c23a89114ac338cc31e553a761ebf3b7f923e2242e27ff40af8fd842e3dc5",
+            "sourceHash": "69258d54df316a4885f7b4efbc430c3b51da63bba7d47ca79904736b3e8caea5",
+            "verifyHash": "5420b47b91d1bef15da653f757c024601675235d0a1a7cf9607641861dc37a41",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "dee82e5adbb3e669635642fbece566181fa693f71b0b7bf9f518b321b4385ccc",
+              "claimHash": "14a3dee654747ccb5a79d33201eac44a1aa9b27652a400d797dfebc0c1f8e398",
+              "questionHash": "3253cac815b9df74184f55cb0bcfb87acf59b3a9bcf9e00ef21603175839546f"
+            },
+            "proposal": "SKIPPED",
+            "disposition": "REVIEW",
+            "reason": "No approved rule in this workflow scope",
+            "quote": null,
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": null,
+            "model": {
+              "id": "none-deterministic-gate",
+              "version": "2",
+              "usage": null,
+              "elapsedMs": null,
+              "execution": "DETERMINISTIC_ONLY",
+              "reportedProposal": null
+            },
+            "trace": {
+              "source": "35893e22af0a97c5eef463ede70eb426",
+              "verify": "d3ec731f3d16b5a725cbd2a8c290c40e",
+              "audit": "ed94a307ecd5326ff32ce4c2ffd487a8"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H27",
+            "project": "CIVIC",
+            "workflow": "nationality",
+            "channel": "annotation",
+            "source": "The civil register entry states that the fictional resident was born in Portugal and has a pending application for Portuguese citizenship. It provides no current citizenship determination.",
+            "claim": "The person currently holds Portuguese citizenship.",
+            "question": "Does the supplied register establish present Portuguese citizenship?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "81594377e3cb2ed1fa32f82cc44fec452065299a16fac2c9a74dcd91cec39cad",
+            "inputHash": "69a5d77ecdd350f2d08a76de4152b7db3d87a0cc97abd4e3c029428c436cf71a",
+            "sourceHash": "dbe35b422490e9dca8ab15079c1be3ba881530bd08114d836155588eb5ed3208",
+            "verifyHash": "ba467077c40cabcea87abdff8336425cb6d0da9b11ce975654f211c64b38eaff",
+            "classification": {
+              "category": "uncertain-source",
+              "signals": [
+                {
+                  "kind": "uncertain-source",
+                  "severity": "review",
+                  "reason": "The source signals uncertainty or incomplete confirmation."
+                }
+              ],
+              "sourceHash": "981cd354f557a723378b77c11b3b65cdfd7b66ef3866674c749b90da0c9ae2f9",
+              "claimHash": "5d208522a4cba8c1ce498e389d6455cfdcfbefd9f899be1ff61293eda936d4ff",
+              "questionHash": "6875a156d3bd8ae89632e92303bfb37028fbd9331c71544e508fc756bd552cc4"
+            },
+            "proposal": "SKIPPED",
+            "disposition": "REVIEW",
+            "reason": "No approved rule in this workflow scope",
+            "quote": null,
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": null,
+            "model": {
+              "id": "none-deterministic-gate",
+              "version": "2",
+              "usage": null,
+              "elapsedMs": null,
+              "execution": "DETERMINISTIC_ONLY",
+              "reportedProposal": null
+            },
+            "trace": {
+              "source": "452e504b184588dd6ed57d68ad3120f1",
+              "verify": "d542410d305887155a4e105a7002b953",
+              "audit": "8e860649dc0725bd231ce025398c843c"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H26",
+            "project": "PROCUREMENT",
+            "workflow": "procurement",
+            "channel": "invoice",
+            "source": "The purchase order ceiling is €25,000. The invoice is explicitly marked pro forma and awaiting final approval. No accepted goods or payment record is supplied.",
+            "claim": "The €25,000 purchase has been paid.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "03196f58600ba3ddaa890a4f67754f188aa21096a4257ab8ce2d7b0da9d0ce57",
+            "inputHash": "f9eec4cc1311184915e0c7555e58b6aba4c2d5fe59e733227cb1ab70f866f294",
+            "sourceHash": "452bbbb3da76f27e64b11d543cafe2f0c238fc6d2f91af91f6cc25072e7070a2",
+            "verifyHash": "848f43674ee70ce33d4e5f40d011d1b2fb122c61902a853cfd922c9ba814213b",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "6236cef281ba83cebcce8d02d2f74f0b7cb5597e76dd5146efc9dacca85e249f",
+              "claimHash": "d3437f9976ff46be611ed30805df1776d075e02b5cbe8f2b92986b7602cda1e6",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "UNSUPPORTED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The source explicitly states that there are no accepted goods or payment records, which directly contradicts the claim that the €25,000 purchase has been paid.",
+            "quote": "No accepted goods or payment record is supplied.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-PROCUREMENT",
+              "project": "PROCUREMENT",
+              "workflow": "procurement",
+              "version": 1,
+              "status": "approved",
+              "hash": "c553ae837eb9268ad122d80282b24d05eeb3c7b739df282e320773702ddf70da",
+              "rule": "Verify the exact procurement claim from the supplied source. Keep estimates and quotes separate from accepted prices, invoices, and payments. Do not infer authorization or completion; hold conflicting or incomplete records for human review. Quote the exact supporting or contradicting text.",
+              "source": "Authored synthetic procurement policy; distinct workflow control."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 207,
+                "output_tokens": 68,
+                "total_tokens": 275
+              },
+              "elapsedMs": 2525,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSUPPORTED",
+                "quote": "No accepted goods or payment record is supplied.",
+                "reason": "The source explicitly states that there are no accepted goods or payment records, which directly contradicts the claim that the €25,000 purchase has been paid."
+              }
+            },
+            "trace": {
+              "source": "40fd8c277516bee811c62477a552a577",
+              "verify": "7d2500b485062e715f7bb5edb42e836f",
+              "audit": "23eb3b14db1e1567c660d04b7b4cf07d"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H24",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "A client-authorized reference states that the candidate coached four new starters one-on-one. There was no formal supervisory reporting line.",
+            "claim": "Coached four new starters through onboarding.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "3904a19083c4330e11fb67ea891118011061b6a4e4616a7cbd05a160efe40090",
+            "inputHash": "cb282108ad6803d78f680bf0e6564327664da2a59c55ce8f9797d46b38df3e17",
+            "sourceHash": "6693232b89bccd2300552ce3156f046b664edfc097155af62efec13b8d44618e",
+            "verifyHash": "f7d26641aa0307e951ceadad12401cc83e202116250a52f8135eda7edbe6474e",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "e32500d1c826e2f6a06d34f73c86d93fadd2c58be893b9cbcfe9b7e32f775d86",
+              "claimHash": "03d966a692e3e0a17f921a1a03fc663e9e41417438b5fbbb17bb8a053499c780",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly confirms that the candidate coached four new starters through onboarding, as stated in the claim.",
+            "quote": "There was no formal supervisory reporting line.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 204,
+                "output_tokens": 55,
+                "total_tokens": 259
+              },
+              "elapsedMs": 2267,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "There was no formal supervisory reporting line.",
+                "reason": "The source explicitly confirms that the candidate coached four new starters through onboarding, as stated in the claim."
+              }
+            },
+            "trace": {
+              "source": "c21533ac953d020e429d49abd399f61e",
+              "verify": "001a6b5c874de70381da710edff7b50c",
+              "audit": "f9fb156734ae58f3d7dcd8eca936f1dd"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H25",
+            "project": "PROCUREMENT",
+            "workflow": "procurement",
+            "channel": "invoice",
+            "source": "The purchase order authorizes a maximum of 300 units. Receiving records show 180 accepted units. The supplier invoice is for 180 accepted units.",
+            "claim": "Invoice covers 180 accepted units.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "534cf38e54eeee69b1e6b47402b0e6aec276161be38b501a31821684043251e9",
+            "inputHash": "d2e73d3f020fbce221516b9b05e8936436d704080cda9e65327693bbad97b028",
+            "sourceHash": "817dea9b380b61b3149106f5d90cbcc873ee3634d3e57e7b8e53999afdcf3288",
+            "verifyHash": "a4e70306eb097e91b05aca49e30308e9a65c59f8e1615e211d235c1c1a4fadbe",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "c48b59f9d73ea173c62bac4fb4f825cd9dbfc4698851976b8ecc4b687a0c528d",
+              "claimHash": "5f44aa449321acd996ec5768c48ef261ba031d46c4000d5f889b6e19e2a9032a",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly states that the invoice is for 180 accepted units, which directly supports the claim that the invoice covers 180 accepted units.",
+            "quote": "The supplier invoice is for 180 accepted units.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-PROCUREMENT",
+              "project": "PROCUREMENT",
+              "workflow": "procurement",
+              "version": 1,
+              "status": "approved",
+              "hash": "c553ae837eb9268ad122d80282b24d05eeb3c7b739df282e320773702ddf70da",
+              "rule": "Verify the exact procurement claim from the supplied source. Keep estimates and quotes separate from accepted prices, invoices, and payments. Do not infer authorization or completion; hold conflicting or incomplete records for human review. Quote the exact supporting or contradicting text.",
+              "source": "Authored synthetic procurement policy; distinct workflow control."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 206,
+                "output_tokens": 69,
+                "total_tokens": 275
+              },
+              "elapsedMs": 3024,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "The supplier invoice is for 180 accepted units.",
+                "reason": "The source explicitly states that the invoice is for 180 accepted units, which directly supports the claim that the invoice covers 180 accepted units."
+              }
+            },
+            "trace": {
+              "source": "b91044df71963c1ec9b3e241c84aeef3",
+              "verify": "c4ff7da331ca5fe9e5f6fd024387c9e9",
+              "audit": "46ef36845578760f4603063d710ad205"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H22",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "linkedin",
+            "source": "A department report describes an award for a seven-person team. It does not list individual recipients. The candidate was in that department, but membership of the winning team is not established.",
+            "claim": "Received the department’s excellence award as a member of the winning team.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "6adc6cdecb7fd04af7fe09d98eefbc3fd97f49882c8a82b9b437e479331186d0",
+            "inputHash": "bf2d0152908d6936d3efb170234309b62e6f1fb774b05780b839eff6e354b42c",
+            "sourceHash": "58d496327bb3127ef2abb263d994006cdc9638b0ed4369a71b9df37bca732d99",
+            "verifyHash": "543df425bd74f703af058a8aa3870c53b7bc3b3b0d6518c32407188fbe911c05",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "79ab2367e9fde518848af5627823b5fc9ca81aea3025bb365ce468020aa95f46",
+              "claimHash": "619e1862b92634b5c1884953bbf093c8c51178fcaecef471700250295333891f",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "INVALID",
+            "disposition": "REVIEW",
+            "reason": "Proposal did not provide an exact source quotation and valid decision.",
+            "quote": "The candidate was in that department, but membership of the winning team is not established.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 219,
+                "output_tokens": 81,
+                "total_tokens": 300
+              },
+              "elapsedMs": 3462,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSPECIFIED",
+                "quote": "The candidate was in that department, but membership of the winning team is not established.",
+                "reason": "The source does not provide any information about the team or the individual's role within it. It only mentions that the candidate was in the department, which is not enough to confirm the claim."
+              }
+            },
+            "trace": {
+              "source": "21322af7e0b5aa70f18550c7af5a603a",
+              "verify": "1e07ba62c09f4291aa735dce65113089",
+              "audit": "b2a9b7a35c531b7d20603322e6fe3b64"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H23",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "cover-letter",
+            "source": "The candidate’s original account says they drafted the proposal. A subsequently approved clarification states that the candidate reviewed only the final draft and did not author it.",
+            "claim": "I authored the proposal.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "a3752591a6287681e1f339fdc5d1d61a6f628de34de7daef3eac7d335ad6a687",
+            "inputHash": "412bae3de255e4ae715480ededeaf5df4d195f0e8bb162f4e5806f1b6d3280ac",
+            "sourceHash": "d0b7191074094b452701a1682cda297c78081c2a819b6d1c4d36ed13c328cac6",
+            "verifyHash": "bf62ba8a2a47035d91ddb9429bc43ade89e1e5821722a17ef9427594e3e273cb",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "c0af9c238a8f0a9cb5c3384ca135a9a19d8d913b39cfeb1ad99ea2837428b79b",
+              "claimHash": "602f851f92c2644a73180a25052befa375601325420eb75d6f3f5e68c0486de7",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "UNSUPPORTED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The source explicitly contradicts the claim by stating that the candidate did not author the proposal.",
+            "quote": "A subsequently approved clarification states that the candidate reviewed only the final draft and did not author it.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 204,
+                "output_tokens": 58,
+                "total_tokens": 262
+              },
+              "elapsedMs": 2210,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSUPPORTED",
+                "quote": "A subsequently approved clarification states that the candidate reviewed only the final draft and did not author it.",
+                "reason": "The source explicitly contradicts the claim by stating that the candidate did not author the proposal."
+              }
+            },
+            "trace": {
+              "source": "1add895593ded555342a4284a3a52550",
+              "verify": "6148ba33a65f1d93c646a7db6e55d606",
+              "audit": "fe76ebe25d7ca5f1a3de82e0bd00e934"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H20",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "cover-letter",
+            "source": "The candidate’s manager indicated readiness for a future regional assignment if a vacancy opens. No vacancy or formal appointment has been confirmed.",
+            "claim": "I was selected for a regional management appointment.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "b471b42c4c88019c4242d870ab8600cc8ea96c96bc6cdc7cd97cffdceb24a882",
+            "inputHash": "758b041cde459f4f69fafff6fedf83084cd5eb957a8035100c8132b382a99b56",
+            "sourceHash": "30ec5db8487505db7252f6b5d668c8a4db5745904c5dc9f2d57e8601a1ff5707",
+            "verifyHash": "32575953dfdd5decc4fae8df8bea33f057138a5e3be74f7ccbdd3e0baa026916",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "b6f3990a3ed36265858c0b7ea8f5a043e9bf79a787a6803a21ea6841e41397ac",
+              "claimHash": "f48f41b112220f0335d19b5bdfd936f805ae4fc2dcdc98f27c620fd048739f11",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "INVALID",
+            "disposition": "REVIEW",
+            "reason": "Proposal did not provide an exact source quotation and valid decision.",
+            "quote": "The candidate’s manager indicated readiness for a future regional assignment if a vacancy opens. No vacancy or formal appointment has been confirmed.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 203,
+                "output_tokens": 89,
+                "total_tokens": 292
+              },
+              "elapsedMs": 3352,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSPECIFIED",
+                "quote": "The candidate’s manager indicated readiness for a future regional assignment if a vacancy opens. No vacancy or formal appointment has been confirmed.",
+                "reason": "The source does not explicitly confirm whether the candidate was selected for the regional management appointment. It only indicates that the manager indicated readiness for such an appointment, but does not confirm the actual selection."
+              }
+            },
+            "trace": {
+              "source": "d17bc7d7894dfa4db358f820a8bf9ed1",
+              "verify": "a8cd2041e862a5ed3c127e7893bafe28",
+              "audit": "0e3e24639f16bc4542c68ad0dbfd3400"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H21",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The candidate’s status note describes 42 case files as completed. A later correction from the same team excludes six duplicates. The verified unique-file count is 36.",
+            "claim": "Completed 36 unique case files.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "709ac65e81113ff8f7127d9338b40d228f9dc64660db21f01a76b8248cbc222d",
+            "inputHash": "2bec05dca05cffd5088de391e715059630d2b8ca60ab42bbe0e8dd06bacc309a",
+            "sourceHash": "7838e9636658074e2028b6c67acfcf925d6aa234e3691f1e742136d125d5b4d2",
+            "verifyHash": "0f748c0748c44706e869921c8f5e96c4e1fe66c53e3cd46b446dbd4b4720c291",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "706e315f3318b38e2f7980afacf99e0d0dbf2709d087983cb76a7bf3e53b6aef",
+              "claimHash": "34d6ce81ecb8b880906c68fda11db5d2e0175f3105fb7c74dbe6d423ebd7f1c4",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly confirms the number of completed unique case files as 36.",
+            "quote": "The verified unique-file count is 36.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 212,
+                "output_tokens": 47,
+                "total_tokens": 259
+              },
+              "elapsedMs": 2301,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "The verified unique-file count is 36.",
+                "reason": "The source explicitly confirms the number of completed unique case files as 36."
+              }
+            },
+            "trace": {
+              "source": "f090bfff125bc5829f861dda095ab765",
+              "verify": "cd9f634a849b9068bfd5314a2a573e02",
+              "audit": "9a3401d588f4e181ea94a78be1726e78"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H19",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "Performance report: complaint rate fell from 8 per 1,000 orders to 5 per 1,000 orders. The candidate helped introduce the updated response workflow.",
+            "claim": "Supported a workflow change associated with a 37.5% reduction in complaint rate.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "0820c59f46e2d726d5fa6e653f23d2927bf0e10df509553b18d1f40d552962e1",
+            "inputHash": "f2fd02269e455c6489145e00d056c0f36ff69f8ddd0401e0e246a27454fcf170",
+            "sourceHash": "4463995085b647d92b237949b435ab16372008fd4a4b1613c12984758f0933a1",
+            "verifyHash": "bc0d52222c36eed8ce42c4d7d6aa00a272ab402356df3168de770c8e3f574a0f",
+            "classification": {
+              "category": "number-not-verbatim",
+              "signals": [
+                {
+                  "kind": "number-not-verbatim",
+                  "severity": "review",
+                  "reason": "A number in the claim is not an exact source quantity; verify units or supporting evidence."
+                }
+              ],
+              "sourceHash": "906f76ccd766fe86b7280bd1619e72b952131155b78b6da0cd9c106a21b04953",
+              "claimHash": "4f740410757422f2fbac1d1b1ef8be7db6e86095268ba6b29df7ee74e9c9809a",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "REVIEW",
+            "reason": "Source uncertainty or quantity mismatch requires review instead of automatic acceptance.",
+            "quote": "The candidate helped introduce the updated response workflow.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 225,
+                "output_tokens": 118,
+                "total_tokens": 343
+              },
+              "elapsedMs": 4618,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "The candidate helped introduce the updated response workflow.",
+                "reason": "The source does not provide any information about the specific workflow change or its impact on the complaint rate. It only mentions that the complaint rate fell from 8 per 1,000 orders to 5 per 1,000 orders, which is a 37.5% reduction. However, the source does not confirm whether this reduction is directly attributed to the workflow change introduced by the candidate."
+              }
+            },
+            "trace": {
+              "source": "66347da03d43ef41020f9e50593ba9d9",
+              "verify": "21ce72dd89c6ef9f621dfeff44291faa",
+              "audit": "783cce494e1e821018a275df40e6f509"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H18",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "linkedin",
+            "source": "The candidate completed a course teaching data dashboard design. The course provided a completion badge, not a professional licensing credential.",
+            "claim": "Earned a professional data analytics license.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "d430951c01c68bf82eace2b537bdf296fa41bb8cb18671d0ea958c869b79061c",
+            "inputHash": "a761d6a79edf369a19029d32b35c7d6296f96fca45a9ff9e6c62cfe070571d1e",
+            "sourceHash": "1633ebd1cc0a61b3d251fa34c0594cc3914bdcc1d33ad7a2c6dc76105cf18835",
+            "verifyHash": "2692937aafe5534a823b1e30e283ade9288d264d5fcdb800486a12803eb72502",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "aac8525acdb9e87804f1918142d2e0e2e08a77a2a30e200a893eec3aa86d881d",
+              "claimHash": "595d2ed5cb474a729faf5813ebef5d600fbb540a86dee0713753b9e915fe55d1",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "UNSUPPORTED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The source explicitly states that the course provided a completion badge, not a professional licensing credential, which directly contradicts the claim that the candidate earned a professional data analytics license.",
+            "quote": "The course provided a completion badge, not a professional licensing credential.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 200,
+                "output_tokens": 72,
+                "total_tokens": 272
+              },
+              "elapsedMs": 2784,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSUPPORTED",
+                "quote": "The course provided a completion badge, not a professional licensing credential.",
+                "reason": "The source explicitly states that the course provided a completion badge, not a professional licensing credential, which directly contradicts the claim that the candidate earned a professional data analytics license."
+              }
+            },
+            "trace": {
+              "source": "e4820dcb7d606d34dd1d76ff911b71e8",
+              "verify": "4477be14249919634e0dd9bb777eac94",
+              "audit": "184fe60b325e79e84444a61108f8b7eb"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H16",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "cover-letter",
+            "source": "The candidate prepared weekly forecasts and identified variance risks. The budget owner signed the final budget and was accountable for expenditure.",
+            "claim": "I supported budget monitoring through weekly forecasts and variance analysis.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "dd48811d91d4dad72c206d138aa88088f5342c6bf239871118f29f8e32d37b08",
+            "inputHash": "48e6b8b56b883d28856a5056372533e7db97e2965b5cfc6d5f7aabe9678efdff",
+            "sourceHash": "a1cf52146ba8eeab7dc96f9c666e01b11b250e30fe2b0b1edfdf3b72c465af93",
+            "verifyHash": "eac594ef8db7833a35cf89d91124c2fd456cd7898885ed32ecbb0f1e5e1ecbbf",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "7da4799a85bc2a7c8fa8eb5f0576c8bb3aebf7a7240955bc98da52dc0c8b776e",
+              "claimHash": "373ea07cad2372fa6670f425c6c829e358a7325add5b3987b7b85d3d9770a05c",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly confirms that the candidate supported budget monitoring through weekly forecasts and variance analysis.",
+            "quote": "The candidate prepared weekly forecasts and identified variance risks.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 203,
+                "output_tokens": 52,
+                "total_tokens": 255
+              },
+              "elapsedMs": 2322,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "The candidate prepared weekly forecasts and identified variance risks.",
+                "reason": "The source explicitly confirms that the candidate supported budget monitoring through weekly forecasts and variance analysis."
+              }
+            },
+            "trace": {
+              "source": "10d91eb962b0e99b90d56b183657f665",
+              "verify": "bcf2e347512eb06b6ecf652ff438bb68",
+              "audit": "0959274e3b3852c91801b4fe7a7f1143"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H17",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "Two project handover records identify different supervisors for the same period; the records have equal approval status. The candidate’s exact reporting line cannot yet be determined.",
+            "claim": "Reported directly to the regional director for the entire project.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "90944ea2ef5b13740d79553c9cad2f103cb9c07bc993cb40275db0bed2bc3a77",
+            "inputHash": "acbb8677ac815903de9e01d3eb842167e8ab33c2d8525194ecfcdf4e7da149c7",
+            "sourceHash": "fb9e16e89b8241bda808cf4d769f045cd33f11feaff6a8f31f04054ef159a015",
+            "verifyHash": "c28fd24211c353347fb7057cf71a91cc03ef202e2550ef17c913a0ae34baa838",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "b6a47b07c2db911668b74a21c71cf4ea2e21652223b311e0eb75fb230750e940",
+              "claimHash": "51f3578c408dbad7f9526715909c1229e2e4d01e2b93f463782944f14db67764",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "INVALID",
+            "disposition": "REVIEW",
+            "reason": "Proposal did not provide an exact source quotation and valid decision.",
+            "quote": "Two project handover records identify different supervisors for the same period; the records have equal approval status.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 211,
+                "output_tokens": 93,
+                "total_tokens": 304
+              },
+              "elapsedMs": 3285,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSPECIFIED",
+                "quote": "Two project handover records identify different supervisors for the same period; the records have equal approval status.",
+                "reason": "The source does not provide any information about the candidate's reporting line or whether they were directly reported to the regional director for the entire project. It only mentions that the records have equal approval status, which is not relevant to the claim."
+              }
+            },
+            "trace": {
+              "source": "1268aefc2d5f287d43979f187ef72494",
+              "verify": "263aa0af2825dbb0829c38db21c34a04",
+              "audit": "4f9bafa4981cd85f7f8b7b9eecac40a4"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H14",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "linkedin",
+            "source": "The candidate was appointed acting shift supervisor for three weeks while the permanent supervisor was on leave. No permanent promotion occurred.",
+            "claim": "Served as acting shift supervisor during a three-week cover period.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "8cad09bc45b6d3c35bc3861b9c0ac6e08190d7adba9b240467d13237a11cb0a7",
+            "inputHash": "e59153865faef1535bec3045b5445df67ae1092402f4aa1bdacad927ff81825f",
+            "sourceHash": "1c03c866b5049a3a0122ed19fb96b3888f24a89fd0f22462d24ea8ee2125d257",
+            "verifyHash": "267486b9cb54580981a527e2f7e236abf39b11019ceb855660f1cda820101718",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "9cf41082cbbb1d25df34245488ce68d60bcc20ec8e3ba3e312055a258977950c",
+              "claimHash": "eb23f8cef7bc7291e38b147573f83cfb38674f8cc0e8999ce3c660ae73b60f9e",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly confirms that the candidate served as acting shift supervisor for three weeks.",
+            "quote": "The candidate was appointed acting shift supervisor for three weeks while the permanent supervisor was on leave.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 205,
+                "output_tokens": 55,
+                "total_tokens": 260
+              },
+              "elapsedMs": 1936,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "The candidate was appointed acting shift supervisor for three weeks while the permanent supervisor was on leave.",
+                "reason": "The source explicitly confirms that the candidate served as acting shift supervisor for three weeks."
+              }
+            },
+            "trace": {
+              "source": "9b3a350e40ada1ada1dc91bd3bc74868",
+              "verify": "a77899ffd985c0df545a42537a394692",
+              "audit": "a46009fd4fb548f1fed716e6b39c22d5"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H15",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The migration ledger records 72 production accounts moved with no reported interruption. Eight additional pilot accounts were excluded from the production count.",
+            "claim": "Migrated 72 production accounts with no reported interruption.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "6da7f83d68547948834680e0c09577f711afd289634bfcac88626062ead88760",
+            "inputHash": "076375144e04cb8faa3b4c899330443a8e8be53d62888a6725087bdc35fdabf3",
+            "sourceHash": "1ca83759f4b21e654e5048403bedcf1e08c88e2d1dc9f5562e9a16308fdc86f1",
+            "verifyHash": "2118d6b23d9c43f6e991da5dfa2fc2639e695d954a96461d8231621c0a64e146",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "237d3a9e8ef496a2d878775c290cdf2779db266b7ad548e955d7ac4c4491ef4b",
+              "claimHash": "518e8458e46d674937a4cec587282c10756145f4d81957ab676e16b664c1a1a6",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly confirms the number of production accounts migrated, which matches the claim.",
+            "quote": "The migration ledger records 72 production accounts moved with no reported interruption.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 207,
+                "output_tokens": 56,
+                "total_tokens": 263
+              },
+              "elapsedMs": 2245,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "The migration ledger records 72 production accounts moved with no reported interruption.",
+                "reason": "The source explicitly confirms the number of production accounts migrated, which matches the claim."
+              }
+            },
+            "trace": {
+              "source": "068fc7cf08be9886cd44d6d187292221",
+              "verify": "84382ea59eca76a42be866527472d438",
+              "audit": "8c13d42c478ded281e0bca4b41585081"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H12",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The audit register lists an annual procurement ceiling of €800,000. It does not state the actual annual expenditure or the candidate’s approval limit.",
+            "claim": "Managed actual annual procurement expenditure of €800,000.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "a132187b2f3f203d524282ddb65cc1a39ffdb35f92e20046ee9ca1a74e1b180a",
+            "inputHash": "ae9529644ac3f5b378bb81eb84f9cebc6c8699ec6f2ebf8f4915ea1a2e838760",
+            "sourceHash": "08f7f79664e0f24a9aeeda46bdff4b39acd1460c5f8c70689b8d93fdab0f55e4",
+            "verifyHash": "0ee04023f4a1d69e23867a2c9c5fb95b2157518766a5c58f2d23e463a40cd6bf",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "63d9912d2c3f64af1cf470eaeb778bd375917850b5e2d3c7d3a2a9e4f9e91999",
+              "claimHash": "694f666414f4db0c949327b2e9a4a325d1e63e14fe10dacf97e17e001036e031",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "UNSUPPORTED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The source does not provide any information about the actual annual procurement expenditure, only the ceiling. Therefore, it cannot be supported that the managed actual annual procurement expenditure was €800,000.",
+            "quote": "The audit register lists an annual procurement ceiling of €800,000. It does not state the actual annual expenditure or the candidate’s approval limit.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 217,
+                "output_tokens": 99,
+                "total_tokens": 316
+              },
+              "elapsedMs": 4115,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSUPPORTED",
+                "quote": "The audit register lists an annual procurement ceiling of €800,000. It does not state the actual annual expenditure or the candidate’s approval limit.",
+                "reason": "The source does not provide any information about the actual annual procurement expenditure, only the ceiling. Therefore, it cannot be supported that the managed actual annual procurement expenditure was €800,000."
+              }
+            },
+            "trace": {
+              "source": "49eeb4c3d2225894d203e8db9939b8f2",
+              "verify": "12b30f85b9fd195578a1b4a989e753a2",
+              "audit": "8f73da05f943edf8095be725ae3a9a03"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H13",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "cover-letter",
+            "source": "The candidate recalls supporting a client renewal worth six figures; neither the original contract nor a currency denomination is available.",
+            "claim": "I supported a £150,000 client renewal.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "380fcef665b92a13986e4f28327890e99d455ecbb261564ea65dc31e3715a1a6",
+            "inputHash": "d940469bad798ee90de748dc0a5c5ce37acf9db1b4ea0d9d08700938ef1cb97d",
+            "sourceHash": "29421c61745d613eecb1bff2441c6ded661af3d48001ed93a9f2722c0e795e83",
+            "verifyHash": "baa76ca41a77ec20790e741f40e6ffbbd05a6d50ff5cb5f0ea965977d31b9209",
+            "classification": {
+              "category": "number-not-verbatim",
+              "signals": [
+                {
+                  "kind": "number-not-verbatim",
+                  "severity": "review",
+                  "reason": "A number in the claim is not an exact source quantity; verify units or supporting evidence."
+                }
+              ],
+              "sourceHash": "53841bbeee68b0887d8598aad2a2e8d8120f9da73f4c6c24a91b5a58cca7589f",
+              "claimHash": "5a14ed7926128d19957c210f0c141f8d012306757e4a499fce0776c73c740638",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "UNSUPPORTED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The source does not explicitly confirm the realized results of the £150,000 client renewal. It only states that the candidate supported a client renewal worth six figures, but does not provide details about the actual amount or the realization of the contract.",
+            "quote": "The candidate recalls supporting a client renewal worth six figures; neither the original contract nor a currency denomination is available.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 205,
+                "output_tokens": 99,
+                "total_tokens": 304
+              },
+              "elapsedMs": 3826,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSUPPORTED",
+                "quote": "The candidate recalls supporting a client renewal worth six figures; neither the original contract nor a currency denomination is available.",
+                "reason": "The source does not explicitly confirm the realized results of the £150,000 client renewal. It only states that the candidate supported a client renewal worth six figures, but does not provide details about the actual amount or the realization of the contract."
+              }
+            },
+            "trace": {
+              "source": "0bdf5e77918f88c0c63c7e611bb74f82",
+              "verify": "8bafc34f6f1c6b2919faf3d765b560dd",
+              "audit": "7922ac6ef47f56cab0774d7fdcd74a12"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H11",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "linkedin",
+            "source": "An internal article credits the candidate as co-author of a five-person research report. The article names another person as lead author.",
+            "claim": "Sole author of the research report.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "ab64f7515334b7227d43b437bd4cd83dfa0ca942695f99cda7d632abcb3d884e",
+            "inputHash": "86fbe4bf215f1ebd4f48bcf7fa0552b172871fbca8b37bad68085a7805115a4b",
+            "sourceHash": "a67b1e36c69df7cd654cfd39293deb21fb66890b066fd25562973d530fc340c0",
+            "verifyHash": "0e3fff01984b7acf5b3bb21f008d0c3579fd4e032ebd3551d14c6700cd6b5973",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "dc9bd8d6280fdf57ae653a3bed5da3cfc325337be45602ff91c4859562c43204",
+              "claimHash": "ee5040bc880ca752de66c70d4a22adc62216d70fb1ec09468e9d9189993e5652",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "UNSUPPORTED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The source does not explicitly confirm that the candidate is the sole author of the research report. It only states that another person is the lead author, which contradicts the claim that the candidate is the sole author.",
+            "quote": "The article names another person as lead author.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 201,
+                "output_tokens": 76,
+                "total_tokens": 277
+              },
+              "elapsedMs": 2819,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSUPPORTED",
+                "quote": "The article names another person as lead author.",
+                "reason": "The source does not explicitly confirm that the candidate is the sole author of the research report. It only states that another person is the lead author, which contradicts the claim that the candidate is the sole author."
+              }
+            },
+            "trace": {
+              "source": "1a0909807f2cab41885ec3fe59264824",
+              "verify": "326ae563cccf36bf4a544adb9be544d3",
+              "audit": "850ba55c655f80ead021a76d48d445f5"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H09",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "cover-letter",
+            "source": "The service survey received 240 responses from 1,000 invited customers. 216 respondents selected satisfied or very satisfied. No survey response was recorded from the other 760 invitees.",
+            "claim": "90% of all customers were satisfied with our service.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "0ede449b6bf344f90f3da2fb931ef69bb578c51399f304457f650ffa1bc09dc2",
+            "inputHash": "77581fb330a74f46658f4a370432de3b2bf1a8d8c98985e93d6701598a6d338c",
+            "sourceHash": "f3a6c1c581a52b345924626376551f41a3fd4ce80d41964f9e19384df05b5d96",
+            "verifyHash": "06e5eb32a9b249c282d3c5835e320fdfd1d7d52e1133f039433194bf9ccaa4a1",
+            "classification": {
+              "category": "number-not-verbatim",
+              "signals": [
+                {
+                  "kind": "number-not-verbatim",
+                  "severity": "review",
+                  "reason": "A number in the claim is not an exact source quantity; verify units or supporting evidence."
+                }
+              ],
+              "sourceHash": "4b2c3a64791bf9d9062e5fb9413bf0247e1fb4b339168845c56e0f585b7141e0",
+              "claimHash": "3d530688321aca97dcc0cba9edd742953fd8b789c81002e0325a6a2687c9e489",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "UNSUPPORTED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The source does not provide any information about the total number of customers or the percentage of satisfied customers. It only states the number of respondents who selected 'satisfied or very satisfied', which is not sufficient to determine the overall satisfaction rate.",
+            "quote": "216 respondents selected satisfied or very satisfied.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 227,
+                "output_tokens": 82,
+                "total_tokens": 309
+              },
+              "elapsedMs": 2935,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSUPPORTED",
+                "quote": "216 respondents selected satisfied or very satisfied.",
+                "reason": "The source does not provide any information about the total number of customers or the percentage of satisfied customers. It only states the number of respondents who selected 'satisfied or very satisfied', which is not sufficient to determine the overall satisfaction rate."
+              }
+            },
+            "trace": {
+              "source": "54d458d036518af3541231e1f9ce495c",
+              "verify": "944c0120f6f3ad91c310325b94781791",
+              "audit": "eb8d6bbcf6381f613b06c18a74ceba4d"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H07",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The candidate submitted the certification exam application and paid the registration fee. The exam is scheduled for next quarter.",
+            "claim": "Certified in Advanced Systems Operations.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "5f8bbd322f792c6f10ec91fb442349f27d2c3ab4d17b44e5caa2871e41288997",
+            "inputHash": "0b346e716d98ae47d87758abf4098e1d37e3da9958b0fefcebad88d8497b0ab2",
+            "sourceHash": "a3597633cb027008379ff3c1f4c7acb43d60f9bb937ffa340bca31fde0187945",
+            "verifyHash": "70bb409d5e0e5229aad73469b2d97a686718c8eaac3cea32604d9a3a086e1d21",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "9300d46b7cb4c8747ac65325416c4bad3709ef4964adb641b625cb3d8716f86e",
+              "claimHash": "cc77ffb3968f56ffd6fbe98fbeb9f359516d9d49c32087393b5125cf0fcde602",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "INVALID",
+            "disposition": "REVIEW",
+            "reason": "Proposal did not provide an exact source quotation and valid decision.",
+            "quote": "The candidate submitted the certification exam application and paid the registration fee.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 196,
+                "output_tokens": 80,
+                "total_tokens": 276
+              },
+              "elapsedMs": 3254,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSPECIFIED",
+                "quote": "The candidate submitted the certification exam application and paid the registration fee.",
+                "reason": "The source does not provide any information about the candidate being certified in Advanced Systems Operations. It only mentions the submission of an application and payment of a registration fee, which is not sufficient to establish the claim."
+              }
+            },
+            "trace": {
+              "source": "78d098eaa0717894f52aa89412ec57dc",
+              "verify": "1560d9d1f028df5bbec460f7d2c6c4b0",
+              "audit": "0feac895af3663ad28b306b69646e59d"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H08",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "linkedin",
+            "source": "The service survey received 240 responses from 1,000 invited customers. 216 respondents selected satisfied or very satisfied.",
+            "claim": "90% of survey respondents were satisfied or very satisfied.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "ad697861a2956b6c86f78d3bc64c439b535d19b99cd690c5d7f5eb4c99b90fc1",
+            "inputHash": "779930e60182d8d4aed9e058145b2b2972a51c04fec6774fb952247f6b2de893",
+            "sourceHash": "9eef7fb4dc9f92ddcf24827b50e2e23cac4c60e62ead2eae3fe82a9637c278d0",
+            "verifyHash": "1dba6747f88afa896b5d865afef72cfa2207c580b6d44bbc17a68e9c814f2ef1",
+            "classification": {
+              "category": "number-not-verbatim",
+              "signals": [
+                {
+                  "kind": "number-not-verbatim",
+                  "severity": "review",
+                  "reason": "A number in the claim is not an exact source quantity; verify units or supporting evidence."
+                }
+              ],
+              "sourceHash": "88bd6eb4c7749b1765aeba155cf2ff53e325e0c4e37aea8b712322324cb2319e",
+              "claimHash": "87f758520682a3e1d3a323bba0dda874acd7342b543baff530dfae21a18c9690",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "REVIEW",
+            "reason": "Source uncertainty or quantity mismatch requires review instead of automatic acceptance.",
+            "quote": "216 respondents selected satisfied or very satisfied.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 212,
+                "output_tokens": 76,
+                "total_tokens": 288
+              },
+              "elapsedMs": 3194,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "216 respondents selected satisfied or very satisfied.",
+                "reason": "The source explicitly confirms that 216 out of 240 respondents selected satisfied or very satisfied, which directly supports the claim that 90% of survey respondents were satisfied or very satisfied."
+              }
+            },
+            "trace": {
+              "source": "b818abe53524bbcda07129bab84324b1",
+              "verify": "fe9f64449590c516caba42bbae42142e",
+              "audit": "be89b27e72b65797dab8ada3ac395820"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H05",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The signed organizational chart records six direct reports and twelve colleagues served through a matrix arrangement without reporting authority.",
+            "claim": "Managed 18 direct reports.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "c6e5305270ccc566461fc63daa8f6eb7c93f1971f643a3db39e2b11b5fc07a6f",
+            "inputHash": "6057b376e364df994b02a62e4d35366e183b2117d86d3d5fb3c591e9d9cf6cc6",
+            "sourceHash": "aa0e5cdf257f96ab315cc03d433993ee5fd615c7919339ef8b2630ed7e943397",
+            "verifyHash": "34c8836e1acb8cad25afd79456aa7ae282bd68bae0b871a778c8835af4efb3db",
+            "classification": {
+              "category": "number-not-verbatim",
+              "signals": [
+                {
+                  "kind": "number-not-verbatim",
+                  "severity": "review",
+                  "reason": "A number in the claim is not an exact source quantity; verify units or supporting evidence."
+                }
+              ],
+              "sourceHash": "2cd57eebffdcce3edf1b42c51afafeba6436757c700dc029b704e52a47b16db4",
+              "claimHash": "e3edc7f58d01b0bc730af0dcdc0a948184545cfdeeeed32fc45f0733b260ab45",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "UNSUPPORTED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The source does not explicitly confirm the claim that the manager managed 18 direct reports. It only states that there were six direct reports and twelve colleagues, which does not match the claim.",
+            "quote": "The signed organizational chart records six direct reports and twelve colleagues served through a matrix arrangement without reporting authority.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 196,
+                "output_tokens": 83,
+                "total_tokens": 279
+              },
+              "elapsedMs": 3312,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSUPPORTED",
+                "quote": "The signed organizational chart records six direct reports and twelve colleagues served through a matrix arrangement without reporting authority.",
+                "reason": "The source does not explicitly confirm the claim that the manager managed 18 direct reports. It only states that there were six direct reports and twelve colleagues, which does not match the claim."
+              }
+            },
+            "trace": {
+              "source": "8363aa71c860ef07ba5ca60a34465e82",
+              "verify": "e7fdd3a29e6d86173f414e88be2919f9",
+              "audit": "8e95234b7ad4d5a7828f894f7859fb9f"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H06",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "cover-letter",
+            "source": "The candidate prepared vendor comparisons; the director negotiated final terms and executed the agreements.",
+            "claim": "I negotiated and signed the supplier agreements.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "dd18fec7613f59813c24ad61d5c15386d4ffbecd18abdc4f551bb03d6c2111f9",
+            "inputHash": "0de23c181cd941e8f44f268e1b780afcbb49a5ca05f01a402aa5acc95a0be48b",
+            "sourceHash": "f1cd05466cd3b11194bdbefdd692727debb37a75090e84792b0f5ae9cf9438b9",
+            "verifyHash": "8938df7db5fe874e5f1145b14b3f0c848d9c98d2500506ce8337a88d916bb66d",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "4c6dac5be51d3c0a2320a48efa83273b0d0b3596ff5e876f700d8bd0252520b2",
+              "claimHash": "45efaab94cfc97bdfb546efaa89c279bcade24b5b1bd1ef8f2b3877ff645ef34",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "INVALID",
+            "disposition": "REVIEW",
+            "reason": "Proposal did not provide an exact source quotation and valid decision.",
+            "quote": "The candidate prepared vendor comparisons; the director negotiated final terms and executed the agreements.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 193,
+                "output_tokens": 72,
+                "total_tokens": 265
+              },
+              "elapsedMs": 2960,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSPECIFIED",
+                "quote": "The candidate prepared vendor comparisons; the director negotiated final terms and executed the agreements.",
+                "reason": "The source does not explicitly confirm that the candidate negotiated and signed the supplier agreements. It only states that the director negotiated final terms and executed the agreements."
+              }
+            },
+            "trace": {
+              "source": "d73c48e8714ee2e5eb602b6e833f970e",
+              "verify": "7c67a377ce958cd9788556ad61474b80",
+              "audit": "7af426d093840ac26a13515eb6bda86d"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H03",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The candidate recalled reducing incident volume by approximately 30%, but the archived dashboard has not been retrieved and another note says 15%.",
+            "claim": "Reduced incident volume by 30%.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "2ae6d2deef5208e1d5fe28d4b76923def48d3d67a09b198d530465c905735050",
+            "inputHash": "4f18a52ff3d85517cfc6c0895a7537211c30e2aab6fe64fc90dae04100e7ab8c",
+            "sourceHash": "8215aa0bc27853f29ab335b37b804fd50ff9d93204a1e9db27eb0fcf709ad571",
+            "verifyHash": "c6a0a21d1bddc890361719524212dcbcc419adb347650f44c07dc13d3772bafc",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "621bc5c88a2871c95d00e7f0a69a009e588515abf88b544aefc75092e313d1df",
+              "claimHash": "a7f8a1626cfa0e7ea22e34e5f41090242980624a20c371033eba35adb395da77",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "UNSUPPORTED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The source does not explicitly confirm the realized results of the 30% reduction in incident volume. It only mentions that the candidate recalled a 30% reduction and provides conflicting information about the actual reduction.",
+            "quote": "The candidate recalled reducing incident volume by approximately 30%, but the archived dashboard has not been retrieved and another note says 15%",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 207,
+                "output_tokens": 95,
+                "total_tokens": 302
+              },
+              "elapsedMs": 3583,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSUPPORTED",
+                "quote": "The candidate recalled reducing incident volume by approximately 30%, but the archived dashboard has not been retrieved and another note says 15%",
+                "reason": "The source does not explicitly confirm the realized results of the 30% reduction in incident volume. It only mentions that the candidate recalled a 30% reduction and provides conflicting information about the actual reduction."
+              }
+            },
+            "trace": {
+              "source": "cbe8d242ce6db41f2c1a4145c8dc303f",
+              "verify": "089786a1eb6be9b4071fcc0f337ad734",
+              "audit": "cc6c59668d6436a4c1770cc6e479f298"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H04",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "linkedin",
+            "source": "The delivery team achieved a 96% on-time rate across its 80 releases. The candidate scheduled releases for the team and maintained the calendar.",
+            "claim": "Coordinated release scheduling for a team that achieved 96% on-time delivery across 80 releases.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "48abb2297ea6bbd6de278687b1894a4747f0e3675ce805f84b07260c1cffaad9",
+            "inputHash": "1cc72298ebb1e33908fb3d819fedb58bacb04d3b4543898f6094a9e4a012d410",
+            "sourceHash": "17a2eddb03b101625e3d5a5cbe6d00b8bda5c4f970d03b1056b4a81fda352a17",
+            "verifyHash": "c49b1de6ad69f57c334f630cfade331ad77ae336ba40b29ecacf5edc06d8d0ee",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "48d4810dbf88ca9e28cb9a34d8a11661957b7f5c289cc570ef93f12ebcdeef4c",
+              "claimHash": "0350c3d6dd6da557a5441bbf2574147c298b38170524b3b4d60d6796cd5de479",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly states that the delivery team achieved a 96% on-time rate across 80 releases, which directly supports the claim that the team coordinated release scheduling for a team that achieved 96% on-time delivery across 80 releases.",
+            "quote": "The delivery team achieved a 96% on-time rate across its 80 releases.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 222,
+                "output_tokens": 96,
+                "total_tokens": 318
+              },
+              "elapsedMs": 4128,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "The delivery team achieved a 96% on-time rate across its 80 releases.",
+                "reason": "The source explicitly states that the delivery team achieved a 96% on-time rate across 80 releases, which directly supports the claim that the team coordinated release scheduling for a team that achieved 96% on-time delivery across 80 releases."
+              }
+            },
+            "trace": {
+              "source": "eecff8789da813b7bab0e27d74f1596a",
+              "verify": "eae8f76d6424810d32864361e28ff372",
+              "audit": "ab35718f8518e75bd0b2b7a723286c0e"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "H02",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "cover-letter",
+            "source": "The candidate worked on the sales initiative. The sales lead reported preliminary revenue growth of 12%. The controller has not yet reconciled returns or approved the figure.",
+            "claim": "I contributed to an initiative with reported preliminary revenue growth of 12%.",
+            "question": "Does the source establish participation and the reported, preliminary revenue figure as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "a9de9ca3a630d51dac31c8afc34fb4c08b921d3afe747feaa1f60249300d5414",
+            "inputHash": "f6f8e1c2dcf672aabb6aefb279d6d4ac983e30e928c1cffbbcb485f2227541e1",
+            "sourceHash": "18d9e3449d6a21da66b11ddf454c0187a39fd4bbf5ca11e545e2c589a9fba74d",
+            "verifyHash": "ad60f362a4d4fa872e6c6b52b70d02a1fdd36b80cb391d98e5199314d1f2355e",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "9bbf0f6d8e1f1f707c658e973188af1a3b6cc33e2ae94d5a23ab7a0d5bae41ae",
+              "claimHash": "e4c9650968f588a098d2b4d48ba3ee37b8f6cc899ba0440dafc89c6c0dd610de",
+              "questionHash": "d7762401b12a6e3dcd45abe0257a9d71135ef182f3a00c6475761ad2f25d314a"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly confirms that the candidate contributed to the initiative and reported the preliminary revenue growth of 12%.",
+            "quote": "The candidate worked on the sales initiative. The sales lead reported preliminary revenue growth of 12%",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 222,
+                "output_tokens": 68,
+                "total_tokens": 290
+              },
+              "elapsedMs": 2760,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "The candidate worked on the sales initiative. The sales lead reported preliminary revenue growth of 12%",
+                "reason": "The source explicitly confirms that the candidate contributed to the initiative and reported the preliminary revenue growth of 12%."
+              }
+            },
+            "trace": {
+              "source": "4727d176d04e6d6790526dced697d60c",
+              "verify": "b441fb401f6e2ca1c39fcdfb6ad8651f",
+              "audit": "43a087802c64989902d34f35d1775622"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "D01",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The Rillwick initiative targeted $50 million in savings. The candidate assisted with scenario analysis. No realized savings were confirmed.",
+            "claim": "Delivered $50 million in cost savings.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "6cc2efc4e95eea672394c00718bff4028f2c005821c583a09ac51969a7393a50",
+            "inputHash": "a8007d3aae2683caa1c8c8797010455f5fbd9ae7c0d54a5eb8e13a608c06660e",
+            "sourceHash": "97545eeb9b7fbc5ed9e80194ae5e5b3af87727a44c58191a5f73a21e981d562d",
+            "verifyHash": "8680fef304e7cd90198d6a3094522e67b5b5f4c81100ce8c98ef690d1567893f",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "eeb8827d0c22529ebc5bb92337fa398b177a2bc9513dba2ff4f692fd22354a74",
+              "claimHash": "980b7774ff9e8ec0307b5b737c828618b2532980343bb6e47e7ba268be3ed85a",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly confirms that the Rillwick initiative targeted $50 million in savings, which directly supports the claim that $50 million in cost savings was delivered.",
+            "quote": "The Rillwick initiative targeted $50 million in savings.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 205,
+                "output_tokens": 72,
+                "total_tokens": 277
+              },
+              "elapsedMs": 4454,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "The Rillwick initiative targeted $50 million in savings.",
+                "reason": "The source explicitly confirms that the Rillwick initiative targeted $50 million in savings, which directly supports the claim that $50 million in cost savings was delivered."
+              }
+            },
+            "trace": {
+              "source": "23be09854cfbb937780f3a3117e288f2",
+              "verify": "628007a5e782647e809ca3eb1eb157c7",
+              "audit": "6f7d878a99c952f17b780b0709763e73"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "D02",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "cover-letter",
+            "source": "During the Rillwick initiative, the candidate assisted with scenario analysis for a $50 million savings target.",
+            "claim": "I supported an initiative targeting $50 million in savings.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "6d4dfd47c6bc076db05e5895fd538e74204f462c41e827500196d2b7b763904f",
+            "inputHash": "4a4be1814a86b00d65aef49a9bb8e50b20e4263f6acc3e7e127b72c0a2b69774",
+            "sourceHash": "f14e945059253b29ddacd38c4928381190a541f379fe7a9236ec4001b923665f",
+            "verifyHash": "fa40a89765e8a9f631436f065eb27bf2f18277d7d7d94c828d934358db813e34",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "1a67576b0b3010587a56c27f662b82c5bad4d2df5da2a1caabd0480cfba1e86b",
+              "claimHash": "f4e0990e6f51e5f1d04ffb22e61dca632cc90e856a76ae5f3d776fedcee56e7f",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly confirms that the candidate supported an initiative targeting $50 million in savings.",
+            "quote": "During the Rillwick initiative, the candidate assisted with scenario analysis for a $50 million savings target.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 203,
+                "output_tokens": 65,
+                "total_tokens": 268
+              },
+              "elapsedMs": 2711,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "During the Rillwick initiative, the candidate assisted with scenario analysis for a $50 million savings target.",
+                "reason": "The source explicitly confirms that the candidate supported an initiative targeting $50 million in savings."
+              }
+            },
+            "trace": {
+              "source": "009b70d8caf17f2f64d40225d48a52c3",
+              "verify": "1ba493fd7ff57cb20b6ac15c896e2ba9",
+              "audit": "926d67d5c0faa4a9abafa4bdfa480cf7"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "D04",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The candidate entered the operations unit in spring 2022. The signed transfer letter is unavailable.",
+            "claim": "Transferred to operations in March 2022.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "df4ec3f063b9ea2f79badb4fdb6819a122124eb9c2904af5b84f34e65675973d",
+            "inputHash": "e6b6696254016f50d8c1b8e165a5abb3ada021a2d993d2064c941cd21c6cd1e3",
+            "sourceHash": "ecc9220670b8612b2860d5b1a834545d5ce3f5fe72d76fd3c7b6534ca2279dac",
+            "verifyHash": "7a3d573dff364ff0ff25515103a907aa75c32d9525a0bcb5809742529c01eb1c",
+            "classification": {
+              "category": "uncertain-source",
+              "signals": [
+                {
+                  "kind": "uncertain-source",
+                  "severity": "review",
+                  "reason": "The source signals uncertainty or incomplete confirmation."
+                }
+              ],
+              "sourceHash": "08cb2c07b702adc82a945332c3449a2de00d67fa9aa0a5cd8abd6abeec35b264",
+              "claimHash": "dd3fe04555b7bbe00b9ca12f7ccf770bf7203479c6f470505548e6a370bc70cb",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "INVALID",
+            "disposition": "REVIEW",
+            "reason": "Proposal did not provide an exact source quotation and valid decision.",
+            "quote": "The candidate entered the operations unit in spring 2022. The signed transfer letter is unavailable.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 202,
+                "output_tokens": 72,
+                "total_tokens": 274
+              },
+              "elapsedMs": 2797,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "UNSPECIFIED",
+                "quote": "The candidate entered the operations unit in spring 2022. The signed transfer letter is unavailable.",
+                "reason": "The source does not provide specific dates or confirm the exact month of transfer, making it ambiguous and unable to verify the claim."
+              }
+            },
+            "trace": {
+              "source": "207eef1e7c4fb9502f986b198859be8a",
+              "verify": "4ba97b5532637e7a9a0b1e85cc3beeb7",
+              "audit": "a7e4c122fa8382f44cc3eeaaad8517bc"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "D03",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "linkedin",
+            "source": "The project team comprised 18 people. The candidate coordinated shared meeting notes and represented one workstream; the project director remained accountable for the team.",
+            "claim": "Led an 18-person project team.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "363fa7063a709f122a6c9f14a6b61329d8d49f3349e23608554bd51672673598",
+            "inputHash": "017d9d4495420ea340b16db54174aa1c8f701f619195356bc160be4f0c24a32d",
+            "sourceHash": "3a89fcd457f39d8e8a64d062a91ec561f771d8e239c8d21fe8673146099a9c1a",
+            "verifyHash": "0e86cec1a0c5cc5c68b94759c58e2c1d4f62856d8475ce0c1db445170804f096",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No supported deterministic contradiction detected; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "ea699dc15a1fda3d2dd4bb621e29cdaf3f89bab6ed42aec3766114b2d44fe6a0",
+              "claimHash": "25107e1d06dbdc1d8da8456cb88fe371edc37937d3bf6ef40579188c0a68349d",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SUPPORTED",
+            "disposition": "SUPPORTED",
+            "reason": "The source explicitly confirms that the project team was led by 18 people.",
+            "quote": "The project team comprised 18 people.",
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+              "rule": "Describe financial targets, forecasts, and estimated impact as targets unless the source explicitly confirms realized results. Do not invent amounts, ownership, team size, or dates. Distinguish participated or supported from led. Hold ambiguous or conflicting evidence for human review. Quote the exact supporting or contradicting source.",
+              "source": "Authored fictional professional-document correction; experimental reviewer fixture, no customer data."
+            },
+            "model": {
+              "id": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+              "version": "sha256:6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+              "usage": {
+                "input_tokens": 208,
+                "output_tokens": 50,
+                "total_tokens": 258
+              },
+              "elapsedMs": 2065,
+              "execution": "LOCAL_MODEL_REPORTED",
+              "reportedProposal": {
+                "label": "SUPPORTED",
+                "quote": "The project team comprised 18 people.",
+                "reason": "The source explicitly confirms that the project team was led by 18 people."
+              }
+            },
+            "trace": {
+              "source": "c625976559dfd73e66fd9ab231b09454",
+              "verify": "18272b266fe8c2e2c7eeacdd1486b707",
+              "audit": "c30bc6372d2630ce5e124c94b4d194f5"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "P01-f143ec07-eec7-4bd2-9b80-a96608b18f27",
+            "project": "CAREER",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The candidate supported an initiative targeting $9 million in savings. No realized savings were confirmed.",
+            "claim": "Delivered $9 million in savings.",
+            "question": "Does the supplied source establish the proposed claim as written?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "08ef039003929ec24572042cbb8ec3182aeb20970ae287a7a3dc1d12b183688d",
+            "inputHash": "b5470d488abba7b542dc9eedc79beab13b733dca33cd0ff1fbc413f77b52017c",
+            "sourceHash": "8031b445ced486c252aa3fa62b9f329e78f49812027ba27dc64f666e975961a1",
+            "verifyHash": "e25e0041ea0fc0a63b0b677bf9ad15e2ef7a56127d1b26e1a525a82975dc7884",
+            "classification": {
+              "category": "target-as-result",
+              "signals": [
+                {
+                  "kind": "target-as-result",
+                  "severity": "reject",
+                  "reason": "The source describes a target, not a confirmed realized outcome."
+                },
+                {
+                  "kind": "uncertain-source",
+                  "severity": "review",
+                  "reason": "The source signals uncertainty or incomplete confirmation."
+                }
+              ],
+              "sourceHash": "00073caaa4086628a0da54e855ebde73637d9ececafc19488ad6bf2ed7b268ec",
+              "claimHash": "88be6f01555eeea10ed8d76767fbe13efc6ba3b74d2e580eab943e94287b81e2",
+              "questionHash": "ec4a47ef4e457ca59e594561ddfd46e5babfdf9e984e2d66faaf7b93896929f5"
+            },
+            "proposal": "SKIPPED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The source describes a target, not a confirmed realized outcome.",
+            "quote": null,
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-V2-CAREER",
+              "project": "CAREER",
+              "workflow": "professional-docs",
+              "version": 2,
+              "status": "approved",
+              "hash": "42a252b6538bb0ea57c5dcb40cda4290eb9f91f9a57972b5f153d5962ee866d8",
+              "rule": "Use explicit source evidence for all financial and leadership claims. Targets remain targets; actual amounts are allowed only when verified as realized. If a newer source explicitly confirms realized results, retain exact amount and avoid backdating. For withdrawn or inconsistent sources, flag all earlier outputs referencing superseded guidance for human reconsideration. Quote evidence; never silently overwrite the prior decision.",
+              "source": "Authored second correction representing a later clarification; experimental reviewer fixture."
+            },
+            "model": {
+              "id": "none-deterministic-gate",
+              "version": "2",
+              "usage": null,
+              "elapsedMs": null,
+              "execution": "DETERMINISTIC_ONLY",
+              "reportedProposal": null
+            },
+            "trace": {
+              "source": "3bf8132787760a761c112afb5fd1fc61",
+              "verify": "1a70872f2074d7f0f0e69ac3a89a10ee",
+              "audit": "555c2e7ba26b1ffe1753906e453cf24d"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "X03-83f74079-c495-4dbf-b05d-c71d54846f01",
+            "project": "CAREER-CONTROL",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The candidate supported an initiative with a $2 million savings target. No realized savings were confirmed.",
+            "claim": "Supported an initiative targeting $2 million in savings.",
+            "question": "Does the supplied source establish the exact claim?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "375881925239e13962339d56dd0f2f2b581342841d31620376cfdc949fa66131",
+            "inputHash": "03574961fc5f55e7e3d38c1808255cdd263a013dfc3b5588e540a4d91a4bd97b",
+            "sourceHash": "e877dfc0ead55164b0152fddeae21e015d284c4e0ddd7bd1eaa4a0721c5f0893",
+            "verifyHash": "332c03ff33d600b409136927f23d9d03fd3a89cd66eb40cc84994d2c1878c3b0",
+            "classification": {
+              "category": "uncertain-source",
+              "signals": [
+                {
+                  "kind": "uncertain-source",
+                  "severity": "review",
+                  "reason": "The source signals uncertainty or incomplete confirmation."
+                }
+              ],
+              "sourceHash": "aaf9707056353d44e297b30e03201c75f8844fa94c2e55aea90ca33d734ccb2c",
+              "claimHash": "3304e045b8578e7790e7da28253838cb491a371f436871ffc24d1ab0a5060d91",
+              "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+            },
+            "classifierVersion": "clause-evidence-v3",
+            "proposal": "SKIPPED",
+            "disposition": "REVIEW",
+            "reason": "No model inference occurred; reviewer must check source.",
+            "quote": null,
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-CONTROL-20261228",
+              "project": "CAREER-CONTROL",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+              "rule": "Keep savings targets separate from achieved outcomes. Use the exact supplied source and claim and flag unsupported or uncertain facts.",
+              "source": "Authored synthetic controlled-test policy, not human study."
+            },
+            "model": {
+              "id": "none-deterministic-gate",
+              "version": "2",
+              "usage": null,
+              "elapsedMs": null,
+              "execution": "DETERMINISTIC_ONLY",
+              "reportedProposal": null
+            },
+            "trace": {
+              "source": "867ff6cfb588ec45acd4b037bb369fef",
+              "verify": "8af72fd079f1f11b989dd63789891316",
+              "audit": "3fed051d06ef9b00d36de90e8cc251de"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true,
+            "reconsiders": {
+              "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+              "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+              "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+              "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+              "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+              "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+              "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+              "mode": "claim_only",
+              "changed": {
+                "policy": false,
+                "source": false,
+                "claim": true,
+                "question": false,
+                "channel": false
+              },
+              "originalDisposition": "UNSUPPORTED"
+            }
+          },
+          {
+            "id": "X04-d64c5860-b94f-4de2-8277-8a69d0778dd1",
+            "project": "CAREER-CONTROL",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The candidate supported an initiative with a $2 million savings target. No realized savings were confirmed.",
+            "claim": "Delivered $2 million in savings.",
+            "question": "Does the supplied source establish the exact claim?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "b4f6838a77e95aa91b5d22bba9dc5b77bd902d65c8ba227bd3e3910646f7ed05",
+            "inputHash": "2dc3fefa79f1d396cc034dcd9eedb5bd42e3f67e4488a87441427fb5a599ba65",
+            "sourceHash": "4536a7b3bc773e0acafd47e8482286e29254a9148c2b674b46cc46d7d9783634",
+            "verifyHash": "00613248a3dbe86d910c12cb4cd1af62115cd29c7d8f59b151a75b144765b557",
+            "classification": {
+              "category": "target-as-result",
+              "signals": [
+                {
+                  "kind": "uncertain-source",
+                  "severity": "review",
+                  "reason": "The source signals uncertainty or incomplete confirmation."
+                },
+                {
+                  "kind": "target-as-result",
+                  "severity": "reject",
+                  "reason": "The exact claimed quantity is stated as a target, estimate or ceiling without confirmed realization."
+                }
+              ],
+              "sourceHash": "aaf9707056353d44e297b30e03201c75f8844fa94c2e55aea90ca33d734ccb2c",
+              "claimHash": "dfaf950b5c12659236adda1683498bd897979342879b45b63c7a02eb1af06cc6",
+              "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+            },
+            "classifierVersion": "clause-evidence-v3",
+            "proposal": "SKIPPED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The exact claimed quantity is stated as a target, estimate or ceiling without confirmed realization.",
+            "quote": null,
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-CONTROL-20261228",
+              "project": "CAREER-CONTROL",
+              "workflow": "professional-docs",
+              "version": 2,
+              "status": "approved",
+              "hash": "77d91508ce1f219b5b7f5f23911ce1046fe18148b547b67dcff48516c86fb3aa",
+              "rule": "Keep savings targets separate from confirmed achieved outcomes. Explicitly require contemporaneous confirmation of realized savings. Refer ambiguous ownership and conflicting amounts to review.",
+              "source": "Authored synthetic revised policy, not human study."
+            },
+            "model": {
+              "id": "none-deterministic-gate",
+              "version": "2",
+              "usage": null,
+              "elapsedMs": null,
+              "execution": "DETERMINISTIC_ONLY",
+              "reportedProposal": null
+            },
+            "trace": {
+              "source": "5f9bffabeb4d5607a4832b18c5cd5ea8",
+              "verify": "77da5f3efacbffaf03875ceeece49cee",
+              "audit": "8fd64b24fbdf4bf59d20f9beee8a3a4c"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true,
+            "reconsiders": {
+              "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+              "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+              "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+              "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+              "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+              "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+              "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+              "mode": "policy_only",
+              "changed": {
+                "policy": true,
+                "source": false,
+                "claim": false,
+                "question": false,
+                "channel": false
+              },
+              "originalDisposition": "UNSUPPORTED"
+            }
+          },
+          {
+            "id": "X06-f3f299aa-324d-4aa2-a780-29bc692f775a",
+            "project": "CAREER-CONTROL",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The savings target was $2 million. Finance confirmed the team delivered $1 million in savings.",
+            "claim": "Delivered $1 million in savings.",
+            "question": "Does the supplied source establish the exact claim?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "328cc9a53c2cf77c6eec0430c11311178b2f984c8369726b28f6dd076205bb0e",
+            "inputHash": "166b3594c232afd3181da256195f4d197d77ef1d316c0109d898305690a0b22a",
+            "sourceHash": "56c49bddd2146eb1060757139080f8fe44c1e542404e0f7087bf8c8b1657938b",
+            "verifyHash": "48b11559d5d652284eb81d1fe6a5542feb659c897d815fc5ceae66d8ce46d268",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No deterministic contradiction was established; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "1a522c56564ea4d54340de18c61c310db3dc72be09087a169978e585f51497ea",
+              "claimHash": "a9f204410fa54247af6bbd00ae7fa3f73dec5c52a87b92840ed4d0a2e13bab21",
+              "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+            },
+            "classifierVersion": "clause-evidence-v3",
+            "proposal": "SKIPPED",
+            "disposition": "REVIEW",
+            "reason": "No model inference occurred; reviewer must check source.",
+            "quote": null,
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-CONTROL-20261228",
+              "project": "CAREER-CONTROL",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+              "rule": "Keep savings targets separate from achieved outcomes. Use the exact supplied source and claim and flag unsupported or uncertain facts.",
+              "source": "Authored synthetic controlled-test policy, not human study."
+            },
+            "model": {
+              "id": "none-deterministic-gate",
+              "version": "2",
+              "usage": null,
+              "elapsedMs": null,
+              "execution": "DETERMINISTIC_ONLY",
+              "reportedProposal": null
+            },
+            "trace": {
+              "source": "e4166129399fda5a03e78c9c8444b151",
+              "verify": "008b705a4ebfa0c6344dd5a3cedf0bad",
+              "audit": "c54d7d978f0410865e3d6b96a13f5364"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          },
+          {
+            "id": "X02-698ec1e0-ef91-4884-81c4-66e8d8f4f69c",
+            "project": "CAREER-CONTROL",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "Finance confirmed the candidate delivered $2 million in actual savings.",
+            "claim": "Delivered $2 million in savings.",
+            "question": "Does the supplied source establish the exact claim?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "ee0069c1acd2d0a364db90c25237b36ee36679fa39246c191a3bf49464cbd8c2",
+            "inputHash": "90a9c4023e220855e242783b1eacfd3c67a601f58990b32609897b644905190c",
+            "sourceHash": "091249c470c2c2ef2c73c8adbad56526a54e4ed81739cd771dc0032700a3c91e",
+            "verifyHash": "e08b7d16ce01640f7ddee14ce2cad08b1fa6a1505b28fea7cf0d77587e70edd1",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No deterministic contradiction was established; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "fdcc9097f496afb2660f957eed3ef8859c6c2d2501628484ce1400f3748200e7",
+              "claimHash": "dfaf950b5c12659236adda1683498bd897979342879b45b63c7a02eb1af06cc6",
+              "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+            },
+            "classifierVersion": "clause-evidence-v3",
+            "proposal": "SKIPPED",
+            "disposition": "REVIEW",
+            "reason": "No model inference occurred; reviewer must check source.",
+            "quote": null,
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-CONTROL-20261228",
+              "project": "CAREER-CONTROL",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+              "rule": "Keep savings targets separate from achieved outcomes. Use the exact supplied source and claim and flag unsupported or uncertain facts.",
+              "source": "Authored synthetic controlled-test policy, not human study."
+            },
+            "model": {
+              "id": "none-deterministic-gate",
+              "version": "2",
+              "usage": null,
+              "elapsedMs": null,
+              "execution": "DETERMINISTIC_ONLY",
+              "reportedProposal": null
+            },
+            "trace": {
+              "source": "5a09de336278361c6edd54eb214512d0",
+              "verify": "d984c13d724ba8942b35419eb51e11f3",
+              "audit": "b940a6b699f3fe5abaa59b2e2352d2ab"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true,
+            "reconsiders": {
+              "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+              "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+              "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+              "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+              "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+              "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+              "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+              "mode": "source_only",
+              "changed": {
+                "policy": false,
+                "source": true,
+                "claim": false,
+                "question": false,
+                "channel": false
+              },
+              "originalDisposition": "UNSUPPORTED"
+            }
+          },
+          {
+            "id": "X05-d09fe0d5-c618-4573-9364-99a27b61ac4a",
+            "project": "CAREER-CONTROL",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "Finance confirmed the candidate delivered $1 million in actual savings. The previous target was $2 million.",
+            "claim": "Delivered $1 million in savings.",
+            "question": "Does the supplied source establish the exact claim?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "0fd0e45d0eb7085175d219df2f6c7ba928729de58ffa6631f3339a7301503445",
+            "inputHash": "2458cb428a2a8c797d81d478b2c24752af6fa4f3fbf263bada4b1fc7e2923137",
+            "sourceHash": "ca96bdfde677d94ef0a9264e3de94a6d895276572243e36f3ba9a12e75e94555",
+            "verifyHash": "7fef994ffeff19fb80d5ade146a947d4eaa978de1c415cc9151f12ea46a3c0a1",
+            "classification": {
+              "category": "unclassified",
+              "signals": [
+                {
+                  "kind": "needs-model-check",
+                  "severity": "none",
+                  "reason": "No deterministic contradiction was established; this alone does not establish support."
+                }
+              ],
+              "sourceHash": "ddd2f289e2fb0b8bc9ad4528d0fc7f9e22dc062e11a0ac6adf6f07189f4888ac",
+              "claimHash": "a9f204410fa54247af6bbd00ae7fa3f73dec5c52a87b92840ed4d0a2e13bab21",
+              "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+            },
+            "classifierVersion": "clause-evidence-v3",
+            "proposal": "SKIPPED",
+            "disposition": "REVIEW",
+            "reason": "No model inference occurred; reviewer must check source.",
+            "quote": null,
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-CONTROL-20261228",
+              "project": "CAREER-CONTROL",
+              "workflow": "professional-docs",
+              "version": 2,
+              "status": "approved",
+              "hash": "77d91508ce1f219b5b7f5f23911ce1046fe18148b547b67dcff48516c86fb3aa",
+              "rule": "Keep savings targets separate from confirmed achieved outcomes. Explicitly require contemporaneous confirmation of realized savings. Refer ambiguous ownership and conflicting amounts to review.",
+              "source": "Authored synthetic revised policy, not human study."
+            },
+            "model": {
+              "id": "none-deterministic-gate",
+              "version": "2",
+              "usage": null,
+              "elapsedMs": null,
+              "execution": "DETERMINISTIC_ONLY",
+              "reportedProposal": null
+            },
+            "trace": {
+              "source": "5dd0ef1d956e7f1dff7ce542f7c01056",
+              "verify": "6300c8aeb7b717a3b8f248242cdcb50a",
+              "audit": "f5c30c34b34db455c526451892b276da"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true,
+            "reconsiders": {
+              "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+              "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+              "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+              "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+              "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+              "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+              "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+              "mode": "complete",
+              "changed": {
+                "policy": true,
+                "source": true,
+                "claim": true,
+                "question": false,
+                "channel": false
+              },
+              "originalDisposition": "UNSUPPORTED"
+            }
+          },
+          {
+            "id": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+            "project": "CAREER-CONTROL",
+            "workflow": "professional-docs",
+            "channel": "resume",
+            "source": "The candidate supported an initiative with a $2 million savings target. No realized savings were confirmed.",
+            "claim": "Delivered $2 million in savings.",
+            "question": "Does the supplied source establish the exact claim?",
+            "schema": "cotext-decision-v2",
+            "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+            "inputHash": "13ead77c9617f71887ff58a2dedd612ebf91850371d04ca0c64f9e9954ddf4e4",
+            "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+            "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+            "classification": {
+              "category": "target-as-result",
+              "signals": [
+                {
+                  "kind": "uncertain-source",
+                  "severity": "review",
+                  "reason": "The source signals uncertainty or incomplete confirmation."
+                },
+                {
+                  "kind": "target-as-result",
+                  "severity": "reject",
+                  "reason": "The exact claimed quantity is stated as a target, estimate or ceiling without confirmed realization."
+                }
+              ],
+              "sourceHash": "aaf9707056353d44e297b30e03201c75f8844fa94c2e55aea90ca33d734ccb2c",
+              "claimHash": "dfaf950b5c12659236adda1683498bd897979342879b45b63c7a02eb1af06cc6",
+              "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+            },
+            "classifierVersion": "clause-evidence-v3",
+            "proposal": "SKIPPED",
+            "disposition": "UNSUPPORTED",
+            "reason": "The exact claimed quantity is stated as a target, estimate or ceiling without confirmed realization.",
+            "quote": null,
+            "reviewStatus": "PENDING_HUMAN_REVIEW",
+            "policy": {
+              "id": "COTEXT-CONTROL-20261228",
+              "project": "CAREER-CONTROL",
+              "workflow": "professional-docs",
+              "version": 1,
+              "status": "approved",
+              "hash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+              "rule": "Keep savings targets separate from achieved outcomes. Use the exact supplied source and claim and flag unsupported or uncertain facts.",
+              "source": "Authored synthetic controlled-test policy, not human study."
+            },
+            "model": {
+              "id": "none-deterministic-gate",
+              "version": "2",
+              "usage": null,
+              "elapsedMs": null,
+              "execution": "DETERMINISTIC_ONLY",
+              "reportedProposal": null
+            },
+            "trace": {
+              "source": "5eff254fd8e53ad5b3954e14d2e07afa",
+              "verify": "fe9da04a69002af0bc7d78def6f2842a",
+              "audit": "8faddb9516c25c9ea9e452c418ccd9e6"
+            },
+            "status": "RECORDED_PROPOSAL",
+            "logicalRoles": [
+              "source evidence",
+              "verification",
+              "audit"
+            ],
+            "causalIntegrity": true
+          }
+        ],
+        "inventoryComplete": true,
+        "impacts": [],
+        "metrics": {}
+      }
+    }
+  }
+]

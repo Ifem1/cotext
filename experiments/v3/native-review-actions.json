@@ -1,0 +1,138 @@
+[
+  {
+    "request": "b0b213dd-a609-4fd6-a3d1-434da6053a29",
+    "fixture": null,
+    "action": "recover-review",
+    "http": 200,
+    "data": {
+      "schema": "cotext-review-action-v1",
+      "decisionRequestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+      "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+      "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+      "originalAuditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+      "originalVerifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+      "originalSourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+      "originalDisposition": "UNSUPPORTED",
+      "action": "CONFIRM",
+      "reason": "Scripted test confirms target-only claim is unsupported.",
+      "proposedDisposition": null,
+      "actorKind": "SCRIPTED_TEST",
+      "independentHumanValidation": false,
+      "originalPreserved": true,
+      "requestId": "b0b213dd-a609-4fd6-a3d1-434da6053a29",
+      "trace": "c9a968a909555aeb949bcce9dc855a05",
+      "confirmed": true
+    }
+  },
+  {
+    "request": "5d92ddd7-be24-41f2-ae93-998c3637c831",
+    "fixture": null,
+    "action": "recover-review",
+    "http": 200,
+    "data": {
+      "schema": "cotext-review-action-v1",
+      "decisionRequestId": "f3f299aa-324d-4aa2-a780-29bc692f775a",
+      "decisionId": "X06-f3f299aa-324d-4aa2-a780-29bc692f775a",
+      "evaluationId": "328cc9a53c2cf77c6eec0430c11311178b2f984c8369726b28f6dd076205bb0e",
+      "originalAuditTrace": "c54d7d978f0410865e3d6b96a13f5364",
+      "originalVerifyHash": "48b11559d5d652284eb81d1fe6a5542feb659c897d815fc5ceae66d8ce46d268",
+      "originalSourceHash": "56c49bddd2146eb1060757139080f8fe44c1e542404e0f7087bf8c8b1657938b",
+      "originalDisposition": "REVIEW",
+      "action": "DISAGREE",
+      "reason": "Scripted disagreement exercises the separate review record, not actual human approval.",
+      "proposedDisposition": "SUPPORTED",
+      "actorKind": "SCRIPTED_TEST",
+      "independentHumanValidation": false,
+      "originalPreserved": true,
+      "requestId": "5d92ddd7-be24-41f2-ae93-998c3637c831",
+      "trace": "e8d54c7544466fdcf310c4fc5574ec83",
+      "confirmed": true
+    }
+  },
+  {
+    "request": "ef49b404-9deb-42bb-bdbc-84ac0366ba7d",
+    "fixture": null,
+    "action": "recover-review",
+    "http": 200,
+    "data": {
+      "schema": "cotext-review-action-v1",
+      "decisionRequestId": "698ec1e0-ef91-4884-81c4-66e8d8f4f69c",
+      "decisionId": "X02-698ec1e0-ef91-4884-81c4-66e8d8f4f69c",
+      "evaluationId": "ee0069c1acd2d0a364db90c25237b36ee36679fa39246c191a3bf49464cbd8c2",
+      "originalAuditTrace": "b940a6b699f3fe5abaa59b2e2352d2ab",
+      "originalVerifyHash": "e08b7d16ce01640f7ddee14ce2cad08b1fa6a1505b28fea7cf0d77587e70edd1",
+      "originalSourceHash": "091249c470c2c2ef2c73c8adbad56526a54e4ed81739cd771dc0032700a3c91e",
+      "originalDisposition": "REVIEW",
+      "action": "REQUEST_EVIDENCE",
+      "reason": "Scripted reviewer requests an additional source document.",
+      "proposedDisposition": null,
+      "actorKind": "SCRIPTED_TEST",
+      "independentHumanValidation": false,
+      "reconsiders": {
+        "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+        "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+        "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+        "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+        "mode": "source_only",
+        "changed": {
+          "policy": false,
+          "source": true,
+          "claim": false,
+          "question": false,
+          "channel": false
+        },
+        "originalDisposition": "UNSUPPORTED"
+      },
+      "originalPreserved": true,
+      "requestId": "ef49b404-9deb-42bb-bdbc-84ac0366ba7d",
+      "trace": "cc1500cc62754d9ee916c101095135a6",
+      "confirmed": true
+    }
+  },
+  {
+    "request": "19e6529e-6768-45e8-b3f8-a9a16fc9e922",
+    "fixture": null,
+    "action": "recover-review",
+    "http": 200,
+    "data": {
+      "schema": "cotext-review-action-v1",
+      "decisionRequestId": "d09fe0d5-c618-4573-9364-99a27b61ac4a",
+      "decisionId": "X05-d09fe0d5-c618-4573-9364-99a27b61ac4a",
+      "evaluationId": "0fd0e45d0eb7085175d219df2f6c7ba928729de58ffa6631f3339a7301503445",
+      "originalAuditTrace": "f5c30c34b34db455c526451892b276da",
+      "originalVerifyHash": "7fef994ffeff19fb80d5ade146a947d4eaa978de1c415cc9151f12ea46a3c0a1",
+      "originalSourceHash": "ca96bdfde677d94ef0a9264e3de94a6d895276572243e36f3ba9a12e75e94555",
+      "originalDisposition": "REVIEW",
+      "action": "APPROVE_RECONSIDERATION",
+      "reason": "Scripted test approves the linked reconsideration record, not a human approval.",
+      "proposedDisposition": null,
+      "actorKind": "SCRIPTED_TEST",
+      "independentHumanValidation": false,
+      "reconsiders": {
+        "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+        "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+        "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+        "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+        "mode": "complete",
+        "changed": {
+          "policy": true,
+          "source": true,
+          "claim": true,
+          "question": false,
+          "channel": false
+        },
+        "originalDisposition": "UNSUPPORTED"
+      },
+      "originalPreserved": true,
+      "requestId": "19e6529e-6768-45e8-b3f8-a9a16fc9e922",
+      "trace": "d50ea7f480a92827aea8dc418386232a",
+      "confirmed": true
+    }
+  }
+]

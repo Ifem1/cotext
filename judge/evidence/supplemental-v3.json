@@ -1,0 +1,709 @@
+{
+  "label": "Six additional real native Meko audit histories and four scripted review-control actions; no new model inference and no independent human validation.",
+  "classifierVersion": "clause-evidence-v3",
+  "policies": [
+    {
+      "id": "COTEXT-CONTROL-20261228",
+      "project": "CAREER-CONTROL",
+      "workflow": "professional-docs",
+      "version": 1,
+      "status": "approved",
+      "rule": "Keep savings targets separate from achieved outcomes. Use the exact supplied source and claim and flag unsupported or uncertain facts.",
+      "source": "Authored synthetic controlled-test policy, not human study.",
+      "previousHash": null,
+      "hash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188"
+    },
+    {
+      "id": "COTEXT-CONTROL-20261228",
+      "project": "CAREER-CONTROL",
+      "workflow": "professional-docs",
+      "version": 2,
+      "status": "approved",
+      "rule": "Keep savings targets separate from confirmed achieved outcomes. Explicitly require contemporaneous confirmation of realized savings. Refer ambiguous ownership and conflicting amounts to review.",
+      "source": "Authored synthetic revised policy, not human study.",
+      "previousHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+      "hash": "77d91508ce1f219b5b7f5f23911ce1046fe18148b547b67dcff48516c86fb3aa"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "X03-83f74079-c495-4dbf-b05d-c71d54846f01",
+      "project": "CAREER-CONTROL",
+      "workflow": "professional-docs",
+      "channel": "resume",
+      "source": "The candidate supported an initiative with a $2 million savings target. No realized savings were confirmed.",
+      "claim": "Supported an initiative targeting $2 million in savings.",
+      "question": "Does the supplied source establish the exact claim?",
+      "schema": "cotext-decision-v2",
+      "evaluationId": "375881925239e13962339d56dd0f2f2b581342841d31620376cfdc949fa66131",
+      "inputHash": "03574961fc5f55e7e3d38c1808255cdd263a013dfc3b5588e540a4d91a4bd97b",
+      "sourceHash": "e877dfc0ead55164b0152fddeae21e015d284c4e0ddd7bd1eaa4a0721c5f0893",
+      "verifyHash": "332c03ff33d600b409136927f23d9d03fd3a89cd66eb40cc84994d2c1878c3b0",
+      "classification": {
+        "category": "uncertain-source",
+        "signals": [
+          {
+            "kind": "uncertain-source",
+            "severity": "review",
+            "reason": "The source signals uncertainty or incomplete confirmation."
+          }
+        ],
+        "sourceHash": "aaf9707056353d44e297b30e03201c75f8844fa94c2e55aea90ca33d734ccb2c",
+        "claimHash": "3304e045b8578e7790e7da28253838cb491a371f436871ffc24d1ab0a5060d91",
+        "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+      },
+      "classifierVersion": "clause-evidence-v3",
+      "proposal": "SKIPPED",
+      "disposition": "REVIEW",
+      "reason": "No model inference occurred; reviewer must check source.",
+      "quote": null,
+      "reviewStatus": "PENDING_HUMAN_REVIEW",
+      "policy": {
+        "id": "COTEXT-CONTROL-20261228",
+        "project": "CAREER-CONTROL",
+        "workflow": "professional-docs",
+        "version": 1,
+        "status": "approved",
+        "hash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "rule": "Keep savings targets separate from achieved outcomes. Use the exact supplied source and claim and flag unsupported or uncertain facts.",
+        "source": "Authored synthetic controlled-test policy, not human study."
+      },
+      "model": {
+        "id": "none-deterministic-gate",
+        "version": "2",
+        "usage": null,
+        "elapsedMs": null,
+        "execution": "DETERMINISTIC_ONLY",
+        "reportedProposal": null
+      },
+      "trace": {
+        "source": "867ff6cfb588ec45acd4b037bb369fef",
+        "verify": "8af72fd079f1f11b989dd63789891316",
+        "audit": "3fed051d06ef9b00d36de90e8cc251de"
+      },
+      "status": "RECORDED_PROPOSAL",
+      "logicalRoles": [
+        "source evidence",
+        "verification",
+        "audit"
+      ],
+      "causalIntegrity": true,
+      "reconsiders": {
+        "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+        "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+        "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+        "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+        "mode": "claim_only",
+        "changed": {
+          "policy": false,
+          "source": false,
+          "claim": true,
+          "question": false,
+          "channel": false
+        },
+        "originalDisposition": "UNSUPPORTED"
+      }
+    },
+    {
+      "id": "X04-d64c5860-b94f-4de2-8277-8a69d0778dd1",
+      "project": "CAREER-CONTROL",
+      "workflow": "professional-docs",
+      "channel": "resume",
+      "source": "The candidate supported an initiative with a $2 million savings target. No realized savings were confirmed.",
+      "claim": "Delivered $2 million in savings.",
+      "question": "Does the supplied source establish the exact claim?",
+      "schema": "cotext-decision-v2",
+      "evaluationId": "b4f6838a77e95aa91b5d22bba9dc5b77bd902d65c8ba227bd3e3910646f7ed05",
+      "inputHash": "2dc3fefa79f1d396cc034dcd9eedb5bd42e3f67e4488a87441427fb5a599ba65",
+      "sourceHash": "4536a7b3bc773e0acafd47e8482286e29254a9148c2b674b46cc46d7d9783634",
+      "verifyHash": "00613248a3dbe86d910c12cb4cd1af62115cd29c7d8f59b151a75b144765b557",
+      "classification": {
+        "category": "target-as-result",
+        "signals": [
+          {
+            "kind": "uncertain-source",
+            "severity": "review",
+            "reason": "The source signals uncertainty or incomplete confirmation."
+          },
+          {
+            "kind": "target-as-result",
+            "severity": "reject",
+            "reason": "The exact claimed quantity is stated as a target, estimate or ceiling without confirmed realization."
+          }
+        ],
+        "sourceHash": "aaf9707056353d44e297b30e03201c75f8844fa94c2e55aea90ca33d734ccb2c",
+        "claimHash": "dfaf950b5c12659236adda1683498bd897979342879b45b63c7a02eb1af06cc6",
+        "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+      },
+      "classifierVersion": "clause-evidence-v3",
+      "proposal": "SKIPPED",
+      "disposition": "UNSUPPORTED",
+      "reason": "The exact claimed quantity is stated as a target, estimate or ceiling without confirmed realization.",
+      "quote": null,
+      "reviewStatus": "PENDING_HUMAN_REVIEW",
+      "policy": {
+        "id": "COTEXT-CONTROL-20261228",
+        "project": "CAREER-CONTROL",
+        "workflow": "professional-docs",
+        "version": 2,
+        "status": "approved",
+        "hash": "77d91508ce1f219b5b7f5f23911ce1046fe18148b547b67dcff48516c86fb3aa",
+        "rule": "Keep savings targets separate from confirmed achieved outcomes. Explicitly require contemporaneous confirmation of realized savings. Refer ambiguous ownership and conflicting amounts to review.",
+        "source": "Authored synthetic revised policy, not human study."
+      },
+      "model": {
+        "id": "none-deterministic-gate",
+        "version": "2",
+        "usage": null,
+        "elapsedMs": null,
+        "execution": "DETERMINISTIC_ONLY",
+        "reportedProposal": null
+      },
+      "trace": {
+        "source": "5f9bffabeb4d5607a4832b18c5cd5ea8",
+        "verify": "77da5f3efacbffaf03875ceeece49cee",
+        "audit": "8fd64b24fbdf4bf59d20f9beee8a3a4c"
+      },
+      "status": "RECORDED_PROPOSAL",
+      "logicalRoles": [
+        "source evidence",
+        "verification",
+        "audit"
+      ],
+      "causalIntegrity": true,
+      "reconsiders": {
+        "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+        "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+        "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+        "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+        "mode": "policy_only",
+        "changed": {
+          "policy": true,
+          "source": false,
+          "claim": false,
+          "question": false,
+          "channel": false
+        },
+        "originalDisposition": "UNSUPPORTED"
+      }
+    },
+    {
+      "id": "X06-f3f299aa-324d-4aa2-a780-29bc692f775a",
+      "project": "CAREER-CONTROL",
+      "workflow": "professional-docs",
+      "channel": "resume",
+      "source": "The savings target was $2 million. Finance confirmed the team delivered $1 million in savings.",
+      "claim": "Delivered $1 million in savings.",
+      "question": "Does the supplied source establish the exact claim?",
+      "schema": "cotext-decision-v2",
+      "evaluationId": "328cc9a53c2cf77c6eec0430c11311178b2f984c8369726b28f6dd076205bb0e",
+      "inputHash": "166b3594c232afd3181da256195f4d197d77ef1d316c0109d898305690a0b22a",
+      "sourceHash": "56c49bddd2146eb1060757139080f8fe44c1e542404e0f7087bf8c8b1657938b",
+      "verifyHash": "48b11559d5d652284eb81d1fe6a5542feb659c897d815fc5ceae66d8ce46d268",
+      "classification": {
+        "category": "unclassified",
+        "signals": [
+          {
+            "kind": "needs-model-check",
+            "severity": "none",
+            "reason": "No deterministic contradiction was established; this alone does not establish support."
+          }
+        ],
+        "sourceHash": "1a522c56564ea4d54340de18c61c310db3dc72be09087a169978e585f51497ea",
+        "claimHash": "a9f204410fa54247af6bbd00ae7fa3f73dec5c52a87b92840ed4d0a2e13bab21",
+        "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+      },
+      "classifierVersion": "clause-evidence-v3",
+      "proposal": "SKIPPED",
+      "disposition": "REVIEW",
+      "reason": "No model inference occurred; reviewer must check source.",
+      "quote": null,
+      "reviewStatus": "PENDING_HUMAN_REVIEW",
+      "policy": {
+        "id": "COTEXT-CONTROL-20261228",
+        "project": "CAREER-CONTROL",
+        "workflow": "professional-docs",
+        "version": 1,
+        "status": "approved",
+        "hash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "rule": "Keep savings targets separate from achieved outcomes. Use the exact supplied source and claim and flag unsupported or uncertain facts.",
+        "source": "Authored synthetic controlled-test policy, not human study."
+      },
+      "model": {
+        "id": "none-deterministic-gate",
+        "version": "2",
+        "usage": null,
+        "elapsedMs": null,
+        "execution": "DETERMINISTIC_ONLY",
+        "reportedProposal": null
+      },
+      "trace": {
+        "source": "e4166129399fda5a03e78c9c8444b151",
+        "verify": "008b705a4ebfa0c6344dd5a3cedf0bad",
+        "audit": "c54d7d978f0410865e3d6b96a13f5364"
+      },
+      "status": "RECORDED_PROPOSAL",
+      "logicalRoles": [
+        "source evidence",
+        "verification",
+        "audit"
+      ],
+      "causalIntegrity": true
+    },
+    {
+      "id": "X02-698ec1e0-ef91-4884-81c4-66e8d8f4f69c",
+      "project": "CAREER-CONTROL",
+      "workflow": "professional-docs",
+      "channel": "resume",
+      "source": "Finance confirmed the candidate delivered $2 million in actual savings.",
+      "claim": "Delivered $2 million in savings.",
+      "question": "Does the supplied source establish the exact claim?",
+      "schema": "cotext-decision-v2",
+      "evaluationId": "ee0069c1acd2d0a364db90c25237b36ee36679fa39246c191a3bf49464cbd8c2",
+      "inputHash": "90a9c4023e220855e242783b1eacfd3c67a601f58990b32609897b644905190c",
+      "sourceHash": "091249c470c2c2ef2c73c8adbad56526a54e4ed81739cd771dc0032700a3c91e",
+      "verifyHash": "e08b7d16ce01640f7ddee14ce2cad08b1fa6a1505b28fea7cf0d77587e70edd1",
+      "classification": {
+        "category": "unclassified",
+        "signals": [
+          {
+            "kind": "needs-model-check",
+            "severity": "none",
+            "reason": "No deterministic contradiction was established; this alone does not establish support."
+          }
+        ],
+        "sourceHash": "fdcc9097f496afb2660f957eed3ef8859c6c2d2501628484ce1400f3748200e7",
+        "claimHash": "dfaf950b5c12659236adda1683498bd897979342879b45b63c7a02eb1af06cc6",
+        "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+      },
+      "classifierVersion": "clause-evidence-v3",
+      "proposal": "SKIPPED",
+      "disposition": "REVIEW",
+      "reason": "No model inference occurred; reviewer must check source.",
+      "quote": null,
+      "reviewStatus": "PENDING_HUMAN_REVIEW",
+      "policy": {
+        "id": "COTEXT-CONTROL-20261228",
+        "project": "CAREER-CONTROL",
+        "workflow": "professional-docs",
+        "version": 1,
+        "status": "approved",
+        "hash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "rule": "Keep savings targets separate from achieved outcomes. Use the exact supplied source and claim and flag unsupported or uncertain facts.",
+        "source": "Authored synthetic controlled-test policy, not human study."
+      },
+      "model": {
+        "id": "none-deterministic-gate",
+        "version": "2",
+        "usage": null,
+        "elapsedMs": null,
+        "execution": "DETERMINISTIC_ONLY",
+        "reportedProposal": null
+      },
+      "trace": {
+        "source": "5a09de336278361c6edd54eb214512d0",
+        "verify": "d984c13d724ba8942b35419eb51e11f3",
+        "audit": "b940a6b699f3fe5abaa59b2e2352d2ab"
+      },
+      "status": "RECORDED_PROPOSAL",
+      "logicalRoles": [
+        "source evidence",
+        "verification",
+        "audit"
+      ],
+      "causalIntegrity": true,
+      "reconsiders": {
+        "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+        "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+        "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+        "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+        "mode": "source_only",
+        "changed": {
+          "policy": false,
+          "source": true,
+          "claim": false,
+          "question": false,
+          "channel": false
+        },
+        "originalDisposition": "UNSUPPORTED"
+      }
+    },
+    {
+      "id": "X05-d09fe0d5-c618-4573-9364-99a27b61ac4a",
+      "project": "CAREER-CONTROL",
+      "workflow": "professional-docs",
+      "channel": "resume",
+      "source": "Finance confirmed the candidate delivered $1 million in actual savings. The previous target was $2 million.",
+      "claim": "Delivered $1 million in savings.",
+      "question": "Does the supplied source establish the exact claim?",
+      "schema": "cotext-decision-v2",
+      "evaluationId": "0fd0e45d0eb7085175d219df2f6c7ba928729de58ffa6631f3339a7301503445",
+      "inputHash": "2458cb428a2a8c797d81d478b2c24752af6fa4f3fbf263bada4b1fc7e2923137",
+      "sourceHash": "ca96bdfde677d94ef0a9264e3de94a6d895276572243e36f3ba9a12e75e94555",
+      "verifyHash": "7fef994ffeff19fb80d5ade146a947d4eaa978de1c415cc9151f12ea46a3c0a1",
+      "classification": {
+        "category": "unclassified",
+        "signals": [
+          {
+            "kind": "needs-model-check",
+            "severity": "none",
+            "reason": "No deterministic contradiction was established; this alone does not establish support."
+          }
+        ],
+        "sourceHash": "ddd2f289e2fb0b8bc9ad4528d0fc7f9e22dc062e11a0ac6adf6f07189f4888ac",
+        "claimHash": "a9f204410fa54247af6bbd00ae7fa3f73dec5c52a87b92840ed4d0a2e13bab21",
+        "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+      },
+      "classifierVersion": "clause-evidence-v3",
+      "proposal": "SKIPPED",
+      "disposition": "REVIEW",
+      "reason": "No model inference occurred; reviewer must check source.",
+      "quote": null,
+      "reviewStatus": "PENDING_HUMAN_REVIEW",
+      "policy": {
+        "id": "COTEXT-CONTROL-20261228",
+        "project": "CAREER-CONTROL",
+        "workflow": "professional-docs",
+        "version": 2,
+        "status": "approved",
+        "hash": "77d91508ce1f219b5b7f5f23911ce1046fe18148b547b67dcff48516c86fb3aa",
+        "rule": "Keep savings targets separate from confirmed achieved outcomes. Explicitly require contemporaneous confirmation of realized savings. Refer ambiguous ownership and conflicting amounts to review.",
+        "source": "Authored synthetic revised policy, not human study."
+      },
+      "model": {
+        "id": "none-deterministic-gate",
+        "version": "2",
+        "usage": null,
+        "elapsedMs": null,
+        "execution": "DETERMINISTIC_ONLY",
+        "reportedProposal": null
+      },
+      "trace": {
+        "source": "5dd0ef1d956e7f1dff7ce542f7c01056",
+        "verify": "6300c8aeb7b717a3b8f248242cdcb50a",
+        "audit": "f5c30c34b34db455c526451892b276da"
+      },
+      "status": "RECORDED_PROPOSAL",
+      "logicalRoles": [
+        "source evidence",
+        "verification",
+        "audit"
+      ],
+      "causalIntegrity": true,
+      "reconsiders": {
+        "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+        "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+        "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+        "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+        "mode": "complete",
+        "changed": {
+          "policy": true,
+          "source": true,
+          "claim": true,
+          "question": false,
+          "channel": false
+        },
+        "originalDisposition": "UNSUPPORTED"
+      }
+    },
+    {
+      "id": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+      "project": "CAREER-CONTROL",
+      "workflow": "professional-docs",
+      "channel": "resume",
+      "source": "The candidate supported an initiative with a $2 million savings target. No realized savings were confirmed.",
+      "claim": "Delivered $2 million in savings.",
+      "question": "Does the supplied source establish the exact claim?",
+      "schema": "cotext-decision-v2",
+      "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+      "inputHash": "13ead77c9617f71887ff58a2dedd612ebf91850371d04ca0c64f9e9954ddf4e4",
+      "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+      "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+      "classification": {
+        "category": "target-as-result",
+        "signals": [
+          {
+            "kind": "uncertain-source",
+            "severity": "review",
+            "reason": "The source signals uncertainty or incomplete confirmation."
+          },
+          {
+            "kind": "target-as-result",
+            "severity": "reject",
+            "reason": "The exact claimed quantity is stated as a target, estimate or ceiling without confirmed realization."
+          }
+        ],
+        "sourceHash": "aaf9707056353d44e297b30e03201c75f8844fa94c2e55aea90ca33d734ccb2c",
+        "claimHash": "dfaf950b5c12659236adda1683498bd897979342879b45b63c7a02eb1af06cc6",
+        "questionHash": "99a7eb50916182092369b8b303e14fe22c9ea7ef26e3b5ed214f75edf70f5489"
+      },
+      "classifierVersion": "clause-evidence-v3",
+      "proposal": "SKIPPED",
+      "disposition": "UNSUPPORTED",
+      "reason": "The exact claimed quantity is stated as a target, estimate or ceiling without confirmed realization.",
+      "quote": null,
+      "reviewStatus": "PENDING_HUMAN_REVIEW",
+      "policy": {
+        "id": "COTEXT-CONTROL-20261228",
+        "project": "CAREER-CONTROL",
+        "workflow": "professional-docs",
+        "version": 1,
+        "status": "approved",
+        "hash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "rule": "Keep savings targets separate from achieved outcomes. Use the exact supplied source and claim and flag unsupported or uncertain facts.",
+        "source": "Authored synthetic controlled-test policy, not human study."
+      },
+      "model": {
+        "id": "none-deterministic-gate",
+        "version": "2",
+        "usage": null,
+        "elapsedMs": null,
+        "execution": "DETERMINISTIC_ONLY",
+        "reportedProposal": null
+      },
+      "trace": {
+        "source": "5eff254fd8e53ad5b3954e14d2e07afa",
+        "verify": "fe9da04a69002af0bc7d78def6f2842a",
+        "audit": "8faddb9516c25c9ea9e452c418ccd9e6"
+      },
+      "status": "RECORDED_PROPOSAL",
+      "logicalRoles": [
+        "source evidence",
+        "verification",
+        "audit"
+      ],
+      "causalIntegrity": true
+    }
+  ],
+  "reviewActions": [
+    {
+      "schema": "cotext-review-action-v1",
+      "decisionRequestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+      "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+      "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+      "originalAuditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+      "originalVerifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+      "originalSourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+      "originalDisposition": "UNSUPPORTED",
+      "action": "CONFIRM",
+      "reason": "Scripted test confirms target-only claim is unsupported.",
+      "proposedDisposition": null,
+      "actorKind": "SCRIPTED_TEST",
+      "independentHumanValidation": false,
+      "originalPreserved": true,
+      "requestId": "b0b213dd-a609-4fd6-a3d1-434da6053a29",
+      "trace": "c9a968a909555aeb949bcce9dc855a05",
+      "confirmed": true
+    },
+    {
+      "schema": "cotext-review-action-v1",
+      "decisionRequestId": "f3f299aa-324d-4aa2-a780-29bc692f775a",
+      "decisionId": "X06-f3f299aa-324d-4aa2-a780-29bc692f775a",
+      "evaluationId": "328cc9a53c2cf77c6eec0430c11311178b2f984c8369726b28f6dd076205bb0e",
+      "originalAuditTrace": "c54d7d978f0410865e3d6b96a13f5364",
+      "originalVerifyHash": "48b11559d5d652284eb81d1fe6a5542feb659c897d815fc5ceae66d8ce46d268",
+      "originalSourceHash": "56c49bddd2146eb1060757139080f8fe44c1e542404e0f7087bf8c8b1657938b",
+      "originalDisposition": "REVIEW",
+      "action": "DISAGREE",
+      "reason": "Scripted disagreement exercises the separate review record, not actual human approval.",
+      "proposedDisposition": "SUPPORTED",
+      "actorKind": "SCRIPTED_TEST",
+      "independentHumanValidation": false,
+      "originalPreserved": true,
+      "requestId": "5d92ddd7-be24-41f2-ae93-998c3637c831",
+      "trace": "e8d54c7544466fdcf310c4fc5574ec83",
+      "confirmed": true
+    },
+    {
+      "schema": "cotext-review-action-v1",
+      "decisionRequestId": "698ec1e0-ef91-4884-81c4-66e8d8f4f69c",
+      "decisionId": "X02-698ec1e0-ef91-4884-81c4-66e8d8f4f69c",
+      "evaluationId": "ee0069c1acd2d0a364db90c25237b36ee36679fa39246c191a3bf49464cbd8c2",
+      "originalAuditTrace": "b940a6b699f3fe5abaa59b2e2352d2ab",
+      "originalVerifyHash": "e08b7d16ce01640f7ddee14ce2cad08b1fa6a1505b28fea7cf0d77587e70edd1",
+      "originalSourceHash": "091249c470c2c2ef2c73c8adbad56526a54e4ed81739cd771dc0032700a3c91e",
+      "originalDisposition": "REVIEW",
+      "action": "REQUEST_EVIDENCE",
+      "reason": "Scripted reviewer requests an additional source document.",
+      "proposedDisposition": null,
+      "actorKind": "SCRIPTED_TEST",
+      "independentHumanValidation": false,
+      "reconsiders": {
+        "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+        "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+        "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+        "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+        "mode": "source_only",
+        "changed": {
+          "policy": false,
+          "source": true,
+          "claim": false,
+          "question": false,
+          "channel": false
+        },
+        "originalDisposition": "UNSUPPORTED"
+      },
+      "originalPreserved": true,
+      "requestId": "ef49b404-9deb-42bb-bdbc-84ac0366ba7d",
+      "trace": "cc1500cc62754d9ee916c101095135a6",
+      "confirmed": true
+    },
+    {
+      "schema": "cotext-review-action-v1",
+      "decisionRequestId": "d09fe0d5-c618-4573-9364-99a27b61ac4a",
+      "decisionId": "X05-d09fe0d5-c618-4573-9364-99a27b61ac4a",
+      "evaluationId": "0fd0e45d0eb7085175d219df2f6c7ba928729de58ffa6631f3339a7301503445",
+      "originalAuditTrace": "f5c30c34b34db455c526451892b276da",
+      "originalVerifyHash": "7fef994ffeff19fb80d5ade146a947d4eaa978de1c415cc9151f12ea46a3c0a1",
+      "originalSourceHash": "ca96bdfde677d94ef0a9264e3de94a6d895276572243e36f3ba9a12e75e94555",
+      "originalDisposition": "REVIEW",
+      "action": "APPROVE_RECONSIDERATION",
+      "reason": "Scripted test approves the linked reconsideration record, not a human approval.",
+      "proposedDisposition": null,
+      "actorKind": "SCRIPTED_TEST",
+      "independentHumanValidation": false,
+      "reconsiders": {
+        "requestId": "504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+        "policyHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+        "auditTrace": "8faddb9516c25c9ea9e452c418ccd9e6",
+        "sourceHash": "9bbbbfdfd6808e771024cae41a77c21cca62cf09aa544c6685a6d7b5df7e6efc",
+        "verifyHash": "f771024fc9242410092ed6195517942ec9596db5c4046157f86e2ac432e847ae",
+        "mode": "complete",
+        "changed": {
+          "policy": true,
+          "source": true,
+          "claim": true,
+          "question": false,
+          "channel": false
+        },
+        "originalDisposition": "UNSUPPORTED"
+      },
+      "originalPreserved": true,
+      "requestId": "19e6529e-6768-45e8-b3f8-a9a16fc9e922",
+      "trace": "d50ea7f480a92827aea8dc418386232a",
+      "confirmed": true
+    }
+  ],
+  "impact": {
+    "ruleId": "COTEXT-CONTROL-20261228",
+    "oldVersion": 1,
+    "newVersion": 2,
+    "oldHash": "ba18559547db93e345ed870069141f8725ce0bf53793ff9b44b49ed771f04188",
+    "newHash": "77d91508ce1f219b5b7f5f23911ce1046fe18148b547b67dcff48516c86fb3aa",
+    "examined": 39,
+    "affected": [
+      {
+        "decisionId": "X03-83f74079-c495-4dbf-b05d-c71d54846f01",
+        "evaluationId": "375881925239e13962339d56dd0f2f2b581342841d31620376cfdc949fa66131",
+        "project": "CAREER-CONTROL",
+        "channel": "resume",
+        "reason": "Decision used COTEXT-CONTROL-20261228 v1; latest is v2 approved",
+        "status": "POTENTIALLY_AFFECTED",
+        "reconsiderations": []
+      },
+      {
+        "decisionId": "X06-f3f299aa-324d-4aa2-a780-29bc692f775a",
+        "evaluationId": "328cc9a53c2cf77c6eec0430c11311178b2f984c8369726b28f6dd076205bb0e",
+        "project": "CAREER-CONTROL",
+        "channel": "resume",
+        "reason": "Decision used COTEXT-CONTROL-20261228 v1; latest is v2 approved",
+        "status": "POTENTIALLY_AFFECTED",
+        "reconsiderations": []
+      },
+      {
+        "decisionId": "X02-698ec1e0-ef91-4884-81c4-66e8d8f4f69c",
+        "evaluationId": "ee0069c1acd2d0a364db90c25237b36ee36679fa39246c191a3bf49464cbd8c2",
+        "project": "CAREER-CONTROL",
+        "channel": "resume",
+        "reason": "Decision used COTEXT-CONTROL-20261228 v1; latest is v2 approved",
+        "status": "POTENTIALLY_AFFECTED",
+        "reconsiderations": []
+      },
+      {
+        "decisionId": "X01-504c4866-2ab9-476f-8d4d-6ea3d4923784",
+        "evaluationId": "5acb6896034a8041b093a98ae73dc4eb866d8ff4b65a3b680210376beff77b79",
+        "project": "CAREER-CONTROL",
+        "channel": "resume",
+        "reason": "Decision used COTEXT-CONTROL-20261228 v1; latest is v2 approved",
+        "status": "RECONSIDERATION_RECORDED",
+        "reconsiderations": [
+          {
+            "decisionId": "X03-83f74079-c495-4dbf-b05d-c71d54846f01",
+            "evaluationId": "375881925239e13962339d56dd0f2f2b581342841d31620376cfdc949fa66131",
+            "status": "HUMAN_REVIEW_REQUIRED",
+            "changeMode": "claim_only",
+            "disposition": "REVIEW",
+            "reviewActions": []
+          },
+          {
+            "decisionId": "X04-d64c5860-b94f-4de2-8277-8a69d0778dd1",
+            "evaluationId": "b4f6838a77e95aa91b5d22bba9dc5b77bd902d65c8ba227bd3e3910646f7ed05",
+            "status": "UNCHANGED_RECORDED_OUTCOME",
+            "changeMode": "policy_only",
+            "disposition": "UNSUPPORTED",
+            "reviewActions": []
+          },
+          {
+            "decisionId": "X02-698ec1e0-ef91-4884-81c4-66e8d8f4f69c",
+            "evaluationId": "ee0069c1acd2d0a364db90c25237b36ee36679fa39246c191a3bf49464cbd8c2",
+            "status": "HUMAN_REVIEW_REQUIRED",
+            "changeMode": "source_only",
+            "disposition": "REVIEW",
+            "reviewActions": [
+              {
+                "action": "REQUEST_EVIDENCE",
+                "actorKind": "SCRIPTED_TEST",
+                "trace": "cc1500cc62754d9ee916c101095135a6",
+                "independentHumanValidation": false
+              }
+            ]
+          },
+          {
+            "decisionId": "X05-d09fe0d5-c618-4573-9364-99a27b61ac4a",
+            "evaluationId": "0fd0e45d0eb7085175d219df2f6c7ba928729de58ffa6631f3339a7301503445",
+            "status": "HUMAN_REVIEW_REQUIRED",
+            "changeMode": "complete",
+            "disposition": "REVIEW",
+            "reviewActions": [
+              {
+                "action": "APPROVE_RECONSIDERATION",
+                "actorKind": "SCRIPTED_TEST",
+                "trace": "d50ea7f480a92827aea8dc418386232a",
+                "independentHumanValidation": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "status": "REVIEW_CANDIDATES",
+    "note": "Historical decisions are not modified or automatically deemed incorrect.",
+    "trace": null,
+    "confirmed": true
+  },
+  "metrics": {
+    "nativeDecisionHistories": 6,
+    "distinctNewStageAndReviewReferences": 22,
+    "scriptedReviewActions": 4,
+    "priorPublicHistoriesMatched": 32,
+    "independentHumanValidation": 0,
+    "officialHumanComprehensionTest": "Not conducted"
+  }
+}

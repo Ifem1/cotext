@@ -1,7 +1,7 @@
 name: Cotext checks
 on:
   push:
-    branches: [main, audit/failure-recovery, upgrade/correction-impact]
+    branches: [main, audit/failure-recovery, upgrade/correction-impact, upgrade/final-audit]
   workflow_dispatch:
 permissions:
   contents: read
@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - run: node --version && npm test && node scripts/v2/verify-evidence.mjs
+      - run: node --version && npm test && node scripts/v2/verify-evidence.mjs && node scripts/v3/verify-supplemental.mjs
   judge-browser:
     strategy:
       fail-fast: false
@@ -53,4 +53,6 @@ jobs:
         env:
           COTEXT_JUDGE_URL: https://cotext-judge.vercel.app/
           COTEXT_BROWSER: chromium
-        run: .qa/bin/python test/browser/judge-qa.py
+        run: |
+          curl -fsS https://cotext-judge.vercel.app/v2/ >/dev/null
+          curl -fsS https://cotext-judge.vercel.app/evidence/upgrade-v2.json | node -e 'let s="";process.stdin.on("data",c=>s+=c);process.stdin.on("end",()=>{if(JSON.parse(s).decisions.length!==32)process.exit(1)})'

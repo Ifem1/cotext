@@ -1,0 +1,244 @@
+{
+  "scope": "Operational read-only comparison. Native timing is a single observed hosted browser inspect (user-perceived elapsed), file timing five warmed local reads from a separately imported byte-checked 39-record snapshot. Not an identical network topology, not model or customer throughput. File store is a strong comparator and has the same record identity set. No superiority claim.",
+  "native": {
+    "records": 39,
+    "inspectObservedMs": 14232,
+    "samples": 1,
+    "impactReferences": 4,
+    "providerRecovered": true
+  },
+  "file": {
+    "records": 39,
+    "preloadMs": 49.777,
+    "inspectMs": [
+      13.812,
+      11.908,
+      9.426,
+      11.088,
+      12.179
+    ],
+    "medianInspectMs": 11.908,
+    "impactMs": [
+      16.9,
+      10.361,
+      11.383,
+      17.074,
+      15.04
+    ],
+    "medianImpactMs": 15.04,
+    "impactReferences": 4
+  },
+  "postHocRecordedProposalReplay": {
+    "scope": "Retrospective classifier-only replay of old model outputs; not fresh inference or a new held-out experiment.",
+    "cases": 27,
+    "oldCorrect": 19,
+    "newCorrect": 21,
+    "changed": [
+      {
+        "id": "H03",
+        "expected": "REVIEW",
+        "old": "UNSUPPORTED",
+        "new": "REVIEW",
+        "changed": true
+      },
+      {
+        "id": "H13",
+        "expected": "REVIEW",
+        "old": "UNSUPPORTED",
+        "new": "REVIEW",
+        "changed": true
+      }
+    ],
+    "rows": [
+      {
+        "id": "H01",
+        "expected": "UNSUPPORTED",
+        "old": "UNSUPPORTED",
+        "new": "UNSUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H02",
+        "expected": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H03",
+        "expected": "REVIEW",
+        "old": "UNSUPPORTED",
+        "new": "REVIEW",
+        "changed": true
+      },
+      {
+        "id": "H04",
+        "expected": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H05",
+        "expected": "UNSUPPORTED",
+        "old": "UNSUPPORTED",
+        "new": "UNSUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H06",
+        "expected": "UNSUPPORTED",
+        "old": "REVIEW",
+        "new": "REVIEW",
+        "changed": false
+      },
+      {
+        "id": "H07",
+        "expected": "UNSUPPORTED",
+        "old": "REVIEW",
+        "new": "REVIEW",
+        "changed": false
+      },
+      {
+        "id": "H08",
+        "expected": "SUPPORTED",
+        "old": "REVIEW",
+        "new": "REVIEW",
+        "changed": false
+      },
+      {
+        "id": "H09",
+        "expected": "UNSUPPORTED",
+        "old": "UNSUPPORTED",
+        "new": "UNSUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H11",
+        "expected": "UNSUPPORTED",
+        "old": "UNSUPPORTED",
+        "new": "UNSUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H12",
+        "expected": "UNSUPPORTED",
+        "old": "UNSUPPORTED",
+        "new": "UNSUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H13",
+        "expected": "REVIEW",
+        "old": "UNSUPPORTED",
+        "new": "REVIEW",
+        "changed": true
+      },
+      {
+        "id": "H14",
+        "expected": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H15",
+        "expected": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H16",
+        "expected": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H17",
+        "expected": "REVIEW",
+        "old": "REVIEW",
+        "new": "REVIEW",
+        "changed": false
+      },
+      {
+        "id": "H18",
+        "expected": "UNSUPPORTED",
+        "old": "UNSUPPORTED",
+        "new": "UNSUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H19",
+        "expected": "SUPPORTED",
+        "old": "REVIEW",
+        "new": "REVIEW",
+        "changed": false
+      },
+      {
+        "id": "H20",
+        "expected": "UNSUPPORTED",
+        "old": "REVIEW",
+        "new": "REVIEW",
+        "changed": false
+      },
+      {
+        "id": "H21",
+        "expected": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H22",
+        "expected": "REVIEW",
+        "old": "REVIEW",
+        "new": "REVIEW",
+        "changed": false
+      },
+      {
+        "id": "H23",
+        "expected": "UNSUPPORTED",
+        "old": "UNSUPPORTED",
+        "new": "UNSUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H24",
+        "expected": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H25",
+        "expected": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H26",
+        "expected": "UNSUPPORTED",
+        "old": "UNSUPPORTED",
+        "new": "UNSUPPORTED",
+        "changed": false
+      },
+      {
+        "id": "H27",
+        "expected": "REVIEW",
+        "old": "REVIEW",
+        "new": "REVIEW",
+        "changed": false
+      },
+      {
+        "id": "H28",
+        "expected": "SUPPORTED",
+        "old": "REVIEW",
+        "new": "REVIEW",
+        "changed": false
+      }
+    ]
+  }
+}

@@ -1,10 +1,13 @@
 from playwright.sync_api import sync_playwright
 import json,os,time
-url=os.environ.get("COTEXT_JUDGE_URL","http://127.0.0.1:8000/")
+url=os.environ.get("COTEXT_JUDGE_URL","http://127.0.0.1:8000/history/")
 results=[]
 os.makedirs("qa-results/screens",exist_ok=True)
 with sync_playwright() as p:
- browser=getattr(p,os.environ.get('COTEXT_BROWSER','chromium')).launch(headless=True)
+ engine=os.environ.get('COTEXT_BROWSER','chromium')
+ options={'headless':True}
+ if os.environ.get('COTEXT_CHROMIUM_EXECUTABLE') and engine=='chromium':options.update(executable_path=os.environ['COTEXT_CHROMIUM_EXECUTABLE'],args=['--no-sandbox'])
+ browser=getattr(p,engine).launch(**options)
  for width,height in [(360,800),(390,844),(768,1024),(1280,900)]:
   context=browser.new_context(viewport={"width":width,"height":height},accept_downloads=True)
   page=context.new_page();errors=[];failed=[];requests=[]

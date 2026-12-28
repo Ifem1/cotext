@@ -1,27 +1,24 @@
 # Cotext — ContextCon | Best Auditability
 
+**Primary application:** https://cotext-judge.vercel.app/v2/  
+**Repository:** https://github.com/Ifem1/cotext  
+**Demo:** final public video URL to be supplied separately after upload. The 132.526-second rendered V2 demo shows the original 32 recorded histories; the supplemental controlled records were added afterward and are separate from that recording.
+
 ## Pitch
-One annotation correction should not be relearned by every agent, or silently leak into the wrong project. Cotext turns human-reviewed corrections into versioned, scoped guidance, checks explicit exceptions and revocation before inference, and links decisions to recoverable Meko trace and artifact evidence.
+A resume agent inflates a savings target into a realized result. The cover letter and LinkedIn agent repeat the same mistake. Cotext turns a reviewed correction into shared, controlled guidance for AI document agents. When guidance changes, Cotext finds previous decisions that referenced it, records separate reconsiderations, and preserves exactly what happened previously. It does not label an unsupported factual claim as verified just because a model said so.
 
-## How it works
-A reviewer approves a correction for a project and relation. Cotext uses Meko Cloud (powered by YugabyteDB) to store and recover approved guidance, version history and artifacts. An agent checks scope, exception tags, current version and approval status. Relevant guidance can be passed to the model; irrelevant, revoked or exception cases are held. A separate auditor retrieves the native trace and records the actual model result without altering the original source trace.
+## Why Meko
+Meko Context Engine on YugabyteDB provides shared promoted memory and versioned policy artifacts, separate recoverable source, verification and audit conversations, and a native history inventory. Each decision links the specific question, claim, source, policy version, model proposal and trace identities. Cotext adds the scoped application, impact and review-workflow semantics, not a general-purpose replacement for observability products.
 
-## Evidence and judging
-- 14/14 native authored governance fixtures matched expectation, zero unsafe applications; the scope/version-aware file control also passed 14/14.
-- 14/14 checkpointed rows read back from an independent process; four revoked cases held.
-- Four fresh native SDK/model integration cases verified: YES, NO, HOLD (wrong project), HOLD (exception); two actual local model calls and two correctly skipped calls.
-- Two concurrent clients submitted the same identifier; one native trace and one stored authorization were confirmed.
-- 48 real model evaluations: fixed rubric 12/16 correct, 3 false approvals; strong version-aware file and verified Meko guidance both 13/16 correct, zero false approvals. This demonstrates the auditability/governed transfer proposition, not superior classification accuracy.
-- 41 unit tests passed, including a 378-case governance invariant. Chromium, Firefox and WebKit browser journeys at 360, 390, 768 and 1280 pixels passed, including hosted Chromium and simulated browser recovery. In genuine post-fix Meko testing two fresh decisions were restored after browser refresh, one interrupted before response; each had exactly one stored native message. Two pre-fix unresolved attempts are recorded honestly in the final stress audit.
-- Public judge workspace: https://cotext-judge.vercel.app/
-- Public source: https://github.com/Ifem1/cotext
-- CI: https://github.com/Ifem1/cotext/actions/runs/52272190981
+## Evidence judges can inspect
+- 32 original genuine Meko decision histories from fictional authored experiments (4 calibration, 27 completed held-out, 1 linked reconsideration). Thirty recorded model executions, two deterministic-only records, 96 distinct stage references. The unresolved H10 is visible and never resubmitted. These are not 32 customer decisions.
+- Exactly 27 older CAREER policy references identified, no unrelated scope included; H01 → R01 remains linked, with original preserved. The example changed source, claim and policy; no isolated causal attribution is claimed.
+- Six additional native controlled histories, including the independent audit's mixed-savings example, isolated source-only, claim-only and policy-only revisions, and a complete change. Four test reviewer actions (confirm, disagree, request evidence, approve linked reconsideration) are separate records, explicitly scripted, not human approvals. Eighteen stage references plus four action references, independently reconciled against recorded evidence. Original 32-record evidence unchanged.
+- Genuine protected browser/API execution, safe read-only recovery of uncertain native results, and independent file benchmark. Native 19/28 strict agreement vs strong file 20/28; completed paired outputs matched. Retrospective replay with the improved classifier changes two ambiguous dispositions to REVIEW (21/27 vs 19/27 on old completed records); this is not new held-out or fresh model evidence.
+- [Final audit notes and reproduction](FINAL_AUDIT_UPGRADE.md). [Original research and validation](VALIDATION.md).
 
 ## Limits
-The published viewer replays genuine private-datapack evidence and provides a clearly labeled local simulation. It is not a live shared public Meko mutation endpoint. The private SDK lab uses genuine Meko Cloud; judges can reproduce with their own free datapack and private API key. Native traces are not public third-party attestations. Synthetic authored cases and local model evaluations are not adoption claims; no human-team pilot or sustained production load is claimed. A strong ordinary version-aware file can match the accuracy; Meko provides recoverable context, artifacts, traces and shared history.
+The public workspace is read-only recorded evidence with separately labeled local illustration rather than open native write access. The private authorized synthetic workspace runs actual Meko operations. No human pilot, independent two-minute comprehension study, genuine final human approvals, unbounded model API, production traffic, or customer adoption is claimed. The durable file comparator is strong and faster locally; Meko's value is managed cross-process context and trace history rather than demonstrated accuracy or speed superiority. The new controlled experiments have no fresh model inference.
 
-## Demo
-Final video link to be provided by the owner after review and upload.
-
-## Focused upgrade draft (not yet submitted)
-The new story is factual correction governance for AI-generated professional documents. The example is fictional: a model overstates savings, a correction is approved and shared, an audit identifies affected earlier decisions, and the newer confirmed amount is reconsidered without deleting the first decision. The 32 captured native histories (4 development + 27 holdout + 1 supplemental reconsideration) are inspectable; a separate 28-case strong durable-file benchmark matched all 27 paired outcomes. One unknown source was retained. No human pilot or model superiority is claimed. Use the actual verified release and revised demo links at submission, not prior draft artifacts.
+## Judge quickstart
+Open the primary app, inspect H01 then R01, follow 27 historical references, open Controlled experiments to inspect single-variable changes and scripted action histories, and download the original and supplemental JSON. Clone the public repository and run `npm test`, `node scripts/v2/verify-evidence.mjs`, and `node scripts/v3/verify-supplemental.mjs`. See README for the private disposable Meko reproduction path.

@@ -17,7 +17,7 @@ with sync_playwright() as p:
   page.on('request',lambda r:requests.append(r.url))
   assert page.goto(url,wait_until='networkidle',timeout=30000).status==200
   page.get_by_text('32',exact=True).first.wait_for(timeout=10000)
-  for route,title in [('overview','Correct once.'),('decisions','Document decisions'),('policies','Policy library'),('impact','Correction impact'),('reports','Audit reports'),('sandbox','Try a correction')]:
+  for route,title in [('overview','Correct once.'),('decisions','Document decisions'),('policies','Policy library'),('impact','Correction impact'),('reports','Audit reports'),('sandbox','Try a correction'),('controls','Controlled experiments')]:
    page.locator('nav a[data-page="'+route+'"]').click()
    page.get_by_role('heading',level=1,name=re.compile(re.escape(title),re.I)).wait_for(state='visible',timeout=5000)
    assert title.lower() in page.locator('#page h1').inner_text().lower()
@@ -30,7 +30,7 @@ with sync_playwright() as p:
   page.locator('button[data-id="H01"]').click()
   assert page.locator('#decision-detail').get_by_text('UNSUPPORTED',exact=True).first.is_visible()
   assert page.locator('#decision-detail .badge.alert').first.inner_text()=='UNSUPPORTED'
-  assert 'PENDING_HUMAN_REVIEW' in page.locator('#decision-detail').inner_text()
+  assert 'No final human approval is recorded' in page.locator('#decision-detail').inner_text()
   if width==1280:page.locator('#decision-detail').screenshot(path=f'qa-results/screens/v2-{engine}-H01-detail.png')
   page.locator('#search').fill('')
   page.locator('#project').select_option('PROCUREMENT')
@@ -40,6 +40,11 @@ with sync_playwright() as p:
   page.locator('nav a[data-page="impact"]').click()
   page.locator('.queue-item').first.wait_for()
   assert page.locator('.queue-item').count()==27
+  page.locator('nav a[data-page="controls"]').click()
+  page.get_by_role('heading',name='Controlled change experiments').wait_for()
+  assert '6 histories and 4 test actions' in page.locator('#page').inner_text()
+  page.locator('nav a[data-page="impact"]').click()
+  page.locator('.queue-item').first.wait_for()
   page.locator('.queue-item a').first.click()
   page.locator('#decision-detail').wait_for(state='visible',timeout=5000)
   assert page.locator('#decision-detail').is_visible()
@@ -63,7 +68,7 @@ with sync_playwright() as p:
   assert 'Correction applied' in page.locator('#page').inner_text()
   assert not errors and not failed,(errors,failed)
   assert all('/api/' not in r for r in requests)
-  results.append(dict(width=width,routes=6,decisions=32,impact=27,export=True,keyboard=True,overflow=False,errors=errors,failed=failed))
+  results.append(dict(width=width,routes=7,decisions=32,impact=27,export=True,keyboard=True,overflow=False,errors=errors,failed=failed))
   context.close()
  browser.close()
 print(json.dumps(results,indent=2));Path(f'qa-results/v2-{engine}.json').write_text(json.dumps(results,indent=2))

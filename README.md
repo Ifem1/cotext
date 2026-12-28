@@ -6,9 +6,9 @@ This focused upgrade uses Meko Context Engine on YugabyteDB for authoritative pr
 
 ## Judge walkthrough
 
-**[Open the public interactive judge workspace](https://cotext-judge.vercel.app/)** (no login or API key). Inspect recorded Meko decisions, download a linked audit, and test approval, scope and revocation in a **clearly labeled local simulation**. Public website has no private API or Meko credentials; the actual SDK and protected private lab execute Meko operations.
+**[Open the primary correction workspace](https://cotext-judge.vercel.app/v2/)** (no login or API key). Inspect recorded Meko decisions, download a linked audit, and test approval, scope and revocation in a **clearly labeled local simulation**. Public website has no private API or Meko credentials; the actual SDK and protected private lab execute Meko operations.
 
-### Focused correction workspace
+### Product workspace and independent evidence
 
 [Open the focused correction workspace](https://cotext-judge.vercel.app/v2/) or open `/v2/` from the locally served judge site. It contains 32 authentic native recorded decision histories: four pre-fix calibration cases, 27 confirmed held-out cases, and one linked reconsideration under a later policy. One held-out request stayed unresolved and was never resubmitted. The original annotation workspace and all historical evidence remain available from the sidebar.
 
@@ -16,6 +16,8 @@ This focused upgrade uses Meko Context Engine on YugabyteDB for authoritative pr
 - Change history: 27 older policy references were identified precisely; all 31 original rows remained unchanged after adding the linked reconsideration.
 - Compare actual results: 19/28 native strict agreement, 20/28 durable file; 27/27 paired dispositions identical. Both had zero false supported dispositions in the small frozen holdout. This is not proof of superior accuracy or adoption.
 - [Reproducible focused results and limits](docs/V2_RESULTS.md), [dataset protocol](docs/V2_DATASET.md), [native evidence export](experiments/v2/reconsider-native-audit-and-impact.json), [source/model/verification script](scripts/v2/verify-evidence.mjs). 
+
+**Supplemental controlled evidence:** [final audit corrections and reproducible results](docs/FINAL_AUDIT_UPGRADE.md). Six additional native Meko histories and four separate scripted reviewer-action records are inspectable alongside the original 32. The classifier no longer automatically rejects a confirmed amount merely because an unrelated target appears. No new model inference or independent human review is claimed. A policy-only experiment preserved the outcome; source-only and claim-only changes were recorded independently.
 
 The protected reviewer lab is deliberately isolated and accepts only authored synthetic scenarios. No public Meko write credentials; the public UI imports captured records and labels the local simulation.
 
@@ -29,7 +31,7 @@ node scripts/v2/verify-evidence.mjs
 python3 -m http.server 8000 --directory judge
 ```
 
-Open http://127.0.0.1:8000 (read-only historical viewer and local sandbox).
+Open http://127.0.0.1:8000/v2/ (primary correction workspace). The earlier annotation viewer remains at `/history/`.
 
 ### Live integration
 
@@ -64,12 +66,12 @@ llama-server -m qwen2.5-1.5b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 7789 -
 
 All passages are synthetic test cases; no employer or customer data. Logical identities share one Meko account, not separate human access-control roles. The private lab must remain protected and must not expose unrestricted access to the Meko credential. Public viewer is not a live Meko session. MIT license.
 ### Judge and submission materials
-- [Public judge workspace](https://cotext-judge.vercel.app/) — historical native evidence and local sandbox.
+- [Primary judge workspace](https://cotext-judge.vercel.app/v2/) — recorded native evidence, decision review and separate local sandbox. The earlier annotation validation is historical.
 - [Browser regression results](evidence/judge-browser-results.json) · [passing Chromium and unit CI](https://github.com/Ifem1/cotext/actions/runs/52268466859).
 - [Focused demo production notes](docs/DEMO_V2.md) · [Original annotation demo notes](docs/DEMO.md) · [Submission draft](docs/SUBMISSION.md).
 
 ### Operational safety / recovery
-Persist each agent-scoped UUID before dispatch. After an ambiguous response use `CotextClient.recoverRequest(agent, requestId)` or the private lab's recover control instead of submitting again. Unverified or conflicting trace data, model errors and unsupported reference-model relations yield HOLD or UNRESOLVED. The reference local model supports nationality only; other relations require an appropriately tested callback. Exact case categories are caller-supplied, not autonomously verified. A conflicting latest policy version fails closed and requires an authorized reviewer to reconcile the datapack.
+Persist each agent-scoped UUID before dispatch. After an ambiguous response use `CotextClient.recoverRequest(agent, requestId)` or the private lab's recover control instead of submitting again. Unverified or conflicting trace data, model errors and unsupported reference-model relations yield HOLD or UNRESOLVED. The reference local model supports nationality only; other relations require an appropriately tested callback. In the original annotation SDK, exact case categories are caller-supplied. The focused document workflow derives conservative classification signals from original source text; neither establishes factual truth without evidence and review. A conflicting latest policy version fails closed and requires an authorized reviewer to reconcile the datapack.
 For a new caller-generated UUID, explicitly set `freshRequest:true` for the first dispatch only (the official Meko deterministic seed supports a newly-created, not-yet-readable conversation). If the outcome is uncertain use `recoverRequest`; do not reuse the fresh flag. The example uses `COTEXT_REQUEST_ID` only for recovery. A normal RPC fault with no explicit fresh seeded request produces UNRESOLVED without writing.
 
 ### Final adversarial audit
