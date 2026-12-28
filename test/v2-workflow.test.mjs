@@ -19,3 +19,11 @@ test('wrong scope skips inference and rejects unauthorized model result',async t
 test('recover is read-only and identifies stage, never auto-dispatches missing result',async t=>{const {store}=await workspace(t),id=uuid(),w=new WorkflowV2(store);assert.equal((await w.recover(id)).status,'UNRESOLVED');await w.prepare(base,{requestId:id,fresh:true});const r=await w.recover(id);assert.equal(r.stage,'source');assert.equal(r.confirmed,true);assert.equal((await store.lookup('verify',id)).envelope,null)});
 test('impact identifies exact prior policy only and preserves decisions',async t=>{const {store}=await workspace(t),w=new WorkflowV2(store);const p=validatePolicy(rule),id1=uuid(),id2=uuid();await w.prepare(base,{requestId:id1,fresh:true});await w.complete(id1,{fresh:true});const a=await w.audit(id1,{fresh:true});await w.prepare({...base,id:'P1',project:proc.project,workflow:proc.workflow,channel:'invoice'},{requestId:id2,fresh:true});await w.complete(id2,{fresh:true});await w.audit(id2,{fresh:true});await store.approve({...rule,version:2,previousHash:p.hash,status:'revoked'},{expectedVersion:1,fresh:true,requestId:uuid()});const impact=await w.impact(rule.id,1);assert.equal(impact.examined,2);assert.equal(impact.affected.length,1);assert.equal(impact.affected[0].evaluationId,a.evaluationId);assert.equal((await w.audit(id1,{fresh:false})).policy.version,1)});
 test('pure impact cannot conflate other scopes or versions',()=>{let p=validatePolicy(rule),latest=validatePolicy({...rule,version:2,previousHash:p.hash});const x=impactFor([{id:'A',evaluationId:'a',project:'CAREER',channel:'resume',policy:{id:p.id,hash:p.hash}},{id:'B',evaluationId:'b',policy:{id:p.id,hash:latest.hash}},{id:'C',evaluationId:'c',policy:{id:proc.id,hash:p.hash}}],p,latest);assert.equal(x.examined,3);assert.deepEqual(x.affected.map(r=>r.decisionId),['A'])});
+
+test('development regressions: negative realized savings and other accountable leader cannot be supported',async()=>{
+  const {getCase}=await import('../lib/v2/fixtures.mjs');
+  const {classifyEvidence}=await import('../lib/v2/domain.mjs');
+  for(const id of ['D01','D03']){
+    const classification=classifyEvidence(getCase(id)); assert.ok(classification.signals.some(x=>x.severity==='reject'),id);
+  }
+});

@@ -5,3 +5,5 @@ $('send').onclick=async()=>{if(busy||!$('consent').checked){$('state').textConte
  for(let i=0;i<requests.length;i+=2){const part=await Promise.all(requests.slice(i,i+2).map(async x=>{try{const r=await fetch('/api/workflow',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({...x,consent:true})});let data=await r.json();return {request:x.requestId??null,fixture:x.fixtureId??null,action:x.action,http:r.status,data};}catch{return {request:x.requestId??null,action:x.action,error:'Outcome unknown; recover original request ID, never blindly retry'}}}));results.push(...part);$('result').textContent=JSON.stringify(results,null,2)}
  busy=false;$('send').disabled=false;$('state').textContent='Batch completed. Inspect any unresolved responses before continuing.';$('consent').checked=false;
 };$('clear').onclick=()=>{if(!busy)$('result').textContent=''};
+
+$('download').onclick=()=>{if(!$('result').textContent)return;const a=document.createElement('a');a.download='cotext-native-'+Date.now()+'.json';a.href=URL.createObjectURL(new Blob([$('result').textContent],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
