@@ -1,0 +1,92 @@
+[
+  {
+    "scene": 1,
+    "duration": 11.1,
+    "headline": "One mistake. Three documents.",
+    "narration": "One AI agent turns a savings target into an achievement. Then another repeats it in the cover letter. And another on LinkedIn. One correction becomes three reviews.",
+    "evidence": "Original illustrative fictional professional-document scenario; no customer data.",
+    "start": 0,
+    "spoken": 10.548662
+  },
+  {
+    "scene": 2,
+    "duration": 11.766666666666667,
+    "headline": "Correct once. Carry it forward.",
+    "narration": "Meet Cotext. A reviewer approves a correction once, and agents can retrieve it in the right project. When guidance changes, Cotext finds the earlier decisions that need another look.",
+    "evidence": "Actual Cotext upgraded overview (32 captured native histories).",
+    "start": 11.1,
+    "spoken": 11.225397
+  },
+  {
+    "scene": 3,
+    "duration": 13.8,
+    "headline": "The source comes first.",
+    "narration": "Here is an actual synthetic decision. A claim says two point four million dollars was achieved. The source only confirms a revised amount. Cotext records the exact question, source, policy and the unsupported outcome.",
+    "evidence": "Native H01: source fc0c060d6a00ead0ec8a5958053dc785; audit 0ddc108962a0645ff14c28977085e1e2.",
+    "start": 22.866666666666667,
+    "spoken": 13.23873
+  },
+  {
+    "scene": 4,
+    "duration": 12.8,
+    "headline": "Shared, not blindly copied.",
+    "narration": "Meko holds the promoted correction and immutable artifact. Three logical agents record the source, model proposal and audit in separate conversations. They share the current approved rule, not every instruction.",
+    "evidence": "Confirmed CAREER v1 and PROCUREMENT v1 policy artifacts, separate source/verify/audit sessions; explanatory illustration.",
+    "start": 36.66666666666667,
+    "spoken": 12.251338
+  },
+  {
+    "scene": 5,
+    "duration": 13.433333333333334,
+    "headline": "What changed? Who is affected?",
+    "narration": "Now the reviewer approves a later correction. Cotext examines thirty one recorded decisions and identifies precisely twenty seven that reference the old career rule. The unrelated procurement and civic cases are excluded.",
+    "evidence": "Actual impact workspace; native exact impact query after version 2; 27/31 initially examined.",
+    "start": 49.46666666666667,
+    "spoken": 12.891156
+  },
+  {
+    "scene": 6,
+    "duration": 14.466666666666667,
+    "headline": "Reconsider. Never overwrite.",
+    "narration": "A newer signed source confirms one point one million dollars. A real local model supports the revised claim under version two. Cotext links that new decision directly to the earlier unsupported claim. Both histories stay intact.",
+    "evidence": "Actual R01 linked reconsideration, audit ae604283ec34ff2059aadede41486627; H01 remains unchanged.",
+    "start": 62.900000000000006,
+    "spoken": 13.926213
+  },
+  {
+    "scene": 7,
+    "duration": 15.866666666666667,
+    "headline": "Recover without repeating.",
+    "narration": "We deliberately refreshed the protected reviewer workspace mid-run. Cotext retained the original request, blocked duplicate submission, and recovered source, verification and audit separately. An unknown source in the benchmark is left unresolved, rather than silently rewritten.",
+    "evidence": "Actual protected P01 browser smoke, three native stage references; H10 preserved unknown.",
+    "start": 77.36666666666667,
+    "spoken": 15.319909
+  },
+  {
+    "scene": 8,
+    "duration": 15.733333333333333,
+    "headline": "Evidence, not inflated claims.",
+    "narration": "On twenty eight frozen synthetic cases, Meko completed twenty seven and matched nineteen reference labels. A strong versioned file completed all twenty eight and matched twenty. Neither produced false supported dispositions. No model accuracy advantage.",
+    "evidence": "Computed holdout-metrics.json; same Qwen checkpoint, 27/27 paired outcomes.",
+    "start": 93.23333333333335,
+    "spoken": 15.185125
+  },
+  {
+    "scene": 9,
+    "duration": 13.0,
+    "headline": "Every decision has a history.",
+    "narration": "Browse thirty two native histories, inspect the original policy and model inputs, and download the audit report. The public sandbox is explicitly a simulation; private review operations remain protected.",
+    "evidence": "Actual audit report and exported evidence. Public viewer read-only; protected live workspace separate.",
+    "start": 108.96666666666668,
+    "spoken": 12.453787
+  },
+  {
+    "scene": 10,
+    "duration": 10.433333333333334,
+    "headline": "Correct once. Explain every decision.",
+    "narration": "Cotext keeps the correction, the evidence, and the consequences connected. Correct once. Carry it forward. And when the facts change, know what needs to change too.",
+    "evidence": "Public judge site and public repository; actual historical evidence.",
+    "start": 121.96666666666668,
+    "spoken": 9.903084
+  }
+]

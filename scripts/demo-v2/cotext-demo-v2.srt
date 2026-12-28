@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:03,907
+One AI agent turns a savings target into an achievement.
+
+2
+00:00:03,907 --> 00:00:07,814
+Then another repeats it in the cover letter. And another
+
+3
+00:00:07,814 --> 00:00:10,549
+on LinkedIn. One correction becomes three reviews.
+
+4
+00:00:11,100 --> 00:00:14,971
+Meet Cotext. A reviewer approves a correction once, and agents
+
+5
+00:00:14,971 --> 00:00:18,842
+can retrieve it in the right project. When guidance changes,
+
+6
+00:00:18,842 --> 00:00:22,325
+Cotext finds the earlier decisions that need another look.
+
+7
+00:00:22,867 --> 00:00:26,760
+Here is an actual synthetic decision. A claim says two
+
+8
+00:00:26,760 --> 00:00:30,654
+point four million dollars was achieved. The source only confirms
+
+9
+00:00:30,654 --> 00:00:34,548
+a revised amount. Cotext records the exact question, source, policy
+
+10
+00:00:34,548 --> 00:00:36,105
+and the unsupported outcome.
+
+11
+00:00:36,667 --> 00:00:40,750
+Meko holds the promoted correction and immutable artifact. Three logical
+
+12
+00:00:40,750 --> 00:00:44,834
+agents record the source, model proposal and audit in separate
+
+13
+00:00:44,834 --> 00:00:48,918
+conversations. They share the current approved rule, not every instruction.
+
+14
+00:00:49,467 --> 00:00:53,495
+Now the reviewer approves a later correction. Cotext examines thirty
+
+15
+00:00:53,495 --> 00:00:57,524
+one recorded decisions and identifies precisely twenty seven that reference
+
+16
+00:00:57,524 --> 00:01:01,552
+the old career rule. The unrelated procurement and civic cases
+
+17
+00:01:01,552 --> 00:01:02,358
+are excluded.
+
+18
+00:01:02,900 --> 00:01:06,768
+A newer signed source confirms one point one million dollars.
+
+19
+00:01:06,768 --> 00:01:10,637
+A real local model supports the revised claim under version
+
+20
+00:01:10,637 --> 00:01:14,505
+two. Cotext links that new decision directly to the earlier
+
+21
+00:01:14,505 --> 00:01:16,826
+unsupported claim. Both histories stay intact.
+
+22
+00:01:17,367 --> 00:01:21,622
+We deliberately refreshed the protected reviewer workspace mid-run. Cotext retained
+
+23
+00:01:21,622 --> 00:01:25,878
+the original request, blocked duplicate submission, and recovered source, verification
+
+24
+00:01:25,878 --> 00:01:30,133
+and audit separately. An unknown source in the benchmark is
+
+25
+00:01:30,133 --> 00:01:32,687
+left unresolved, rather than silently rewritten.
+
+26
+00:01:33,233 --> 00:01:37,572
+On twenty eight frozen synthetic cases, Meko completed twenty seven
+
+27
+00:01:37,572 --> 00:01:41,911
+and matched nineteen reference labels. A strong versioned file completed
+
+28
+00:01:41,911 --> 00:01:46,249
+all twenty eight and matched twenty. Neither produced false supported
+
+29
+00:01:46,249 --> 00:01:48,418
+dispositions. No model accuracy advantage.
+
+30
+00:01:48,967 --> 00:01:53,261
+Browse thirty two native histories, inspect the original policy and
+
+31
+00:01:53,261 --> 00:01:57,555
+model inputs, and download the audit report. The public sandbox
+
+32
+00:01:57,555 --> 00:02:01,420
+is explicitly a simulation; private review operations remain protected.
+
+33
+00:02:01,967 --> 00:02:05,776
+Cotext keeps the correction, the evidence, and the consequences connected.
+
+34
+00:02:05,776 --> 00:02:09,584
+Correct once. Carry it forward. And when the facts change,
+
+35
+00:02:09,584 --> 00:02:11,870
+know what needs to change too.

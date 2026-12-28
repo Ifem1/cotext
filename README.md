@@ -10,7 +10,7 @@ This focused upgrade uses Meko Context Engine on YugabyteDB for authoritative pr
 
 ### Focused correction workspace
 
-On the upgrade branch, open `/v2/` from the locally served judge site. It contains 32 authentic native recorded decision histories: four pre-fix calibration cases, 27 confirmed held-out cases, and one linked reconsideration under a later policy. One held-out request stayed unresolved and was never resubmitted. The existing public release remains separate until the new release is validated.
+[Open the focused correction workspace](https://cotext-judge.vercel.app/v2/) or open `/v2/` from the locally served judge site. It contains 32 authentic native recorded decision histories: four pre-fix calibration cases, 27 confirmed held-out cases, and one linked reconsideration under a later policy. One held-out request stayed unresolved and was never resubmitted. The original annotation workspace and all historical evidence remain available from the sidebar.
 
 - Watch the source, exact question, signed version hash, local model proposal and native audit lineage.
 - Change history: 27 older policy references were identified precisely; all 31 original rows remained unchanged after adding the linked reconsideration.
@@ -66,7 +66,7 @@ All passages are synthetic test cases; no employer or customer data. Logical ide
 ### Judge and submission materials
 - [Public judge workspace](https://cotext-judge.vercel.app/) — historical native evidence and local sandbox.
 - [Browser regression results](evidence/judge-browser-results.json) · [passing Chromium and unit CI](https://github.com/Ifem1/cotext/actions/runs/52268466859).
-- [Demo production notes](docs/DEMO.md) · [Submission draft](docs/SUBMISSION.md).
+- [Focused demo production notes](docs/DEMO_V2.md) · [Original annotation demo notes](docs/DEMO.md) · [Submission draft](docs/SUBMISSION.md).
 
 ### Operational safety / recovery
 Persist each agent-scoped UUID before dispatch. After an ambiguous response use `CotextClient.recoverRequest(agent, requestId)` or the private lab's recover control instead of submitting again. Unverified or conflicting trace data, model errors and unsupported reference-model relations yield HOLD or UNRESOLVED. The reference local model supports nationality only; other relations require an appropriately tested callback. Exact case categories are caller-supplied, not autonomously verified. A conflicting latest policy version fails closed and requires an authorized reviewer to reconcile the datapack.
