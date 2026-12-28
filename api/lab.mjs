@@ -1,6 +1,6 @@
 import {randomUUID} from 'node:crypto';import {CotextClient} from '../lib/cotext.mjs';import {Meko} from '../lib/meko.mjs';import {RULE_ID,safeCase,gate,agents,exceptions,hashOf,reportFrom} from '../lib/governance.mjs';
 const REVIEWER='cotext:reviewer'; const AUDITOR='cotext:auditor';
-const allowed=new Set(['inspect','approve','revoke','run','trace']);
+const allowed=new Set(['inspect','approve','revoke','run','trace','recover']);
 const fail=(res,code,msg)=>res.status(code).json({error:msg});
 async function readConfirmed(m,c,attempts=4){for(let i=0;i<attempts;i++){try{let v=await m.tool('conversation_get',{...c,include_messages:true,limit:10});let report=reportFrom(v,c.conversation_id);if(report)return report;}catch{}if(i+1<attempts)await new Promise(r=>setTimeout(r,500*(i+1)));}return null;}
 export default async function handler(req,res){
@@ -27,6 +27,7 @@ export default async function handler(req,res){
   if(r.superseded)return res.json({...r,historical:true});
   return res.status(r.confirmed?200:202).json(r);
  }
+ if(b.action==='recover'){if(!agents.includes(b.agent)||typeof b.requestId!=='string'||!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(b.requestId))return fail(res,400,'Invalid pending request reference');const r=await new CotextClient(m).recoverRequest(b.agent,b.requestId);return res.status(r.confirmed?200:202).json(r);}
  if(b.action==='trace'){if(!agents.includes(b.agent)||typeof b.trace!=='string'||!/^[0-9a-f]{32}$/.test(b.trace))return fail(res,400,'Invalid trace reference');const r=await new CotextClient(m).restore(b.trace,b.agent);return res.status(r.confirmed?200:202).json(r);}
 
  }catch(e){return fail(res,502,'Meko could not verify the operation. Do not repeat a review action until refreshing the registry.');}

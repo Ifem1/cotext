@@ -4,7 +4,7 @@ url=os.environ.get("COTEXT_JUDGE_URL","http://127.0.0.1:8000/")
 results=[]
 os.makedirs("qa-results/screens",exist_ok=True)
 with sync_playwright() as p:
- browser=p.chromium.launch(headless=True)
+ browser=getattr(p,os.environ.get('COTEXT_BROWSER','chromium')).launch(headless=True)
  for width,height in [(360,800),(390,844),(768,1024),(1280,900)]:
   context=browser.new_context(viewport={"width":width,"height":height},accept_downloads=True)
   page=context.new_page();errors=[];failed=[];requests=[]

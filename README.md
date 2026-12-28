@@ -53,3 +53,6 @@ All passages are synthetic test cases; no employer or customer data. Logical ide
 - [Public judge workspace](https://cotext-judge.vercel.app/) — historical native evidence and local sandbox.
 - [Browser regression results](evidence/judge-browser-results.json) · [passing Chromium and unit CI](https://github.com/Ifem1/cotext/actions/runs/52268466859).
 - [Demo production notes](docs/DEMO.md) · [Submission draft](docs/SUBMISSION.md).
+
+### Operational safety / recovery
+Persist each agent-scoped UUID before dispatch. After an ambiguous response use `CotextClient.recoverRequest(agent, requestId)` or the private lab's recover control instead of submitting again. Unverified or conflicting trace data, model errors and unsupported reference-model relations yield HOLD or UNRESOLVED. The reference local model supports nationality only; other relations require an appropriately tested callback. Exact case categories are caller-supplied, not autonomously verified. A conflicting latest policy version fails closed and requires an authorized reviewer to reconcile the datapack.

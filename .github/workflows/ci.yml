@@ -1,7 +1,7 @@
 name: Cotext checks
 on:
   push:
-    branches: [main]
+    branches: [main, audit/failure-recovery]
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,13 +13,19 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: node --version && npm test
   judge-browser:
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: python3 -m venv .qa && .qa/bin/pip install playwright==1.62.0
-      - run: .qa/bin/python -m playwright install --with-deps chromium
+      - run: .qa/bin/python -m playwright install --with-deps ${{ matrix.browser }}
       - name: Serve static judge and test four widths, trace replay, sandbox and keyboard
+        env:
+          COTEXT_BROWSER: ${{ matrix.browser }}
         run: |
           python3 -m http.server 8000 --bind 127.0.0.1 --directory judge &
           PID=$!
@@ -30,5 +36,19 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: cotext-judge-qa
+          name: cotext-judge-qa-${{ matrix.browser }}
           path: qa-results/
+      - name: Simulate an interrupted private lab request and browser reload
+        if: matrix.browser == 'chromium'
+        run: |
+          python3 -m http.server 8001 --bind 127.0.0.1 --directory web &
+          PID=$!
+          trap 'kill $PID || true' EXIT
+          for i in {1..15}; do curl --fail --silent http://127.0.0.1:8001/ >/dev/null && break; sleep 1; done
+          .qa/bin/python test/browser/private-recovery-qa.py
+      - name: Hosted public judge smoke test (read-only, no paid API)
+        if: matrix.browser == 'chromium'
+        env:
+          COTEXT_JUDGE_URL: https://cotext-judge.vercel.app/
+          COTEXT_BROWSER: chromium
+        run: .qa/bin/python test/browser/judge-qa.py
