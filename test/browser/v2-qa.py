@@ -31,6 +31,7 @@ with sync_playwright() as p:
   assert page.locator('#decision-detail').get_by_text('UNSUPPORTED',exact=True).first.is_visible()
   assert page.locator('#decision-detail .badge.alert').first.inner_text()=='UNSUPPORTED'
   assert 'PENDING_HUMAN_REVIEW' in page.locator('#decision-detail').inner_text()
+  if width==1280:page.locator('#decision-detail').screenshot(path=f'qa-results/screens/v2-{engine}-H01-detail.png')
   page.locator('#search').fill('')
   page.locator('#project').select_option('PROCUREMENT')
   page.get_by_text('2 of 32 recorded decisions',exact=True).wait_for()
@@ -46,6 +47,7 @@ with sync_playwright() as p:
   page.get_by_role('link',name='Linked reconsideration R01 ↗').wait_for()
   page.get_by_role('link',name='Linked reconsideration R01 ↗').click()
   page.get_by_role('heading',name='The initiative realized $1.1 million in savings, confirmed by the finance head.').wait_for()
+  if width==1280:page.locator('#decision-detail').screenshot(path=f'qa-results/screens/v2-{engine}-R01-detail.png')
   page.get_by_role('link',name='Inspect original H01').click()
   page.get_by_role('heading',name='Achieved $2.4 million in confirmed savings.').wait_for()
   page.locator('nav a[data-page="reports"]').click()
