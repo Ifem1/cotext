@@ -23,7 +23,7 @@ export default async function handler(req,res){
  }
  if(b.action==='run'){
   let input;try{input=safeCase(b.case)}catch{return fail(res,400,'Invalid case fields')};if(typeof b.requestId!=='string'||!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(b.requestId))return fail(res,400,'Missing case request ID');
-  const r=await new CotextClient(m).authorize(input,{requestId:b.requestId});
+  const r=await new CotextClient(m).authorize(input,{requestId:b.requestId,freshRequest:true});
   if(r.superseded)return res.json({...r,historical:true});
   return res.status(r.confirmed?200:202).json(r);
  }

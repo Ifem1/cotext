@@ -38,7 +38,7 @@ with sync_playwright() as p:
  assert len([c for c in calls if c["action"]=="run"])==2
  assert page.evaluate("localStorage.getItem('cotext-pending-request')") is None
  # If durable storage is unavailable, no outbound decision is sent.
- page.evaluate("Storage.prototype.setItem=()=>{throw new Error('storage denied')}")
+ page.evaluate("() => { Storage.prototype.setItem=()=>{throw new Error('storage denied')}; }")
  before=len(calls);page.locator("#runCheck").click();page.locator("#resultBody").get_by_text("Decision not confirmed").wait_for()
  assert len(calls)==before
  print(json.dumps({"fixture":"simulated network outage; no Meko calls","reload_recovery":True,"same_id":True,"duplicate_run":False,"unknown_retained":True,"set_aside_resume":True,"storage_failure_no_write":True,"requests":[c["action"] for c in calls]},indent=2))
