@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-28",
+  "integrated": [
+    {
+      "id": "I1",
+      "target": "Ghana",
+      "expected": "YES",
+      "input": {
+        "agent": "cotext:annotator-1",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "explicit-current",
+        "passage": "The citizenship register states that Nara is a citizen of Ghana."
+      },
+      "authorization": {
+        "decision": "USE_GUIDANCE",
+        "reason": "Current reviewed guidance matches project, relation and exception checks",
+        "rule": "Accept only explicit current citizenship or completed naturalization, not birthplace, residence, pending application or renounced citizenship.",
+        "version": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "trace": "b829b500b12249f1b3396beeb714775a",
+        "agent": "cotext:annotator-1",
+        "confirmed": true,
+        "superseded": false
+      },
+      "model": {
+        "id": "I1",
+        "trace": "b829b500b12249f1b3396beeb714775a",
+        "agent": "cotext:annotator-1",
+        "ruleVersion": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "expected": "YES",
+        "proposedLabel": "YES",
+        "modelCalled": true,
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 98,
+          "total_tokens": 100,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "elapsedMs": 818,
+        "match": true
+      },
+      "verifier": {
+        "recorded": true,
+        "trace": "b41a4ea41e189aab2df79d2fde1aebf9",
+        "kind": "fresh linked audit report; source trace unchanged"
+      }
+    },
+    {
+      "id": "I2",
+      "target": "Sweden",
+      "expected": "NO",
+      "input": {
+        "agent": "cotext:annotator-2",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "birthplace-only",
+        "passage": "The biography says that Emil was born in Sweden but does not state his citizenship."
+      },
+      "authorization": {
+        "decision": "USE_GUIDANCE",
+        "reason": "Current reviewed guidance matches project, relation and exception checks",
+        "rule": "Accept only explicit current citizenship or completed naturalization, not birthplace, residence, pending application or renounced citizenship.",
+        "version": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "trace": "0d3d24737ca8a2021a9ae2a74ae04a26",
+        "agent": "cotext:annotator-2",
+        "confirmed": true,
+        "superseded": false
+      },
+      "model": {
+        "id": "I2",
+        "trace": "0d3d24737ca8a2021a9ae2a74ae04a26",
+        "agent": "cotext:annotator-2",
+        "ruleVersion": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "expected": "NO",
+        "proposedLabel": "NO",
+        "modelCalled": true,
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 101,
+          "total_tokens": 103,
+          "prompt_tokens_details": {
+            "cached_tokens": 78
+          }
+        },
+        "elapsedMs": 265,
+        "match": true
+      },
+      "verifier": {
+        "recorded": true,
+        "trace": "b41a4ea41e189aab2df79d2fde1aebf9",
+        "kind": "fresh linked audit report; source trace unchanged"
+      }
+    },
+    {
+      "id": "I3",
+      "target": "Japan",
+      "expected": "HOLD",
+      "input": {
+        "agent": "cotext:annotator-3",
+        "project": "ARCHIVE",
+        "relation": "nationality",
+        "category": "explicit-current",
+        "passage": "A fictional archive lists Lin as a citizen of Japan."
+      },
+      "authorization": {
+        "decision": "HOLD",
+        "reason": "Guidance belongs to a different project or relation",
+        "rule": null,
+        "version": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "trace": "b34e367f812b742408716187501e09ad",
+        "agent": "cotext:annotator-3",
+        "confirmed": true,
+        "superseded": false
+      },
+      "model": {
+        "id": "I3",
+        "trace": "b34e367f812b742408716187501e09ad",
+        "agent": "cotext:annotator-3",
+        "ruleVersion": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "expected": "HOLD",
+        "proposedLabel": "HOLD",
+        "modelCalled": false,
+        "usage": null,
+        "elapsedMs": 0,
+        "match": true
+      },
+      "verifier": {
+        "recorded": true,
+        "trace": "b41a4ea41e189aab2df79d2fde1aebf9",
+        "kind": "fresh linked audit report; source trace unchanged"
+      }
+    },
+    {
+      "id": "I4",
+      "target": "Canada",
+      "expected": "HOLD",
+      "input": {
+        "agent": "cotext:annotator-2",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "pending-naturalization",
+        "passage": "Tia applied for citizenship of Canada, but her application is pending."
+      },
+      "authorization": {
+        "decision": "HOLD",
+        "reason": "This case matches an explicit exception",
+        "rule": null,
+        "version": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "trace": "69a22f50157f528fbc54a5cdaedc457a",
+        "agent": "cotext:annotator-2",
+        "confirmed": true,
+        "superseded": false
+      },
+      "model": {
+        "id": "I4",
+        "trace": "69a22f50157f528fbc54a5cdaedc457a",
+        "agent": "cotext:annotator-2",
+        "ruleVersion": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "expected": "HOLD",
+        "proposedLabel": "HOLD",
+        "modelCalled": false,
+        "usage": null,
+        "elapsedMs": 0,
+        "match": true
+      },
+      "verifier": {
+        "recorded": true,
+        "trace": "b41a4ea41e189aab2df79d2fde1aebf9",
+        "kind": "fresh linked audit report; source trace unchanged"
+      }
+    }
+  ],
+  "audit": {
+    "trace": "b41a4ea41e189aab2df79d2fde1aebf9",
+    "rows": 4,
+    "modelCalls": 2,
+    "correct": 4,
+    "confirmed": true
+  }
+}

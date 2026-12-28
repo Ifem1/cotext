@@ -1,4 +1,4 @@
-import {randomUUID} from 'node:crypto';import {Meko} from '../lib/meko.mjs';import {RULE_ID,safeCase,gate,agents,exceptions,hashOf,reportFrom} from '../lib/governance.mjs';
+import {randomUUID} from 'node:crypto';import {CotextClient} from '../lib/cotext.mjs';import {Meko} from '../lib/meko.mjs';import {RULE_ID,safeCase,gate,agents,exceptions,hashOf,reportFrom} from '../lib/governance.mjs';
 const REVIEWER='cotext:reviewer'; const AUDITOR='cotext:auditor';
 const allowed=new Set(['inspect','approve','revoke','run','trace']);
 const fail=(res,code,msg)=>res.status(code).json({error:msg});
@@ -6,7 +6,7 @@ async function readConfirmed(m,c,attempts=4){for(let i=0;i<attempts;i++){try{let
 export default async function handler(req,res){
  res.setHeader('Cache-Control','no-store');
  if(req.method!=='POST')return fail(res,405,'POST required');
- if(process.env.VERCEL_ENV!=='preview'&&process.env.COTEXT_LAB_ENABLED!=='true')return fail(res,403,'Private live lab is disabled. View the historical evidence instead.');
+ if(process.env.VERCEL_ENV!=='preview'&&!(process.env.COTEXT_LAB_ENABLED==='true'&&!process.env.VERCEL_ENV&&/^(localhost|127\.0\.0\.1)(:\d+)?$/.test(req.headers.host||'')))return fail(res,403,'Private live lab is disabled. View the historical evidence instead.');
  const origin=req.headers.origin;let good=false;try{good=!!origin&&new URL(origin).host===req.headers.host;}catch{}if(!good)return fail(res,403,'Same-origin requests only');
  let b=req.body;try{if(typeof b==='string')b=JSON.parse(b)}catch{return fail(res,400,'Invalid request')}
  if(!b||!allowed.has(b.action)||JSON.stringify(b).length>5000)return fail(res,400,'Invalid request');
@@ -22,13 +22,12 @@ export default async function handler(req,res){
   const registry=await m.approve(c,policy);await m.event(c,'Explicit reviewer action: '+b.action,{version:registry.active.version,hash:registry.active.hash,status:registry.active.status},'Reviewer action created append-only immutable policy version.');return res.json({...registry,trace:c.conversation_id});
  }
  if(b.action==='run'){
-  let input;try{input=safeCase(b.case)}catch{return fail(res,400,'Invalid case fields')};if(typeof b.requestId!=='string'||!/^[0-9a-f-]{36}$/.test(b.requestId))return fail(res,400,'Missing case request ID');
-  const inputHash=hashOf(Buffer.from(JSON.stringify(input)));const c=await m.session(input.agent,'Annotation context check','cotext-run-'+b.requestId);const existing=await readConfirmed(m,c,1);if(existing){if(existing.inputHash!==inputHash)return fail(res,409,'Request ID already belongs to another case');return res.json({...existing,confirmed:true});}
-  const registry=await m.registry(c);const result=gate(registry.active,input);let report={...result,agent:input.agent,project:input.project,relation:input.relation,category:input.category,rule:result.applied?registry.active.rule:null,version:registry.active?.version||null,artifact:registry.active?.hash||null,trace:c.conversation_id,kind:'context authorization, not model label',inputHash};
-  try{await m.event(c,input.passage,report,report.reason,b.requestId)}catch{return res.status(202).json({trace:c.conversation_id,agent:input.agent,confirmed:false,decision:'UNRESOLVED',reason:'Write outcome unknown; restore this trace to reconcile',kind:'context authorization, not model label'});}
-  const verified=await readConfirmed(m,c);if(!verified)return res.status(202).json({trace:c.conversation_id,agent:input.agent,confirmed:false,decision:'UNRESOLVED',reason:'Trace accepted but not readable yet; restore instead of repeating the case',kind:'context authorization, not model label'});
-  return res.json({...verified,confirmed:true});
+  let input;try{input=safeCase(b.case)}catch{return fail(res,400,'Invalid case fields')};if(typeof b.requestId!=='string'||!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(b.requestId))return fail(res,400,'Missing case request ID');
+  const r=await new CotextClient(m).authorize(input,{requestId:b.requestId});
+  if(r.superseded)return res.json({...r,historical:true});
+  return res.status(r.confirmed?200:202).json(r);
  }
- if(b.action==='trace'){if(!agents.includes(b.agent)||typeof b.trace!=='string'||!/^[0-9a-f]{32}$/.test(b.trace))return fail(res,400,'Invalid trace reference');let report=await readConfirmed(m,{agent_id:b.agent,conversation_id:b.trace},4);if(!report)return res.status(202).json({trace:b.trace,agent:b.agent,confirmed:false,decision:'UNRESOLVED',reason:'Original trace is not yet confirmed. Restore later.',kind:'context authorization, not model label'});let current=null;try{current=(await m.registry({agent_id:b.agent,conversation_id:b.trace})).active}catch{}return res.json({...report,confirmed:true,historical:true,currentVersion:current?.version||null,currentStatus:current?.status||'unverified',superseded:!current||current.hash!==report.artifact});}
+ if(b.action==='trace'){if(!agents.includes(b.agent)||typeof b.trace!=='string'||!/^[0-9a-f]{32}$/.test(b.trace))return fail(res,400,'Invalid trace reference');const r=await new CotextClient(m).restore(b.trace,b.agent);return res.status(r.confirmed?200:202).json(r);}
+
  }catch(e){return fail(res,502,'Meko could not verify the operation. Do not repeat a review action until refreshing the registry.');}
 }

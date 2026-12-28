@@ -1,11 +1,51 @@
 # Cotext
 
-**Correct once. Carry it forward.** Cotext governs shared guidance for AI annotation workflows. A reviewer promotes a scoped correction; independent logical agents retrieve the current immutable policy, respect exceptions and version revocation, and record the reason for each authorization through Meko Cloud backed by YugabyteDB.
+**Correct once. Carry it forward.** Cotext is a context governance gateway for AI-assisted annotation. A reviewer promotes one scoped correction; distinct logical agents retrieve the current immutable artifact, withhold exceptions and revoked rules, and record explainable decisions through Meko Cloud on YugabyteDB.
 
-This is a [private development preview](https://cotext-validation-ngkmc6y99-ifem1s-projects.vercel.app/), not a submitted entry. The latest hosted desktop flow has verified approval, version revocation, scope/exception hold, native trace reconciliation and refresh recovery. 15 unit tests pass. Native results: 14/14 scoped governance fixtures, zero unsafe applications, four revocation checks, independent checkpoint readback. A simple version-aware rule file matched the accuracy; the benefit is durable cross-agent audit and recovery. In a separate 48-run local-model holdout, fixed rubric 12/16 (3 false approvals), versioned file and Meko's historical verified v2 guidance 13/16 each (0 false approvals). [Methods and limitations](docs/VALIDATION.md). [Continuation](docs/CONTINUATION.md).
+## Judge walkthrough
 
-## Run
+**[Open the public interactive judge workspace](https://cotext-judge.vercel.app/)** (no login or API key). Inspect recorded Meko decisions, download a linked audit, and test approval, scope and revocation in a **clearly labeled local simulation**. Public website has no private API or Meko credentials; the actual SDK and protected private lab execute Meko operations.
 
-Node 22+, `npm test`. Configure a disposable isolated Meko datapack and `MEKO_MCP_TOKEN` in server-only environment variables. Deploy a protected Vercel preview; never expose public unrestricted access to the token-bearing lab. Review desk, agent handoff, evidence ledger. `COTEXT_LAB_ENABLED` is for explicitly protected private environments only. The public release must have a bounded read-only/replay path.
+## Run from source
 
-Native traces reproduce context authorization, not final annotation accuracy or real adoption. Rule scope and exception category are provided as explicit inputs. The model benchmark is separate and uses synthetic examples. No user or employer data used.
+Node 22+ (no Node dependencies required):
+
+```sh
+npm test
+python3 -m http.server 8000 --directory judge
+```
+
+Open http://127.0.0.1:8000 (read-only historical viewer and local sandbox).
+
+### Live integration
+
+1. Sign into [Meko Cloud](https://cloud.mekodata.ai) on its free plan. Create a **new disposable datapack** and API key in Settings. Do not use a production or shared datapack, paste keys into public systems, or commit secrets.
+2. Export server-only `MEKO_MCP_TOKEN` and `MEKO_DATAPACK_ID` in your shell, or load a private local env file. `npm test` uses no credentials.
+3. Run `node scripts/validation/seed-v2.mjs` to persist and approve the initial authored CIVIC policy in your isolated datapack. The validator intentionally writes synthetic test data.
+4. Run llama.cpp locally with the official Qwen2.5-1.5B-Instruct Q4_K_M GGUF model on port 7789, as documented below. Run `node examples/agent.mjs`. The SDK refuses a model call for HOLD/UNRESOLVED/superseded context. A fresh model output is a proposal, not approved ground truth. Recheck current policy before consuming it. Persist the request ID printed by the example.
+5. For full validation run the separate scripts described in [VALIDATION](docs/VALIDATION.md). Never repeat an uncertain write; restore/reconcile the known trace instead.
+
+```sh
+# Download the official Qwen model separately (1.1 GB).
+llama-server -m qwen2.5-1.5b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 7789 -c 1024 -t 4 --n-gpu-layers 0
+```
+
+[Official model](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) · [llama.cpp](https://github.com/ggml-org/llama.cpp) · [Meko MCP reference](https://docs.mekodata.ai/reference/mcp-server/). Model is not redistributed.
+
+## Architecture
+
+`reviewer → promoted Meko memory → immutable rule artifact → SDK authorization gate → local annotation model → native trace + linked audit`
+
+- Meko conversations: distinct logical agent identities and durable decision history.
+- Meko memory/knowledge promotion: a reviewed instruction becomes shared guidance accessible through explicit scope/version checks.
+- Meko artifacts: version-specific SHA-256 identity, no silent rewriting.
+- Native traces: recovery without repeating uncertain operations; original history remains intact.
+- Deterministic gate: explicit project, relation, exception classification and current version. Model proposes the label; does not set governance.
+
+## Verified results and limitations
+
+14/14 native governance fixtures with zero unsafe applications, equal to a strong versioned rule file. First semantic lookup achieved only 7/12 and is retained. Four revoked-rule tests held. One genuine concurrent duplicate test returned the same trace to both clients with only one stored native message. Independent checkpoint readback recovered all 14 rows. In 48 paired local model runs on 16 new authored cases: fixed rubric 12/16 (three false approvals), versioned file and verified Meko historical v2 policy each 13/16 (zero false approvals). Four fresh native SDK cases were linked to two actual local Qwen proposals and two skipped model calls; an independent native Meko audit rechecked and recovered all four. **No accuracy superiority over the strong file baseline or customer adoption claim.**
+
+[Validation methodology](docs/VALIDATION.md) · [Native model integration](evidence/native-model-integration.json) · [Public ledger](judge/evidence/ledger.json) · [Continuation](docs/CONTINUATION.md).
+
+All passages are synthetic test cases; no employer or customer data. Logical identities share one Meko account, not separate human access-control roles. The private lab must remain protected and must not expose unrestricted access to the Meko credential. Public viewer is not a live Meko session. MIT license.

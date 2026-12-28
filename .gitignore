@@ -1,8 +1,4 @@
-.env
-.env.*
-!.env.example
-node_modules/
-models/
-*.gguf
-.vercel/
-public/
+undefined
+.qa/
+qa-results/
+pw-browsers/

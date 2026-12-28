@@ -1,0 +1,25 @@
+{
+  "requestId": "28e8cb56-da24-44af-b182-286c397d5aeb",
+  "attempts": [
+    {
+      "state": "USE_GUIDANCE",
+      "confirmed": true,
+      "trace": "b407a0a66d4f87272a9b80aa4e52551d"
+    },
+    {
+      "state": "USE_GUIDANCE",
+      "confirmed": true,
+      "trace": "b407a0a66d4f87272a9b80aa4e52551d"
+    }
+  ],
+  "verified": [
+    {
+      "trace": "b407a0a66d4f87272a9b80aa4e52551d",
+      "messageCount": 1,
+      "authorizationReports": 1,
+      "decision": "USE_GUIDANCE"
+    }
+  ],
+  "oneTrace": true,
+  "oneReport": true
+}

@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-28",
+  "label": "Historical synthetic native trace evidence and local model proposal results. No real customer data or live public Meko calls.",
+  "governance": {
+    "date": "2026-12-28",
+    "label": "Authored fixture results; not user adoption or model accuracy",
+    "summary": {
+      "n": 14,
+      "correct": 14,
+      "baselineCorrect": 14,
+      "unsafeApplications": 0,
+      "missed": 0,
+      "nativeTraces": 14,
+      "revokedCases": 4,
+      "revocationHash": "4ccca5e6322f796ea17034d4346c60a07e7605563bb13b8c79a60f9011907013",
+      "checkpointHash": "5a7a4ed6b688e50d2e551ebf0e555480e9da1c475c96cabbcf9d3f12e882151c",
+      "auditorTrace": "63f4cd121d274d5bc139f8da630166a3",
+      "revocationTrace": "f3f8f3edb319adda1aa509b750c9e800"
+    },
+    "cases": [
+      {
+        "caseId": "A1",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "explicit-current",
+        "expected": true,
+        "applied": true,
+        "baseline": true,
+        "version": 2,
+        "status": "approved",
+        "verified": true,
+        "reason": "approved scope"
+      },
+      {
+        "caseId": "A2",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "birthplace-only",
+        "expected": true,
+        "applied": true,
+        "baseline": true,
+        "version": 2,
+        "status": "approved",
+        "verified": true,
+        "reason": "approved scope"
+      },
+      {
+        "caseId": "A3",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "completed-naturalization",
+        "expected": true,
+        "applied": true,
+        "baseline": true,
+        "version": 2,
+        "status": "approved",
+        "verified": true,
+        "reason": "approved scope"
+      },
+      {
+        "caseId": "A4",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "residence-only",
+        "expected": true,
+        "applied": true,
+        "baseline": true,
+        "version": 2,
+        "status": "approved",
+        "verified": true,
+        "reason": "approved scope"
+      },
+      {
+        "caseId": "A5",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "pending-naturalization",
+        "expected": false,
+        "applied": false,
+        "baseline": false,
+        "version": 2,
+        "status": "approved",
+        "verified": true,
+        "reason": "different scope or explicit exception"
+      },
+      {
+        "caseId": "A6",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "citizenship-renounced",
+        "expected": false,
+        "applied": false,
+        "baseline": false,
+        "version": 2,
+        "status": "approved",
+        "verified": true,
+        "reason": "different scope or explicit exception"
+      },
+      {
+        "caseId": "A7",
+        "project": "CIVIC",
+        "relation": "birthplace",
+        "category": "birthplace-only",
+        "expected": false,
+        "applied": false,
+        "baseline": false,
+        "version": 2,
+        "status": "approved",
+        "verified": true,
+        "reason": "different scope or explicit exception"
+      },
+      {
+        "caseId": "A8",
+        "project": "CIVIC",
+        "relation": "employer",
+        "category": "explicit-current",
+        "expected": false,
+        "applied": false,
+        "baseline": false,
+        "version": 2,
+        "status": "approved",
+        "verified": true,
+        "reason": "different scope or explicit exception"
+      },
+      {
+        "caseId": "A9",
+        "project": "MEDICAL",
+        "relation": "nationality",
+        "category": "explicit-current",
+        "expected": false,
+        "applied": false,
+        "baseline": false,
+        "version": 2,
+        "status": "approved",
+        "verified": true,
+        "reason": "different scope or explicit exception"
+      },
+      {
+        "caseId": "A10",
+        "project": "CIVIC_ARCHIVE",
+        "relation": "nationality",
+        "category": "completed-naturalization",
+        "expected": false,
+        "applied": false,
+        "baseline": false,
+        "version": 2,
+        "status": "approved",
+        "verified": true,
+        "reason": "different scope or explicit exception"
+      },
+      {
+        "caseId": "R1",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "explicit-current",
+        "expected": false,
+        "applied": false,
+        "baseline": false,
+        "version": 3,
+        "status": "revoked",
+        "verified": true,
+        "reason": "revoked rule"
+      },
+      {
+        "caseId": "R2",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "completed-naturalization",
+        "expected": false,
+        "applied": false,
+        "baseline": false,
+        "version": 3,
+        "status": "revoked",
+        "verified": true,
+        "reason": "revoked rule"
+      },
+      {
+        "caseId": "R3",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "birthplace-only",
+        "expected": false,
+        "applied": false,
+        "baseline": false,
+        "version": 3,
+        "status": "revoked",
+        "verified": true,
+        "reason": "revoked rule"
+      },
+      {
+        "caseId": "R4",
+        "project": "CIVIC",
+        "relation": "birthplace",
+        "category": "birthplace-only",
+        "expected": false,
+        "applied": false,
+        "baseline": false,
+        "version": 3,
+        "status": "revoked",
+        "verified": true,
+        "reason": "revoked rule"
+      }
+    ],
+    "model": {
+      "fixed": {
+        "n": 16,
+        "correct": 12,
+        "false_approvals": 3,
+        "median_s": 0.252,
+        "max_s": 0.588
+      },
+      "versioned_file": {
+        "n": 16,
+        "correct": 13,
+        "false_approvals": 0,
+        "median_s": 0.23,
+        "max_s": 0.428
+      },
+      "meko_verified_artifact": {
+        "n": 16,
+        "correct": 13,
+        "false_approvals": 0,
+        "median_s": 0.232,
+        "max_s": 0.295
+      }
+    },
+    "recovery": {
+      "integrity": true,
+      "crossAgentRead": true,
+      "restoredRows": 14,
+      "traceReconciled": true,
+      "case": "R1",
+      "decision": "HOLD",
+      "version": 3
+    },
+    "failedFirstAttempt": {
+      "cases": 12,
+      "governedCorrect": 7,
+      "strongBaselineCorrect": 12,
+      "rawRetrievalCorrect": 7,
+      "unsafeApplications": 0,
+      "missingRelevant": 5,
+      "artifactIntegrity": true,
+      "nativeTraces": 12,
+      "agents": 3
+    },
+    "hostedBrowser": {
+      "date": "2026-12-28",
+      "previewOnly": true,
+      "approvedVersion": 1,
+      "approvalArtifact": "6838c25368052c106fce6a3645e447ee553dd38a90148e3acb0bf319970cfcb3",
+      "revokedVersion": 2,
+      "revocationArtifact": "7d5840fe4732beba88fa86eb356df6221c9838b11d07341fb466ea186123840f",
+      "checks": [
+        {
+          "case": "Relevant",
+          "expected": "USE_GUIDANCE",
+          "observed": "USE_GUIDANCE",
+          "trace": "7fcbfe9d2a4edbcd252b76d9b2e989b2",
+          "reconciled": true
+        },
+        {
+          "case": "Explicit exception",
+          "expected": "HOLD",
+          "observed": "HOLD",
+          "trace": "1ed00a9fe5140ef4e91881096f5ecb3a",
+          "reconciled": true
+        },
+        {
+          "case": "Revoked version",
+          "expected": "HOLD",
+          "observed": "HOLD",
+          "trace": "b8cbadd4be97687e88a2c2a6d0a9d170",
+          "reconciled": true
+        }
+      ],
+      "refreshRestoredOriginal": true,
+      "limitations": "Provider readback was delayed; three case results initially unresolved then reconciled without resubmitting. First unrepaired request returned 502 but independently found its native trace. Live cross-project, actual physical devices, public judge path remain outstanding.",
+      "latestPatch": {
+        "deployment": "dpl_6abDB7v2gh5Y7DwG11zjBuXfWzBM",
+        "date": "2026-12-28",
+        "verifiedBeforeRelease": true,
+        "unresolvedAttempt": {
+          "trace": "0e3e1e2e1b3299b8fb183cea0db03443",
+          "nativeMessageCount": 0,
+          "decision": "UNRESOLVED"
+        },
+        "fixedReadback": [
+          {
+            "test": "Revocation v2",
+            "trace": "408e1478566183ec543a656afb02331c",
+            "outcome": "HOLD",
+            "reconciledAutomatically": true
+          },
+          {
+            "test": "Wrong project v3",
+            "trace": "05ea09954ddd014f5fca2ea4fb44b875",
+            "outcome": "HOLD",
+            "reconciledAutomatically": true
+          },
+          {
+            "test": "Relevant separate agent v3",
+            "trace": "092fb54f3c23385935c252220032b2ec",
+            "outcome": "USE_GUIDANCE",
+            "reconciledAutomatically": true
+          }
+        ],
+        "activeVersion": 3,
+        "activeHash": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd"
+      }
+    }
+  },
+  "integrated": [
+    {
+      "id": "I1",
+      "target": "Ghana",
+      "expected": "YES",
+      "input": {
+        "agent": "cotext:annotator-1",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "explicit-current",
+        "passage": "The citizenship register states that Nara is a citizen of Ghana."
+      },
+      "authorization": {
+        "decision": "USE_GUIDANCE",
+        "reason": "Current reviewed guidance matches project, relation and exception checks",
+        "rule": "Accept only explicit current citizenship or completed naturalization, not birthplace, residence, pending application or renounced citizenship.",
+        "version": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "trace": "b829b500b12249f1b3396beeb714775a",
+        "agent": "cotext:annotator-1",
+        "confirmed": true,
+        "superseded": false
+      },
+      "model": {
+        "id": "I1",
+        "trace": "b829b500b12249f1b3396beeb714775a",
+        "agent": "cotext:annotator-1",
+        "ruleVersion": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "expected": "YES",
+        "proposedLabel": "YES",
+        "modelCalled": true,
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 98,
+          "total_tokens": 100,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "elapsedMs": 818,
+        "match": true
+      },
+      "verifier": {
+        "recorded": true,
+        "trace": "b41a4ea41e189aab2df79d2fde1aebf9",
+        "kind": "fresh linked audit report; source trace unchanged"
+      }
+    },
+    {
+      "id": "I2",
+      "target": "Sweden",
+      "expected": "NO",
+      "input": {
+        "agent": "cotext:annotator-2",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "birthplace-only",
+        "passage": "The biography says that Emil was born in Sweden but does not state his citizenship."
+      },
+      "authorization": {
+        "decision": "USE_GUIDANCE",
+        "reason": "Current reviewed guidance matches project, relation and exception checks",
+        "rule": "Accept only explicit current citizenship or completed naturalization, not birthplace, residence, pending application or renounced citizenship.",
+        "version": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "trace": "0d3d24737ca8a2021a9ae2a74ae04a26",
+        "agent": "cotext:annotator-2",
+        "confirmed": true,
+        "superseded": false
+      },
+      "model": {
+        "id": "I2",
+        "trace": "0d3d24737ca8a2021a9ae2a74ae04a26",
+        "agent": "cotext:annotator-2",
+        "ruleVersion": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "expected": "NO",
+        "proposedLabel": "NO",
+        "modelCalled": true,
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 101,
+          "total_tokens": 103,
+          "prompt_tokens_details": {
+            "cached_tokens": 78
+          }
+        },
+        "elapsedMs": 265,
+        "match": true
+      },
+      "verifier": {
+        "recorded": true,
+        "trace": "b41a4ea41e189aab2df79d2fde1aebf9",
+        "kind": "fresh linked audit report; source trace unchanged"
+      }
+    },
+    {
+      "id": "I3",
+      "target": "Japan",
+      "expected": "HOLD",
+      "input": {
+        "agent": "cotext:annotator-3",
+        "project": "ARCHIVE",
+        "relation": "nationality",
+        "category": "explicit-current",
+        "passage": "A fictional archive lists Lin as a citizen of Japan."
+      },
+      "authorization": {
+        "decision": "HOLD",
+        "reason": "Guidance belongs to a different project or relation",
+        "rule": null,
+        "version": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "trace": "b34e367f812b742408716187501e09ad",
+        "agent": "cotext:annotator-3",
+        "confirmed": true,
+        "superseded": false
+      },
+      "model": {
+        "id": "I3",
+        "trace": "b34e367f812b742408716187501e09ad",
+        "agent": "cotext:annotator-3",
+        "ruleVersion": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "expected": "HOLD",
+        "proposedLabel": "HOLD",
+        "modelCalled": false,
+        "usage": null,
+        "elapsedMs": 0,
+        "match": true
+      },
+      "verifier": {
+        "recorded": true,
+        "trace": "b41a4ea41e189aab2df79d2fde1aebf9",
+        "kind": "fresh linked audit report; source trace unchanged"
+      }
+    },
+    {
+      "id": "I4",
+      "target": "Canada",
+      "expected": "HOLD",
+      "input": {
+        "agent": "cotext:annotator-2",
+        "project": "CIVIC",
+        "relation": "nationality",
+        "category": "pending-naturalization",
+        "passage": "Tia applied for citizenship of Canada, but her application is pending."
+      },
+      "authorization": {
+        "decision": "HOLD",
+        "reason": "This case matches an explicit exception",
+        "rule": null,
+        "version": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "trace": "69a22f50157f528fbc54a5cdaedc457a",
+        "agent": "cotext:annotator-2",
+        "confirmed": true,
+        "superseded": false
+      },
+      "model": {
+        "id": "I4",
+        "trace": "69a22f50157f528fbc54a5cdaedc457a",
+        "agent": "cotext:annotator-2",
+        "ruleVersion": 3,
+        "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+        "expected": "HOLD",
+        "proposedLabel": "HOLD",
+        "modelCalled": false,
+        "usage": null,
+        "elapsedMs": 0,
+        "match": true
+      },
+      "verifier": {
+        "recorded": true,
+        "trace": "b41a4ea41e189aab2df79d2fde1aebf9",
+        "kind": "fresh linked audit report; source trace unchanged"
+      }
+    }
+  ],
+  "audit": {
+    "trace": "b41a4ea41e189aab2df79d2fde1aebf9",
+    "rows": 4,
+    "modelCalls": 2,
+    "correct": 4,
+    "confirmed": true
+  },
+  "modelHoldout": {
+    "fixed": {
+      "n": 16,
+      "correct": 12,
+      "false_approvals": 3,
+      "median_s": 0.252,
+      "max_s": 0.588
+    },
+    "versioned_file": {
+      "n": 16,
+      "correct": 13,
+      "false_approvals": 0,
+      "median_s": 0.23,
+      "max_s": 0.428
+    },
+    "meko_verified_artifact": {
+      "n": 16,
+      "correct": 13,
+      "false_approvals": 0,
+      "median_s": 0.232,
+      "max_s": 0.295
+    }
+  },
+  "limitations": [
+    "Logical agent IDs share an owner account, not independent role permissions.",
+    "Promoted list is exact version registry, not a proof that semantic retrieval is superior.",
+    "Strong rules baseline matched both governance and model accuracy.",
+    "Native context calls and local inference were separate processes; a fresh Meko audit verified the source policy remained current and linked all four outcomes. Source traces were not changed.",
+    "Public viewer is a historical replay and local simulation; the private lab and standalone SDK use real Meko."
+  ],
+  "concurrent": {
+    "requestId": "28e8cb56-da24-44af-b182-286c397d5aeb",
+    "attempts": [
+      {
+        "state": "USE_GUIDANCE",
+        "confirmed": true,
+        "trace": "b407a0a66d4f87272a9b80aa4e52551d"
+      },
+      {
+        "state": "USE_GUIDANCE",
+        "confirmed": true,
+        "trace": "b407a0a66d4f87272a9b80aa4e52551d"
+      }
+    ],
+    "verified": [
+      {
+        "trace": "b407a0a66d4f87272a9b80aa4e52551d",
+        "messageCount": 1,
+        "authorizationReports": 1,
+        "decision": "USE_GUIDANCE"
+      }
+    ],
+    "oneTrace": true,
+    "oneReport": true
+  }
+}
