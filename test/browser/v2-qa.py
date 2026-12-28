@@ -1,5 +1,5 @@
 from playwright.sync_api import sync_playwright
-import json, os
+import json, os, re
 from pathlib import Path
 url=os.environ.get('COTEXT_V2_URL','http://127.0.0.1:8000/v2/')
 engine=os.environ.get('COTEXT_BROWSER','chromium')
@@ -19,11 +19,12 @@ with sync_playwright() as p:
   page.get_by_text('31',exact=True).first.wait_for(timeout=10000)
   for route,title in [('overview','Correct once.'),('decisions','Document decisions'),('policies','Policy library'),('impact','Correction impact'),('reports','Audit reports'),('sandbox','Try a correction')]:
    page.locator('nav a[data-page="'+route+'"]').click()
-   page.locator('#page h1').wait_for()
+   page.get_by_role('heading',level=1,name=re.compile(re.escape(title),re.I)).wait_for(state='visible',timeout=5000)
    assert title.lower() in page.locator('#page h1').inner_text().lower()
    assert not page.evaluate('document.documentElement.scrollWidth>innerWidth+1'),(width,route)
    if width in [360,1280] and route in ['overview','decisions','impact','reports']:page.screenshot(path=f'qa-results/screens/v2-{engine}-{width}-{route}.png',full_page=True)
   page.locator('nav a[data-page="decisions"]').click()
+  page.get_by_text('31 of 31 recorded decisions',exact=True).wait_for()
   assert page.locator('#match-count').inner_text()=='31 of 31 recorded decisions'
   page.locator('#search').fill('H01')
   page.locator('button[data-id="H01"]').click()
@@ -35,10 +36,12 @@ with sync_playwright() as p:
   assert page.locator('#match-count').inner_text()=='2 of 31 recorded decisions'
   page.locator('#project').select_option('')
   page.locator('nav a[data-page="impact"]').click()
+  page.locator('.queue-item').first.wait_for()
   assert page.locator('.queue-item').count()==27
   page.locator('.queue-item a').first.click()
   assert page.locator('#decision-detail').is_visible()
   page.locator('nav a[data-page="reports"]').click()
+  page.get_by_text('H10 · UNRESOLVED',exact=True).wait_for()
   assert 'H10' in page.locator('#page').inner_text()
   with page.expect_download() as dl:page.locator('#download').click()
   d=json.load(open(dl.value.path()))

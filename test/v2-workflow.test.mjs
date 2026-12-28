@@ -27,3 +27,23 @@ test('development regressions: negative realized savings and other accountable l
     const classification=classifyEvidence(getCase(id)); assert.ok(classification.signals.some(x=>x.severity==='reject'),id);
   }
 });
+
+test('a reconsideration links a later policy and an original audit without overwriting it',async t=>{
+ const {store}=await workspace(t),w=new WorkflowV2(store),id=uuid(),next=uuid(),p=validatePolicy(rule);
+ await w.prepare(base,{requestId:id,fresh:true});await w.complete(id,{fresh:true});const a=await w.audit(id,{fresh:true});
+ const revised={...base,id:'TEST-REVISED',source:'The verified report confirms realized savings of $18 million.',claim:'Realized savings were $18 million.'};
+ await assert.rejects(w.prepare(revised,{requestId:next,priorRequestId:id,fresh:true}),/older policy/);
+ await store.approve({...rule,version:2,previousHash:p.hash,rule:'Use the newer verified source and preserve earlier decisions.'},{requestId:uuid(),expectedVersion:1,fresh:true});
+ const s=await w.prepare(revised,{requestId:next,priorRequestId:id,fresh:true});
+ assert.equal(s.reconsiders.evaluationId,a.evaluationId);
+ await assert.rejects(w.prepare(revised,{requestId:next,fresh:true}),/prior decision/);
+ await w.complete(next,{model,rawProposal:{label:'SUPPORTED',quote:'realized savings of $18 million',reason:'The verified source confirms the amount.'},fresh:true});
+ const b=await w.audit(next,{fresh:true});
+ assert.equal(b.reconsiders.auditTrace,a.trace.audit);assert.notEqual(b.evaluationId,a.evaluationId);assert.equal(b.policy.version,2);
+ assert.equal((await w.audit(id,{fresh:false})).verifyHash,a.verifyHash);
+});
+test('same request cannot record a different inference result',async t=>{
+ const {store}=await workspace(t),w=new WorkflowV2(store),id=uuid();await w.prepare(base,{requestId:id,fresh:true});
+ await w.complete(id,{model,rawProposal:{label:'SUPPORTED',quote:'targeting $50 million',reason:'Original model proposal'},fresh:true});
+ await assert.rejects(w.complete(id,{model,rawProposal:{label:'UNSUPPORTED',quote:'targeting $50 million',reason:'Different inference'},fresh:true}),/different recorded model proposal/);
+});

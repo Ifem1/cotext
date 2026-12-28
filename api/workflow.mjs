@@ -11,7 +11,7 @@ export default async function(req,res){
  if(!allowed(req))return fail(res,403,'Protected isolated Cotext V2 preview required');
  let b=req.body;try{if(typeof b==='string')b=JSON.parse(b)}catch{return fail(res,400,'Invalid request')};
  if(!b||JSON.stringify(b).length>40000)return fail(res,400,'Invalid bounded request');
- if(!['inspect','run','recover','impact','seed','revise','prepare','complete','audit','search'].includes(b.action))return fail(res,400,'Unsupported action');
+ if(!['inspect','run','recover','impact','seed','revise','prepare','complete','audit','search','reconsider'].includes(b.action))return fail(res,400,'Unsupported action');
  try{
  const store=await connect(),w=new WorkflowV2(store);
  if(b.action==='inspect'){const r=await w.inspect();return res.json({status:'complete',fixtures:fixtureLabels,evidence:{...r,impacts:[],metrics:{}}})}
@@ -25,7 +25,8 @@ export default async function(req,res){
  // Dedicated, protected synthetic experiment controls. No arbitrary agent or Meko tool input.
  if(b.action==='seed'){if(b.consent!==true||!isUuid(b.requestId))return fail(res,400,'Confirm authored synthetic policy promotion');const p=authoredPolicies.find(x=>x.id===b.ruleId);if(!p)return fail(res,400,'Unknown policy fixture');const r=await store.approve(p,{expectedVersion:0,requestId:b.requestId,fresh:true});return res.json({status:r.confirmed||r.replayed?'complete':'UNRESOLVED',...r})}
  if(b.action==='revise'){if(b.consent!==true||!isUuid(b.requestId))return fail(res,400,'Confirm synthetic policy revision');const reg=await store.registry(),p=reg.current.find(x=>x.id===authoredPolicies[0].id);if(!p)return fail(res,409,'Missing career rule');const r=await store.approve(nextCareer(p),{expectedVersion:1,requestId:b.requestId,fresh:true});return res.json({status:r.confirmed?'complete':'UNRESOLVED',...r})}
- if(b.action==='prepare'){if(b.consent!==true||!isUuid(b.requestId))return fail(res,400,'Confirm fresh synthetic case');const r=await w.prepare(getCase(b.fixtureId),{requestId:b.requestId,fresh:true});return res.status(r.confirmed?200:202).json(r)}
+ if(b.action==='reconsider'){if(b.consent!==true||!isUuid(b.requestId)||!isUuid(b.priorRequestId))return fail(res,400,'Confirm explicit synthetic reconsideration');const old=await w.audit(b.priorRequestId,{fresh:false});if(!old.confirmed||old.id!=='H01')return fail(res,409,'Original H01 audit required');const r=await w.prepare(getCase('R01'),{requestId:b.requestId,priorRequestId:b.priorRequestId,fresh:true});return res.status(r.confirmed?200:202).json(r)}
+ if(b.action==='prepare'){if(b.fixtureId==='R01')return fail(res,400,'Reconsideration requires an original reference');if(b.consent!==true||!isUuid(b.requestId))return fail(res,400,'Confirm fresh synthetic case');const r=await w.prepare(getCase(b.fixtureId),{requestId:b.requestId,fresh:true});return res.status(r.confirmed?200:202).json(r)}
  if(b.action==='complete'){if(b.consent!==true||!isUuid(b.requestId))return fail(res,400,'Confirm explicit verification stage');
   const r=await w.complete(b.requestId,{model:b.model,rawProposal:b.rawProposal,usage:b.usage,elapsedMs:b.elapsedMs,fresh:true,execution:'LOCAL_MODEL_REPORTED'});return res.status(r.confirmed?200:202).json(r)}
  if(b.action==='audit'){if(b.consent!==true||!isUuid(b.requestId))return fail(res,400,'Confirm explicit audit stage');const r=await w.audit(b.requestId,{fresh:true});return res.status(r.confirmed?200:202).json(r)}
