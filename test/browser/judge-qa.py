@@ -28,15 +28,18 @@ with sync_playwright() as p:
    assert page.locator("#decisionBadge").inner_text()==want
    assert "Native context readback confirmed" in page.locator("#traceResult").inner_text()
    decisions.append(want)
+   if width==1280: page.screenshot(path=f"qa-results/screens/trace-{cid}.png",full_page=True)
   with page.expect_download() as dl:
    page.locator("#downloadTrace").click()
   assert dl.value.suggested_filename=="cotext-audit-I4.json"
   page.locator("nav [data-page='sandbox']").click()
   page.locator("#sandbox").wait_for(state="visible")
   page.locator("#simApprove").click();page.locator("#simRun").click();assert "USE GUIDANCE" in page.locator("#simResult").inner_text()
+  if width==1280: page.screenshot(path="qa-results/screens/sandbox-approved.png",full_page=True)
   page.locator("#simCaseProject").select_option("ARCHIVE");page.locator("#simRun").click();assert "Different project" in page.locator("#simResult").inner_text()
   page.locator("#simCaseProject").select_option("CIVIC");page.locator("#simCategory").select_option("pending-naturalization");page.locator("#simRun").click();assert "explicit exception" in page.locator("#simResult").inner_text()
   page.locator("#simCategory").select_option("explicit-current");page.locator("#simRevoke").click();page.locator("#simRun").click();assert "revoked" in page.locator("#simResult").inner_text()
+  if width==1280: page.screenshot(path="qa-results/screens/sandbox-revoked.png",full_page=True)
   page.locator("#simApprove").click();page.locator("#simRun").click();assert "USE GUIDANCE" in page.locator("#simResult").inner_text()
   page.locator("#simReset").click();assert "Reset complete" in page.locator("#simResult").inner_text()
   assert not errors,errors
@@ -45,6 +48,7 @@ with sync_playwright() as p:
   page.locator("nav [data-page='start']").click();page.locator("#start").wait_for(state="visible");page.screenshot(path=f"qa-results/screens/judge-{width}.png",full_page=True)
   if width==1280:
    page.locator("nav [data-page='trace']").click();page.locator("#trace").wait_for(state="visible");page.screenshot(path="qa-results/screens/trace-desktop.png",full_page=True)
+   page.locator("nav [data-page='evidence']").click();page.locator("#evidence").wait_for(state="visible");page.screenshot(path="qa-results/screens/evidence-desktop.png",full_page=True)
   page.locator("nav [data-page='trace']").focus();page.keyboard.press("Enter");page.locator("#trace").wait_for(state="visible")
   results.append({"viewport":width,"routes":4,"recorded_cases":4,"sandbox_paths":6,"download":"pass","keyboard":"pass","overflow":False,"errors":errors,"failed_requests":failed,"remote_calls":False})
   context.close()
