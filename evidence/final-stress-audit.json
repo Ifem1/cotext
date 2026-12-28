@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-28",
+  "type": "Final isolated adversarial audit; synthetic inputs, not adoption or sustained provider load",
+  "tested_branch_commit": "95ab8a4c52118c94857201d52bad989e3ba15a92",
+  "ci_run": "https://github.com/Ifem1/cotext/actions/runs/52272190981",
+  "unit": {
+    "passed": 41,
+    "failed": 0,
+    "governance_cross_product_cases": 378,
+    "scope": "One invariant test covers 378 combinations; not 378 separate unit tests."
+  },
+  "browser": {
+    "engines": [
+      "Chromium",
+      "Firefox",
+      "WebKit"
+    ],
+    "widths": [
+      360,
+      390,
+      768,
+      1280
+    ],
+    "local": "All four routes, four recorded cases, six sandbox paths, audit download, keyboard and overflow checks passed per viewport and engine",
+    "hosted": "Chromium on canonical public website passed all four widths",
+    "simulated_recovery": "Storage failure, unknown receipt, reload, no duplicate run, set aside and resume passed (simulated backend)"
+  },
+  "native": {
+    "provider": "Meko Cloud, isolated private demo lab; no existing policy/evidence mutation",
+    "preview_deployment": "dpl_39phqV7dcHC8HjhwybTPWzBUEeJi",
+    "artifact": "7a486a7f792073f86d12fe54e2a877c0e13463c9a4a12c1210796557353140dd",
+    "first_attempts": [
+      {
+        "requestId": "bb6c4f77-d289-4bc0-9084-da739b710edb",
+        "trace": "e967fa3ffc127e3c347291230b450dcd",
+        "observed": "UNRESOLVED; initial strict read not available, no confirmed turn; preserved request after reload"
+      },
+      {
+        "requestId": "7cbb7236-0b6a-404a-86e7-2df8d37d4f69",
+        "trace": "9d87d030837acbc09f2863d9f76a359d",
+        "observed": "UNRESOLVED; initial strict read not available even uninterrupted; no confirmed turn. Original case not repeated."
+      }
+    ],
+    "post_fix": [
+      {
+        "requestId": "e20b7a14-52b0-46ff-aeeb-cdeb30fe7f0a",
+        "trace": "bb7f91410b50c2760be0b43cddc91308",
+        "input": "A synthetic current national identity record identifies Toba as a citizen of Ghana. Recovery recheck.",
+        "expected": "USE_GUIDANCE",
+        "observed": "USE_GUIDANCE",
+        "browser": "response completed before reload; restored saved trace without new authorization",
+        "portalMessageCount": 1,
+        "portalLatencySeconds": 15.5,
+        "policyVersion": 3
+      },
+      {
+        "requestId": "263b6945-6f9e-4758-a5c5-7cb5acbaa949",
+        "trace": "8ad3a4ac4790f1e7506f689f50ba5b04",
+        "input": "Synthetic case: Zara applied for citizenship of Ghana, but her application remains pending. Interrupted HOLD check.",
+        "expected": "HOLD",
+        "observed": "HOLD",
+        "browser": "request in flight; refreshed; original ID persisted; recovered confirmed historical HOLD without resubmitting",
+        "portalMessageCount": 1,
+        "portalLatencySeconds": 7.3,
+        "policyVersion": 3
+      }
+    ]
+  },
+  "limits": [
+    "First two attempts unresolved; no successful execution counted for those.",
+    "Native post-fix two of two; only one truly interrupted before completion.",
+    "Meko portal latency is observed per message, not a throughput benchmark.",
+    "Logical agents share one account; caller provides category. Reference model only supports nationality.",
+    "No large sustained provider stress, human-team adoption or superior accuracy claim. No public live mutation endpoint."
+  ]
+}
