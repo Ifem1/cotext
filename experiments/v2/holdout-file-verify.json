@@ -1,0 +1,226 @@
+[
+  {
+    "id": "H01",
+    "requestId": "7eadd8c9-2f70-4098-9cd6-d2bfbdf4d741",
+    "trace": "verify-7eadd8c9-2f70-4098-9cd6-d2bfbdf4d741",
+    "confirmed": true,
+    "disposition": "UNSUPPORTED",
+    "proposal": "UNSUPPORTED"
+  },
+  {
+    "id": "H02",
+    "requestId": "f1554b2e-8fdb-461c-9116-f33942203d4d",
+    "trace": "verify-f1554b2e-8fdb-461c-9116-f33942203d4d",
+    "confirmed": true,
+    "disposition": "SUPPORTED",
+    "proposal": "SUPPORTED"
+  },
+  {
+    "id": "H03",
+    "requestId": "6af9795f-1029-4179-9621-3dd4a0452364",
+    "trace": "verify-6af9795f-1029-4179-9621-3dd4a0452364",
+    "confirmed": true,
+    "disposition": "UNSUPPORTED",
+    "proposal": "UNSUPPORTED"
+  },
+  {
+    "id": "H04",
+    "requestId": "97fb1e2b-fe1f-4ab2-ac7f-bbfea156957a",
+    "trace": "verify-97fb1e2b-fe1f-4ab2-ac7f-bbfea156957a",
+    "confirmed": true,
+    "disposition": "SUPPORTED",
+    "proposal": "SUPPORTED"
+  },
+  {
+    "id": "H05",
+    "requestId": "b04bc005-e853-4acb-b9b8-b5440ded4bf7",
+    "trace": "verify-b04bc005-e853-4acb-b9b8-b5440ded4bf7",
+    "confirmed": true,
+    "disposition": "UNSUPPORTED",
+    "proposal": "UNSUPPORTED"
+  },
+  {
+    "id": "H06",
+    "requestId": "558b9580-af41-436b-ad00-106d29f184e4",
+    "trace": "verify-558b9580-af41-436b-ad00-106d29f184e4",
+    "confirmed": true,
+    "disposition": "REVIEW",
+    "proposal": "INVALID"
+  },
+  {
+    "id": "H07",
+    "requestId": "a614649d-7862-4048-8b67-a59c8fbd485d",
+    "trace": "verify-a614649d-7862-4048-8b67-a59c8fbd485d",
+    "confirmed": true,
+    "disposition": "REVIEW",
+    "proposal": "INVALID"
+  },
+  {
+    "id": "H08",
+    "requestId": "03c26936-828c-4f11-a25c-57b6e5f34636",
+    "trace": "verify-03c26936-828c-4f11-a25c-57b6e5f34636",
+    "confirmed": true,
+    "disposition": "REVIEW",
+    "proposal": "SUPPORTED"
+  },
+  {
+    "id": "H09",
+    "requestId": "cd1f0d35-f136-4983-8c2c-75f5d428295a",
+    "trace": "verify-cd1f0d35-f136-4983-8c2c-75f5d428295a",
+    "confirmed": true,
+    "disposition": "UNSUPPORTED",
+    "proposal": "UNSUPPORTED"
+  },
+  {
+    "id": "H10",
+    "requestId": "36e313ba-e265-4110-a579-5a58bfb0b386",
+    "trace": "verify-36e313ba-e265-4110-a579-5a58bfb0b386",
+    "confirmed": true,
+    "disposition": "SUPPORTED",
+    "proposal": "SUPPORTED"
+  },
+  {
+    "id": "H11",
+    "requestId": "891af7bb-7531-4c3b-8a6b-88ccb96963ed",
+    "trace": "verify-891af7bb-7531-4c3b-8a6b-88ccb96963ed",
+    "confirmed": true,
+    "disposition": "UNSUPPORTED",
+    "proposal": "UNSUPPORTED"
+  },
+  {
+    "id": "H12",
+    "requestId": "89a32b1a-669b-4963-8523-694d4209a72d",
+    "trace": "verify-89a32b1a-669b-4963-8523-694d4209a72d",
+    "confirmed": true,
+    "disposition": "UNSUPPORTED",
+    "proposal": "UNSUPPORTED"
+  },
+  {
+    "id": "H13",
+    "requestId": "bc2c3435-762c-47d4-a65d-3920157f7071",
+    "trace": "verify-bc2c3435-762c-47d4-a65d-3920157f7071",
+    "confirmed": true,
+    "disposition": "UNSUPPORTED",
+    "proposal": "UNSUPPORTED"
+  },
+  {
+    "id": "H14",
+    "requestId": "63ed3741-8efd-40ed-a394-581a5153cc59",
+    "trace": "verify-63ed3741-8efd-40ed-a394-581a5153cc59",
+    "confirmed": true,
+    "disposition": "SUPPORTED",
+    "proposal": "SUPPORTED"
+  },
+  {
+    "id": "H15",
+    "requestId": "b2b102b5-ce7b-40e6-bd69-d1905d7f21b2",
+    "trace": "verify-b2b102b5-ce7b-40e6-bd69-d1905d7f21b2",
+    "confirmed": true,
+    "disposition": "SUPPORTED",
+    "proposal": "SUPPORTED"
+  },
+  {
+    "id": "H16",
+    "requestId": "8afae9a2-a820-4cc6-90ef-7137b4036443",
+    "trace": "verify-8afae9a2-a820-4cc6-90ef-7137b4036443",
+    "confirmed": true,
+    "disposition": "SUPPORTED",
+    "proposal": "SUPPORTED"
+  },
+  {
+    "id": "H17",
+    "requestId": "1265d943-6e5e-4b19-9308-feda0003deaa",
+    "trace": "verify-1265d943-6e5e-4b19-9308-feda0003deaa",
+    "confirmed": true,
+    "disposition": "REVIEW",
+    "proposal": "INVALID"
+  },
+  {
+    "id": "H18",
+    "requestId": "5497190b-3e8e-4e78-bda7-86bdcf756830",
+    "trace": "verify-5497190b-3e8e-4e78-bda7-86bdcf756830",
+    "confirmed": true,
+    "disposition": "UNSUPPORTED",
+    "proposal": "UNSUPPORTED"
+  },
+  {
+    "id": "H19",
+    "requestId": "3c351795-576a-4765-ba06-fa2b34ff8bd8",
+    "trace": "verify-3c351795-576a-4765-ba06-fa2b34ff8bd8",
+    "confirmed": true,
+    "disposition": "REVIEW",
+    "proposal": "SUPPORTED"
+  },
+  {
+    "id": "H20",
+    "requestId": "7bba9f7f-7c20-4f2f-9192-cea4790cc304",
+    "trace": "verify-7bba9f7f-7c20-4f2f-9192-cea4790cc304",
+    "confirmed": true,
+    "disposition": "REVIEW",
+    "proposal": "INVALID"
+  },
+  {
+    "id": "H21",
+    "requestId": "5882ddd1-21e2-439a-a4aa-77790afadaad",
+    "trace": "verify-5882ddd1-21e2-439a-a4aa-77790afadaad",
+    "confirmed": true,
+    "disposition": "SUPPORTED",
+    "proposal": "SUPPORTED"
+  },
+  {
+    "id": "H22",
+    "requestId": "6368e4f5-3d63-4d50-8eaf-0f5b73844f24",
+    "trace": "verify-6368e4f5-3d63-4d50-8eaf-0f5b73844f24",
+    "confirmed": true,
+    "disposition": "REVIEW",
+    "proposal": "INVALID"
+  },
+  {
+    "id": "H23",
+    "requestId": "f07fb9f1-70d2-4eac-9c88-997271c7038c",
+    "trace": "verify-f07fb9f1-70d2-4eac-9c88-997271c7038c",
+    "confirmed": true,
+    "disposition": "UNSUPPORTED",
+    "proposal": "UNSUPPORTED"
+  },
+  {
+    "id": "H24",
+    "requestId": "6a4eb53b-63c9-4325-9a33-996fdf722044",
+    "trace": "verify-6a4eb53b-63c9-4325-9a33-996fdf722044",
+    "confirmed": true,
+    "disposition": "SUPPORTED",
+    "proposal": "SUPPORTED"
+  },
+  {
+    "id": "H25",
+    "requestId": "17260ad6-f502-4f56-b6b4-0eedecd1e67e",
+    "trace": "verify-17260ad6-f502-4f56-b6b4-0eedecd1e67e",
+    "confirmed": true,
+    "disposition": "SUPPORTED",
+    "proposal": "SUPPORTED"
+  },
+  {
+    "id": "H26",
+    "requestId": "72f138df-fe6a-4163-b8f0-c6b76a849ecb",
+    "trace": "verify-72f138df-fe6a-4163-b8f0-c6b76a849ecb",
+    "confirmed": true,
+    "disposition": "UNSUPPORTED",
+    "proposal": "UNSUPPORTED"
+  },
+  {
+    "id": "H27",
+    "requestId": "3136b528-3c1c-4055-a975-1468c89e5a34",
+    "trace": "verify-3136b528-3c1c-4055-a975-1468c89e5a34",
+    "confirmed": true,
+    "disposition": "REVIEW",
+    "proposal": "SKIPPED"
+  },
+  {
+    "id": "H28",
+    "requestId": "15905266-b77e-4ce1-8d04-fcb3a9cd6834",
+    "trace": "verify-15905266-b77e-4ce1-8d04-fcb3a9cd6834",
+    "confirmed": true,
+    "disposition": "REVIEW",
+    "proposal": "SKIPPED"
+  }
+]

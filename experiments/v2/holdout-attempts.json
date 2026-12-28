@@ -1,0 +1,1 @@
+{"totalPrespecified":28,"sourceAttempts":28,"sourceConfirmed":27,"unknown":[{"id":"H10","requestId":"2a94ed47-ad41-4b2d-9ea7-711237a00010","trace":"4ef552b87feb4391775e709707767f55","stage":"source","reason":"Write returned HTTP 202; two subsequent read-only recoveries unconfirmed. Not resubmitted."}],"initialResponses":{"http202":27,"http200":1},"sourceRecovered":26}

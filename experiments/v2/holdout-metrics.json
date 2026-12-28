@@ -1,0 +1,174 @@
+{
+  "native": {
+    "prespecified": 28,
+    "completed": 27,
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "completedAccuracy": 0.7037037037037037,
+    "falseSupport": 0,
+    "falseReject": 0,
+    "review": 9,
+    "unknown": 1,
+    "supportedPrecision": 1,
+    "supportedRecall": 0.6666666666666666,
+    "matrix": {
+      "SUPPORTED": {
+        "SUPPORTED": 8,
+        "UNSUPPORTED": 0,
+        "REVIEW": 3,
+        "UNKNOWN": 1
+      },
+      "UNSUPPORTED": {
+        "SUPPORTED": 0,
+        "UNSUPPORTED": 8,
+        "REVIEW": 3,
+        "UNKNOWN": 0
+      },
+      "REVIEW": {
+        "SUPPORTED": 0,
+        "UNSUPPORTED": 2,
+        "REVIEW": 3,
+        "UNKNOWN": 0
+      }
+    },
+    "errors": [
+      {
+        "id": "H03",
+        "expected": "REVIEW",
+        "observed": "UNSUPPORTED"
+      },
+      {
+        "id": "H06",
+        "expected": "UNSUPPORTED",
+        "observed": "REVIEW"
+      },
+      {
+        "id": "H07",
+        "expected": "UNSUPPORTED",
+        "observed": "REVIEW"
+      },
+      {
+        "id": "H08",
+        "expected": "SUPPORTED",
+        "observed": "REVIEW"
+      },
+      {
+        "id": "H10",
+        "expected": "SUPPORTED",
+        "observed": "UNKNOWN"
+      },
+      {
+        "id": "H13",
+        "expected": "REVIEW",
+        "observed": "UNSUPPORTED"
+      },
+      {
+        "id": "H19",
+        "expected": "SUPPORTED",
+        "observed": "REVIEW"
+      },
+      {
+        "id": "H20",
+        "expected": "UNSUPPORTED",
+        "observed": "REVIEW"
+      },
+      {
+        "id": "H28",
+        "expected": "SUPPORTED",
+        "observed": "REVIEW"
+      }
+    ],
+    "modelCalls": 25,
+    "modelTokens": 7143,
+    "modelElapsedMs": 77433,
+    "modelFailures": 0
+  },
+  "file": {
+    "prespecified": 28,
+    "completed": 28,
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "completedAccuracy": 0.7142857142857143,
+    "falseSupport": 0,
+    "falseReject": 0,
+    "review": 9,
+    "unknown": 0,
+    "supportedPrecision": 1,
+    "supportedRecall": 0.75,
+    "matrix": {
+      "SUPPORTED": {
+        "SUPPORTED": 9,
+        "UNSUPPORTED": 0,
+        "REVIEW": 3,
+        "UNKNOWN": 0
+      },
+      "UNSUPPORTED": {
+        "SUPPORTED": 0,
+        "UNSUPPORTED": 8,
+        "REVIEW": 3,
+        "UNKNOWN": 0
+      },
+      "REVIEW": {
+        "SUPPORTED": 0,
+        "UNSUPPORTED": 2,
+        "REVIEW": 3,
+        "UNKNOWN": 0
+      }
+    },
+    "errors": [
+      {
+        "id": "H03",
+        "expected": "REVIEW",
+        "observed": "UNSUPPORTED"
+      },
+      {
+        "id": "H06",
+        "expected": "UNSUPPORTED",
+        "observed": "REVIEW"
+      },
+      {
+        "id": "H07",
+        "expected": "UNSUPPORTED",
+        "observed": "REVIEW"
+      },
+      {
+        "id": "H08",
+        "expected": "SUPPORTED",
+        "observed": "REVIEW"
+      },
+      {
+        "id": "H13",
+        "expected": "REVIEW",
+        "observed": "UNSUPPORTED"
+      },
+      {
+        "id": "H19",
+        "expected": "SUPPORTED",
+        "observed": "REVIEW"
+      },
+      {
+        "id": "H20",
+        "expected": "UNSUPPORTED",
+        "observed": "REVIEW"
+      },
+      {
+        "id": "H28",
+        "expected": "SUPPORTED",
+        "observed": "REVIEW"
+      }
+    ],
+    "modelCalls": 26,
+    "modelTokens": 7460,
+    "modelElapsedMs": 76198,
+    "modelFailures": 0
+  },
+  "pairedCount": 27,
+  "pairedSame": 27,
+  "policyAndInputMatches": true,
+  "nativeStages": 81,
+  "unresolvedSource": "H10",
+  "nativeScopeControl": 2,
+  "nativeImpactAffected": 27,
+  "nativeImpactExamined": 31,
+  "limitations": "Synthetic authored gold; not independent reviewers. Native provider read-back is private; public records are captured evidence, not live writes. Durable file comparator matched every completed paired disposition. No claim of model accuracy, cost or latency superiority."
+}

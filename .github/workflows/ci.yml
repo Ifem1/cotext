@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - run: node --version && npm test
+      - run: node --version && npm test && node scripts/v2/verify-evidence.mjs
   judge-browser:
     strategy:
       fail-fast: false
@@ -32,6 +32,7 @@ jobs:
           trap 'kill $PID || true' EXIT
           for i in {1..15}; do curl --fail --silent http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
           .qa/bin/python test/browser/judge-qa.py
+          .qa/bin/python test/browser/v2-qa.py
       - name: Upload browser screenshot evidence
         if: always()
         uses: actions/upload-artifact@v4

@@ -7,3 +7,5 @@ $('send').onclick=async()=>{if(busy||!$('consent').checked){$('state').textConte
 };$('clear').onclick=()=>{if(!busy)$('result').textContent=''};
 
 $('download').onclick=()=>{if(!$('result').textContent)return;const a=document.createElement('a');a.download='cotext-native-'+Date.now()+'.json';a.href=URL.createObjectURL(new Blob([$('result').textContent],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+
+$('import').onchange=async()=>{if(busy)return;const f=$('import').files[0];if(!f||f.size>160000){$('state').textContent='Choose a bounded synthetic request file.';return}try{const v=JSON.parse(await f.text()),a=Array.isArray(v)?v:[v];if(!a.length||a.length>4||a.some(x=>!x?.action))throw Error('Use one to four explicit requests');$('request').value=JSON.stringify(a,null,2);$('consent').checked=false;$('state').textContent='Imported. Review the explicit request and confirm before any operation.'}catch(e){$('state').textContent=e.message}finally{$('import').value=''}};

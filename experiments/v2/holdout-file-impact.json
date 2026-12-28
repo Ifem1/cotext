@@ -1,0 +1,213 @@
+[
+  {
+    "impact": {
+      "ruleId": "COTEXT-V2-CAREER",
+      "oldVersion": 1,
+      "newVersion": 2,
+      "oldHash": "3933e2d6c5e34d9718abe83d485d78e20597e0f68d1bd5e90fbfcfbf5c8e86bc",
+      "newHash": "42a252b6538bb0ea57c5dcb40cda4290eb9f91f9a57972b5f153d5962ee866d8",
+      "examined": 28,
+      "affected": [
+        {
+          "decisionId": "H08",
+          "evaluationId": "ad697861a2956b6c86f78d3bc64c439b535d19b99cd690c5d7f5eb4c99b90fc1",
+          "project": "CAREER",
+          "channel": "linkedin",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H17",
+          "evaluationId": "90944ea2ef5b13740d79553c9cad2f103cb9c07bc993cb40275db0bed2bc3a77",
+          "project": "CAREER",
+          "channel": "resume",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H10",
+          "evaluationId": "dd2ba948c2aac7e0081a2c7790bf32e07439c0a7030bafbd0330f334d1c17ec6",
+          "project": "CAREER",
+          "channel": "resume",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H19",
+          "evaluationId": "0820c59f46e2d726d5fa6e653f23d2927bf0e10df509553b18d1f40d552962e1",
+          "project": "CAREER",
+          "channel": "resume",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H18",
+          "evaluationId": "d430951c01c68bf82eace2b537bdf296fa41bb8cb18671d0ea958c869b79061c",
+          "project": "CAREER",
+          "channel": "linkedin",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H06",
+          "evaluationId": "dd18fec7613f59813c24ad61d5c15386d4ffbecd18abdc4f551bb03d6c2111f9",
+          "project": "CAREER",
+          "channel": "cover-letter",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H21",
+          "evaluationId": "709ac65e81113ff8f7127d9338b40d228f9dc64660db21f01a76b8248cbc222d",
+          "project": "CAREER",
+          "channel": "resume",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H22",
+          "evaluationId": "6adc6cdecb7fd04af7fe09d98eefbc3fd97f49882c8a82b9b437e479331186d0",
+          "project": "CAREER",
+          "channel": "linkedin",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H14",
+          "evaluationId": "8cad09bc45b6d3c35bc3861b9c0ac6e08190d7adba9b240467d13237a11cb0a7",
+          "project": "CAREER",
+          "channel": "linkedin",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H24",
+          "evaluationId": "3904a19083c4330e11fb67ea891118011061b6a4e4616a7cbd05a160efe40090",
+          "project": "CAREER",
+          "channel": "resume",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H03",
+          "evaluationId": "2ae6d2deef5208e1d5fe28d4b76923def48d3d67a09b198d530465c905735050",
+          "project": "CAREER",
+          "channel": "resume",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H20",
+          "evaluationId": "b471b42c4c88019c4242d870ab8600cc8ea96c96bc6cdc7cd97cffdceb24a882",
+          "project": "CAREER",
+          "channel": "cover-letter",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H01",
+          "evaluationId": "e623f8f69f1a566af02b58dbaf8033f653d1e66ac890e89e0e1a3aec23c2d58f",
+          "project": "CAREER",
+          "channel": "linkedin",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H11",
+          "evaluationId": "ab64f7515334b7227d43b437bd4cd83dfa0ca942695f99cda7d632abcb3d884e",
+          "project": "CAREER",
+          "channel": "linkedin",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H12",
+          "evaluationId": "a132187b2f3f203d524282ddb65cc1a39ffdb35f92e20046ee9ca1a74e1b180a",
+          "project": "CAREER",
+          "channel": "resume",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H16",
+          "evaluationId": "dd48811d91d4dad72c206d138aa88088f5342c6bf239871118f29f8e32d37b08",
+          "project": "CAREER",
+          "channel": "cover-letter",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H04",
+          "evaluationId": "48abb2297ea6bbd6de278687b1894a4747f0e3675ce805f84b07260c1cffaad9",
+          "project": "CAREER",
+          "channel": "linkedin",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H07",
+          "evaluationId": "5f8bbd322f792c6f10ec91fb442349f27d2c3ab4d17b44e5caa2871e41288997",
+          "project": "CAREER",
+          "channel": "resume",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H05",
+          "evaluationId": "c6e5305270ccc566461fc63daa8f6eb7c93f1971f643a3db39e2b11b5fc07a6f",
+          "project": "CAREER",
+          "channel": "resume",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H15",
+          "evaluationId": "6da7f83d68547948834680e0c09577f711afd289634bfcac88626062ead88760",
+          "project": "CAREER",
+          "channel": "resume",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H13",
+          "evaluationId": "380fcef665b92a13986e4f28327890e99d455ecbb261564ea65dc31e3715a1a6",
+          "project": "CAREER",
+          "channel": "cover-letter",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H09",
+          "evaluationId": "0ede449b6bf344f90f3da2fb931ef69bb578c51399f304457f650ffa1bc09dc2",
+          "project": "CAREER",
+          "channel": "cover-letter",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H23",
+          "evaluationId": "a3752591a6287681e1f339fdc5d1d61a6f628de34de7daef3eac7d335ad6a687",
+          "project": "CAREER",
+          "channel": "cover-letter",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        },
+        {
+          "decisionId": "H02",
+          "evaluationId": "a9de9ca3a630d51dac31c8afc34fb4c08b921d3afe747feaa1f60249300d5414",
+          "project": "CAREER",
+          "channel": "cover-letter",
+          "reason": "Decision used COTEXT-V2-CAREER v1; latest is v2 approved",
+          "status": "PENDING_REVIEW"
+        }
+      ],
+      "status": "REVIEW_CANDIDATES",
+      "note": "Historical decisions are not modified or automatically deemed incorrect.",
+      "trace": "impact-294f961d-4c04-43be-a401-63c4899f960f",
+      "confirmed": true
+    },
+    "originalUnchanged": true,
+    "before": 28,
+    "after": 28
+  }
+]
