@@ -1,10 +1,23 @@
 # Cotext
 
-**Correct once. Carry it forward.** Cotext is a context governance gateway for AI-assisted annotation. A reviewer promotes one scoped correction; distinct logical agents retrieve the current immutable artifact, withhold exceptions and revoked rules, and record explainable decisions through Meko Cloud on YugabyteDB.
+**Correct once. Carry it forward.** AI agents can repeat a corrected factual mistake in a resume, cover letter, or LinkedIn profile. Cotext turns a reviewed correction into shared, versioned guidance, records exactly which input and model produced each provisional decision, and identifies earlier decisions that need reconsideration when that guidance changes.
+
+This focused upgrade uses Meko Context Engine on YugabyteDB for authoritative promoted policy artifacts, independent logical source, verification and audit histories, and recoverable decision identities. It is not a general-purpose factual truth engine or a replacement for human approval.
 
 ## Judge walkthrough
 
 **[Open the public interactive judge workspace](https://cotext-judge.vercel.app/)** (no login or API key). Inspect recorded Meko decisions, download a linked audit, and test approval, scope and revocation in a **clearly labeled local simulation**. Public website has no private API or Meko credentials; the actual SDK and protected private lab execute Meko operations.
+
+### Focused correction workspace
+
+On the upgrade branch, open `/v2/` from the locally served judge site. It contains 32 authentic native recorded decision histories: four pre-fix calibration cases, 27 confirmed held-out cases, and one linked reconsideration under a later policy. One held-out request stayed unresolved and was never resubmitted. The existing public release remains separate until the new release is validated.
+
+- Watch the source, exact question, signed version hash, local model proposal and native audit lineage.
+- Change history: 27 older policy references were identified precisely; all 31 original rows remained unchanged after adding the linked reconsideration.
+- Compare actual results: 19/28 native strict agreement, 20/28 durable file; 27/27 paired dispositions identical. Both had zero false supported dispositions in the small frozen holdout. This is not proof of superior accuracy or adoption.
+- [Reproducible focused results and limits](docs/V2_RESULTS.md), [dataset protocol](docs/V2_DATASET.md), [native evidence export](experiments/v2/reconsider-native-audit-and-impact.json), [source/model/verification script](scripts/v2/verify-evidence.mjs). 
+
+The protected reviewer lab is deliberately isolated and accepts only authored synthetic scenarios. No public Meko write credentials; the public UI imports captured records and labels the local simulation.
 
 ## Run from source
 
@@ -12,6 +25,7 @@ Node 22+ (no Node dependencies required):
 
 ```sh
 npm test
+node scripts/v2/verify-evidence.mjs
 python3 -m http.server 8000 --directory judge
 ```
 

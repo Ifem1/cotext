@@ -22,3 +22,6 @@ The published viewer replays genuine private-datapack evidence and provides a cl
 
 ## Demo
 Final video link to be provided by the owner after review and upload.
+
+## Focused upgrade draft (not yet submitted)
+The new story is factual correction governance for AI-generated professional documents. The example is fictional: a model overstates savings, a correction is approved and shared, an audit identifies affected earlier decisions, and the newer confirmed amount is reconsidered without deleting the first decision. The 32 captured native histories (4 development + 27 holdout + 1 supplemental reconsideration) are inspectable; a separate 28-case strong durable-file benchmark matched all 27 paired outcomes. One unknown source was retained. No human pilot or model superiority is claimed. Use the actual verified release and revised demo links at submission, not prior draft artifacts.
