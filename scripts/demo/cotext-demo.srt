@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:03,690
+Imagine three AI annotation agents making the same mistake. A reviewer
+
+2
+00:00:03,690 --> 00:00:07,381
+corrects it once, but the next agent repeats it. Or worse,
+
+3
+00:00:07,381 --> 00:00:10,064
+the correction leaks into a completely unrelated project.
+
+4
+00:00:10,533 --> 00:00:14,050
+Cotext is a decision audit control room for annotation teams. It
+
+5
+00:00:14,050 --> 00:00:17,566
+uses Meko to share human approved guidance, version it, check its
+
+6
+00:00:17,566 --> 00:00:20,763
+scope, and recover the exact reasoning behind an agent’s decision.
+
+7
+00:00:21,233 --> 00:00:24,885
+The public workspace opens without an account. The decision viewer shows
+
+8
+00:00:24,885 --> 00:00:28,537
+genuine Meko records captured in our isolated test environment. The interactive
+
+9
+00:00:28,537 --> 00:00:31,192
+sandbox is clearly marked as a local simulation.
+
+10
+00:00:31,667 --> 00:00:35,263
+Here, a fresh agent checks whether an explicit statement of citizenship
+
+11
+00:00:35,263 --> 00:00:38,860
+matches a relation. Meko returns the current approved policy and its
+
+12
+00:00:38,860 --> 00:00:41,476
+version. The model applies that guidance, producing yes.
+
+13
+00:00:41,933 --> 00:00:45,285
+A second agent sees a birthplace instead of citizenship. The same
+
+14
+00:00:45,285 --> 00:00:48,636
+reviewed policy tells it not to infer nationality from birthplace. The
+
+15
+00:00:48,636 --> 00:00:51,987
+real local model answers no. No separate reviewer correction was needed.
+
+16
+00:00:52,467 --> 00:00:55,978
+The third case looks similar but belongs to another project. Cotext
+
+17
+00:00:55,978 --> 00:00:59,490
+withholds the guidance before inference. Meko’s context and the decision are
+
+18
+00:00:59,490 --> 00:01:03,001
+recorded, rather than silently passing an unrelated rule to the model.
+
+19
+00:01:03,467 --> 00:01:06,956
+The fourth case is in the right project, but pending naturalization
+
+20
+00:01:06,956 --> 00:01:10,445
+is an explicit exception. Again the system holds. Both unsafe handoffs
+
+21
+00:01:10,445 --> 00:01:13,934
+are stopped before a model call, and the audit is recoverable.
+
+22
+00:01:14,400 --> 00:01:17,974
+In the sandbox, a reviewer can approve guidance for a specific
+
+23
+00:01:17,974 --> 00:01:21,548
+project and relation. Try applying the rule to another agent. The
+
+24
+00:01:21,548 --> 00:01:24,147
+simulation demonstrates the guard without affecting historical evidence.
+
+25
+00:01:24,600 --> 00:01:28,251
+Now revoke it. The sandbox immediately withholds the old rule. In
+
+26
+00:01:28,251 --> 00:01:31,902
+our genuine native validation, all four revoked cases were withheld as
+
+27
+00:01:31,902 --> 00:01:34,889
+expected. The stored decision evidence remains available for audit.
+
+28
+00:01:35,367 --> 00:01:39,591
+Fourteen of fourteen native governance fixtures matched expectations, with zero unsafe
+
+29
+00:01:39,591 --> 00:01:43,816
+applications. A separate process recovered every checkpointed decision. Two simultaneous requests
+
+30
+00:01:43,816 --> 00:01:48,040
+with the same identifier produced one stored authorization and one native
+
+31
+00:01:48,040 --> 00:01:48,424
+trace.
+
+32
+00:01:48,900 --> 00:01:52,707
+In forty eight real model attempts, both Meko guided context and
+
+33
+00:01:52,707 --> 00:01:56,514
+a strong versioned rules file scored thirteen out of sixteen, with
+
+34
+00:01:56,514 --> 00:02:00,320
+zero false approvals. The advantage demonstrated here is governed handoff and
+
+35
+00:02:00,320 --> 00:02:03,435
+recoverable trace evidence, not higher accuracy than that baseline.
+
+36
+00:02:03,900 --> 00:02:07,854
+The evidence ledger and public source contain the reproducible integration and
+
+37
+00:02:07,854 --> 00:02:11,808
+test records. Cotext makes a correction reusable, reviewable, and safe to
+
+38
+00:02:11,808 --> 00:02:15,043
+withhold. Correct once. Carry it forward. Explain every decision.

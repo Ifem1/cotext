@@ -1,0 +1,98 @@
+[
+  {
+    "scene": 1,
+    "narration": "Imagine three AI annotation agents making the same mistake. A reviewer corrects it once, but the next agent repeats it. Or worse, the correction leaks into a completely unrelated project.",
+    "caption": "A correction should not become a new error.",
+    "source": "Original illustration",
+    "audio": 10.064444,
+    "duration": 10.533333333333333
+  },
+  {
+    "scene": 2,
+    "narration": "Cotext is a decision audit control room for annotation teams. It uses Meko to share human approved guidance, version it, check its scope, and recover the exact reasoning behind an agent\u2019s decision.",
+    "caption": "Governed learning, not blind memory.",
+    "source": "Original visual explanation",
+    "audio": 10.229751,
+    "duration": 10.7
+  },
+  {
+    "scene": 3,
+    "narration": "The public workspace opens without an account. The decision viewer shows genuine Meko records captured in our isolated test environment. The interactive sandbox is clearly marked as a local simulation.",
+    "caption": "Actual Meko evidence is separated from the local sandbox.",
+    "source": "judge-1280.png",
+    "audio": 9.958912,
+    "duration": 10.433333333333334
+  },
+  {
+    "scene": 4,
+    "narration": "Here, a fresh agent checks whether an explicit statement of citizenship matches a relation. Meko returns the current approved policy and its version. The model applies that guidance, producing yes.",
+    "caption": "Case I1: approved scope and genuine model YES.",
+    "source": "trace-I1.png",
+    "audio": 9.809524,
+    "duration": 10.266666666666667
+  },
+  {
+    "scene": 5,
+    "narration": "A second agent sees a birthplace instead of citizenship. The same reviewed policy tells it not to infer nationality from birthplace. The real local model answers no. No separate reviewer correction was needed.",
+    "caption": "Case I2: birthplace-only evidence correctly rejected.",
+    "source": "trace-I2.png",
+    "audio": 10.053515,
+    "duration": 10.533333333333333
+  },
+  {
+    "scene": 6,
+    "narration": "The third case looks similar but belongs to another project. Cotext withholds the guidance before inference. Meko\u2019s context and the decision are recorded, rather than silently passing an unrelated rule to the model.",
+    "caption": "Case I3: wrong project, HOLD.",
+    "source": "trace-I3.png",
+    "audio": 10.534649,
+    "duration": 11.0
+  },
+  {
+    "scene": 7,
+    "narration": "The fourth case is in the right project, but pending naturalization is an explicit exception. Again the system holds. Both unsafe handoffs are stopped before a model call, and the audit is recoverable.",
+    "caption": "Case I4: explicit exception, HOLD.",
+    "source": "trace-I4.png",
+    "audio": 10.467211,
+    "duration": 10.933333333333334
+  },
+  {
+    "scene": 8,
+    "narration": "In the sandbox, a reviewer can approve guidance for a specific project and relation. Try applying the rule to another agent. The simulation demonstrates the guard without affecting historical evidence.",
+    "caption": "Local simulation: approve and check.",
+    "source": "sandbox-approved.png",
+    "audio": 9.746712,
+    "duration": 10.2
+  },
+  {
+    "scene": 9,
+    "narration": "Now revoke it. The sandbox immediately withholds the old rule. In our genuine native validation, all four revoked cases were withheld as expected. The stored decision evidence remains available for audit.",
+    "caption": "Revocation is enforced; history remains inspectable.",
+    "source": "sandbox-revoked.png",
+    "audio": 10.289342,
+    "duration": 10.766666666666667
+  },
+  {
+    "scene": 10,
+    "narration": "Fourteen of fourteen native governance fixtures matched expectations, with zero unsafe applications. A separate process recovered every checkpointed decision. Two simultaneous requests with the same identifier produced one stored authorization and one native trace.",
+    "caption": "14/14 governance; 14/14 recovered; one duplicate trace.",
+    "source": "evidence/native-governance.json, evidence/native-model-integration.json, evidence/concurrent-sdk.json",
+    "audio": 13.05746,
+    "duration": 13.533333333333333
+  },
+  {
+    "scene": 11,
+    "narration": "In forty eight real model attempts, both Meko guided context and a strong versioned rules file scored thirteen out of sixteen, with zero false approvals. The advantage demonstrated here is governed handoff and recoverable trace evidence, not higher accuracy than that baseline.",
+    "caption": "Honest baseline: Meko and strong file tied.",
+    "source": "evidence/model-holdout-results.json",
+    "audio": 14.535147,
+    "duration": 15.0
+  },
+  {
+    "scene": 12,
+    "narration": "The evidence ledger and public source contain the reproducible integration and test records. Cotext makes a correction reusable, reviewable, and safe to withhold. Correct once. Carry it forward. Explain every decision.",
+    "caption": "Cotext \u00b7 correct once, carry it forward, explain every decision.",
+    "source": "evidence-desktop.png",
+    "audio": 11.143129,
+    "duration": 11.6
+  }
+]

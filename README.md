@@ -49,3 +49,7 @@ llama-server -m qwen2.5-1.5b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 7789 -
 [Validation methodology](docs/VALIDATION.md) · [Native model integration](evidence/native-model-integration.json) · [Public ledger](judge/evidence/ledger.json) · [Continuation](docs/CONTINUATION.md).
 
 All passages are synthetic test cases; no employer or customer data. Logical identities share one Meko account, not separate human access-control roles. The private lab must remain protected and must not expose unrestricted access to the Meko credential. Public viewer is not a live Meko session. MIT license.
+### Judge and submission materials
+- [Public judge workspace](https://cotext-judge.vercel.app/) — historical native evidence and local sandbox.
+- [Browser regression results](evidence/judge-browser-results.json) · [passing Chromium and unit CI](https://github.com/Ifem1/cotext/actions/runs/52268466859).
+- [Demo production notes](docs/DEMO.md) · [Submission draft](docs/SUBMISSION.md).

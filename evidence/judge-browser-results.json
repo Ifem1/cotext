@@ -1,0 +1,50 @@
+[
+  {
+    "viewport": 360,
+    "routes": 4,
+    "recorded_cases": 4,
+    "sandbox_paths": 6,
+    "download": "pass",
+    "keyboard": "pass",
+    "overflow": false,
+    "errors": [],
+    "failed_requests": [],
+    "remote_calls": false
+  },
+  {
+    "viewport": 390,
+    "routes": 4,
+    "recorded_cases": 4,
+    "sandbox_paths": 6,
+    "download": "pass",
+    "keyboard": "pass",
+    "overflow": false,
+    "errors": [],
+    "failed_requests": [],
+    "remote_calls": false
+  },
+  {
+    "viewport": 768,
+    "routes": 4,
+    "recorded_cases": 4,
+    "sandbox_paths": 6,
+    "download": "pass",
+    "keyboard": "pass",
+    "overflow": false,
+    "errors": [],
+    "failed_requests": [],
+    "remote_calls": false
+  },
+  {
+    "viewport": 1280,
+    "routes": 4,
+    "recorded_cases": 4,
+    "sandbox_paths": 6,
+    "download": "pass",
+    "keyboard": "pass",
+    "overflow": false,
+    "errors": [],
+    "failed_requests": [],
+    "remote_calls": false
+  }
+]
