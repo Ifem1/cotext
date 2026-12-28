@@ -1,0 +1,15 @@
+# Evaluation identity and audit recovery
+
+A context authorization answers whether reviewer-approved guidance may be used for a case. Its original trace and legacy request ID semantics remain unchanged. It is **not** a model decision. Different questions about the same source can reuse that authorization, but each invocation of `annotate` produces a distinct evaluation ID.
+
+The new SDK record includes the normalized target and question, exact normalized source passage, full safe-case input, original input hash, logical agent, policy identifier/version/artifact hash, configured model identifier/version, attempt UUID, whether the callback was attempted, actual bounded proposal, usage, resulting label and human-review status. The attempt identity is SHA-256 of the canonical input fields and attempt UUID. The separate auditor event's evaluation hash includes the entire record, including the outcome, case identifier and disposition. Oversized malformed proposals are withheld with their digest rather than persisted in full.
+
+The legacy source authorization remains intact. `recordResult` only accepts an unmodified result from its own SDK instance, rejects arbitrary caller labels, and confirms the source authorization again. For a declined, unavailable or superseded evaluation, HOLD is retained. The record never claims a model proposal is a human-reviewed decision.
+
+Use `onPrepared(reference)` to durably save the trace, evaluation ID and exact expected hash *before* the write. Repeated calls on the same SDK invocation share one audit attempt. If the event response is lost, or the process restarts, call `recoverResult(reference)`; it performs readback only, never inference or resubmission. A missing, conflicting, malformed or changed record remains unresolved. The original historical proposal remains inspectable after policy withdrawal, while the returned actionable label is HOLD. Do not reconstruct an expected digest from untrusted readback and call that independent verification.
+
+## Trust boundary
+
+The SDK uses a configurable callback, so its event attests to what that callback returned, not to a separately attested model execution, provider-signed receipt, or factual correctness. The model ID/version are configuration metadata and explicitly unverified; default identifiers say so. For local llama.cpp, supply the exact model ID and artifact/version in configuration. A callback attempt does not prove that the underlying inference server was reached (e.g. the adapter rejects unsupported relations before network I/O). The SDK alone is not an access-control boundary against someone with unrestricted Meko credentials. An immutable digest is tamper evidence when the expected reference is retained independently; it is not a signature or proof of human review. Synthetic source data only should be used in public demonstrations.
+
+The tests use an in-process adapter for identity, tamper, replay, withdrawal and lost-response recovery. Existing historical evidence retains its original format. Genuine live Meko readback of this new schema remains a separate verification gate.

@@ -1,7 +1,7 @@
 name: Cotext checks
 on:
   push:
-    branches: [main, audit/failure-recovery]
+    branches: [main, audit/failure-recovery, upgrade/correction-impact]
   workflow_dispatch:
 permissions:
   contents: read
