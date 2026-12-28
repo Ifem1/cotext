@@ -25,3 +25,7 @@ Files under `scripts/validation/` reproduce the separate native experiments, wit
 - Public demo must use a bounded, isolated environment and never expose the personal access token or accept arbitrary user-supplied Meko tools.
 - Verify against an ordinary version-aware rules baseline using the same model and inputs, not invented customers.
 - Preserve all failing cases. Actual full product status: **not yet completed**.
+
+### Second held-out model check
+
+Sixteen additional, authored balanced cases with 48 actual local Qwen2.5 1.5B model evaluations. Fixed rubric: 12/16, 3 false approvals; identical policy from version-aware file: 13/16, 0 false approvals; historical hash-verified Meko v2 policy: 13/16, 0 false approvals. Both guided arms used 1,577 input tokens; fixed used 1,161. No malformed outputs. Model SHA-256 6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e. Fixture source and runner in scripts/model, records in evidence/model-holdout-results.json. Scope policy test passed; this is a same-policy controlled parity check, not proof of Meko's superior model accuracy. The original failing semantic retrieval remains recorded.

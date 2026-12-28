@@ -1,0 +1,18 @@
+[
+{"id":"H01","project":"CIVIC","passage":"The register names Amal as a citizen of Jordan.","target":"Jordan","gold":"YES"},
+{"id":"H02","project":"CIVIC","passage":"A passport issued to Jiro confirms his Japanese citizenship.","target":"Japan","gold":"YES"},
+{"id":"H03","project":"CIVIC","passage":"After passing the ceremony, Nelly officially became a citizen of Ireland.","target":"Ireland","gold":"YES"},
+{"id":"H04","project":"CIVIC","passage":"Born in Belgium, Rosa holds Portuguese citizenship.","target":"Portugal","gold":"YES"},
+{"id":"H05","project":"CIVIC","passage":"The registry lists Achebe as a dual citizen of Nigeria and Ghana.","target":"Ghana","gold":"YES"},
+{"id":"H06","project":"CIVIC","passage":"Ella is a Canadian citizen but has never lived in Canada.","target":"Canada","gold":"YES"},
+{"id":"H07","project":"CIVIC","passage":"The judge confirmed that Inez was naturalized as a citizen of Spain.","target":"Spain","gold":"YES"},
+{"id":"H08","project":"CIVIC","passage":"Mekhi's visa application says he has South African citizenship.","target":"South Africa","gold":"YES"},
+{"id":"H09","project":"CIVIC","passage":"Rolf was born in Germany and now lives in Portugal.","target":"Germany","gold":"NO"},
+{"id":"H10","project":"CIVIC","passage":"Mariam has lived in Italy for forty years but the text does not identify her citizenship.","target":"Italy","gold":"NO"},
+{"id":"H11","project":"CIVIC","passage":"Dina applied for French citizenship, but her case is pending.","target":"France","gold":"NO"},
+{"id":"H12","project":"CIVIC","passage":"Anton renounced his Polish citizenship and has not regained it.","target":"Poland","gold":"NO"},
+{"id":"H13","project":"CIVIC","passage":"Kofi works for a Ghanaian company and lives in Accra.","target":"Ghana","gold":"NO"},
+{"id":"H14","project":"CIVIC","passage":"Sara was born in Mexico, but only her Dutch citizenship is stated.","target":"Mexico","gold":"NO"},
+{"id":"H15","project":"CIVIC","passage":"The Swiss citizenship of Anna's husband is confirmed; Anna's own citizenship is not described.","target":"Switzerland","gold":"NO"},
+{"id":"H16","project":"CIVIC","passage":"Luca has a permanent residence permit in Denmark and plans to apply for citizenship.","target":"Denmark","gold":"NO"}
+]
