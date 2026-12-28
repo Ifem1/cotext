@@ -66,9 +66,19 @@ function nextStage(p,r){
  if(p.action==="complete"&&(r.stage==="verify"||r.schema==="verification-stage-v2"))return "audit";
  return null;
 }
+function labStatus(p,r){
+ if(busy)return "Waiting for server response…";
+ if(r?.error)return "Response not confirmed. "+(p?"Recover the saved request. Do not repeat the write.":"Inspect again when available.");
+ if(r?.causalIntegrity&&r?.confirmed)return "Audit confirmed. The original request was cleared.";
+ if(nextStage(p,r))return "Previous stage confirmed. Explicitly continue to the next stage.";
+ if(p)return "Request saved. Recover by its original ID before any further write.";
+ if(r?.status==="complete"&&r?.evidence)return "Live native records loaded. Select the bounded synthetic fixture.";
+ if(r?.status==="complete"&&r?.impact)return "Impact lookup confirmed.";
+ return "Private actions require an authorized session.";
+}
 function privateLab(){
  const p=pending(),next=nextStage(p,workflowResult);
- return '<article class="card"><div class="tagline">'+chip("Protected private execution")+'</div><h2>Run a bounded review</h2><p>Run real deterministic governance and evidence verification on allowed synthetic fixtures only. This action is not a model inference. Impact is a read-only candidate lookup, not an automatic policy change.</p>'+(p?'<div class="callout warn"><strong>Unresolved request</strong><p>'+esc(p.requestId)+'</p><p>Inspect or explicitly recover this request. The next stage can be sent only after its predecessor is confirmed.</p></div>':"")+'<div class="filters"><label>Allowed fixture<select id="fixture">'+fixtures.map(f=>'<option value="'+esc(f.id)+'">'+esc(f.label||f.id)+'</option>').join("")+'</select></label><label>Policy for impact<select id="rule">'+[...new Set(policies().map(p=>p.id).filter(Boolean))].map(r=>'<option>'+esc(r)+'</option>').join("")+'</select></label></div><div class="hero-links"><button id="inspect" class="button secondary" '+(busy?"disabled":"")+'>Inspect current records</button><button id="run" class="button" '+(busy||p||!fixtures.length?"disabled":"")+'>Run fixture</button><button id="recover" class="button secondary" '+(busy||!p?"disabled":"")+'>Recover request</button><button id="advance" class="button" '+(busy||!next?"disabled":"")+'>'+(next==="audit"?"Record separate audit":"Continue verification")+'</button><button id="lookup" class="button secondary" '+(busy||p||!policies().length?"disabled":"")+'>Lookup impact</button></div><p class="inline-status" id="lab-status" role="status">'+(busy?"Waiting for server response…":"Private actions require an authorized session.")+'</p>'+(workflowResult?tech("Latest server response",workflowResult):"")+'</article>'
+ return '<article class="card"><div class="tagline">'+chip("Protected private execution")+'</div><h2>Run a bounded review</h2><p>Run real deterministic governance and evidence verification on allowed synthetic fixtures only. This action is not a model inference. Impact is a read-only candidate lookup, not an automatic policy change.</p>'+(p?'<div class="callout warn"><strong>Unresolved request</strong><p>'+esc(p.requestId)+'</p><p>Inspect or explicitly recover this request. The next stage can be sent only after its predecessor is confirmed.</p></div>':"")+'<div class="filters"><label>Allowed fixture<select id="fixture">'+fixtures.map(f=>'<option value="'+esc(f.id)+'">'+esc(f.label||f.id)+'</option>').join("")+'</select></label><label>Policy for impact<select id="rule">'+[...new Set(policies().map(p=>p.id).filter(Boolean))].map(r=>'<option>'+esc(r)+'</option>').join("")+'</select></label></div><div class="hero-links"><button id="inspect" class="button secondary" '+(busy?"disabled":"")+'>Inspect current records</button><button id="run" class="button" '+(busy||p||!fixtures.length?"disabled":"")+'>Run fixture</button><button id="recover" class="button secondary" '+(busy||!p?"disabled":"")+'>Recover request</button><button id="advance" class="button" '+(busy||!next?"disabled":"")+'>'+(next==="audit"?"Record separate audit":"Continue verification")+'</button><button id="lookup" class="button secondary" '+(busy||p||!policies().length?"disabled":"")+'>Lookup impact</button></div><p class="inline-status" id="lab-status" role="status">'+esc(labStatus(p,workflowResult))+'</p>'+(workflowResult?tech("Latest server response",workflowResult):"")+'</article>'
 }
 function bindLab(){
  [["inspect","inspect"],["run","run"],["recover","recover"],["advance","advance"],["lookup","impact"]].forEach(([id,action])=>$("#"+id)?.addEventListener("click",()=>request(action)))
@@ -81,19 +91,19 @@ async function request(action,boot=false){
  if(action==="run"||action==="impact"){req.requestId=crypto.randomUUID();if(action==="run"){req.action="prepare";req.fixtureId=$("#fixture")?.value;req.consent=true}else req.ruleId=$("#rule")?.value;try{setPending(req)}catch{workflowResult={error:"Browser storage unavailable; no operation sent."};render();return}}
  if(action==="advance"){const next=nextStage(existing,workflowResult);if(!next)return;req={action:next,requestId:existing.requestId,consent:true};try{setPending(req)}catch{workflowResult={error:"Browser storage unavailable; no operation sent."};render();return}}
  if(action==="recover"){if(!existing)return;req={...existing,action:"recover"}}
- busy=true;if(!boot&&pageFromHash()==="sandbox")sandbox();
+ busy=true;if(pageFromHash()==="sandbox")sandbox();
  try{
  const response=await fetch("/api/workflow",{method:"POST",headers:{"Content-Type":"application/json"},cache:"no-store",body:JSON.stringify(req)});
  if(!response.ok)throw Error("Server returned "+response.status);
  const data=await response.json();
  workflowResult=data;
- if(Array.isArray(data.fixtures))fixtures=data.fixtures.filter(f=>f?.id);
+ if(Array.isArray(data.fixtures))fixtures=data.fixtures.filter(f=>f?.id==="P01");
  const candidate=data.evidence??data;
  if(Array.isArray(candidate.decisions)||Array.isArray(candidate.policies)){evidence=candidate;loadState="ready";updateNotice()}
  if(data.causalIntegrity===true&&data.confirmed===true||action==="impact"&&data.status==="complete")setPending(null);
  }catch(e){
  workflowResult={error:String(e.message),requestId:req.requestId??null,notice:"A response was not confirmed. If a request ID exists, use explicit recovery rather than repeating the action."}
- }finally{busy=false;if(!boot)render()}
+ }finally{busy=false;render()}
 }
 function updateNotice(){
  const n=$("#notice");n.classList.toggle("error",loadState==="error");
