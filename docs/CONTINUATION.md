@@ -25,3 +25,4 @@ Public static judge link created (separate Hobby project with no credentials, pu
 A real concurrent native duplicate test passed: 2 submissions, 1 native trace, 1 stored authorization message, both confirmed. Public judge canonical alias https://cotext-judge.vercel.app/; final redeployment pending small audit-label and evidence changes.
 
 Latest public exact deployment dpl_86jBr1kgNPRbCwVeE1RRhJ6DZcrQ (https://cotext-judge.vercel.app/); private SDK preview dpl_Fkfb2sX6yyGfXzw2oQavWkvTVWXL. Before submission, verify both final deployments, all 24 unit checks and mobile CI, finalize registration and demo. Public static deploy source limited to judge/ files; no live API there.
+CI first unit job passed; browser job environment installed successfully and initial mobile run failed at immediate visibility assertion after navigation (hashchange timing). Replaced immediate assertions with bounded visibility waits, rerun; no result claimed until green.

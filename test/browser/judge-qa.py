@@ -15,10 +15,11 @@ with sync_playwright() as p:
   assert response.status==200; assert page.get_by_role("heading",name="Correct once. Carry it forward.").is_visible()
   for nav,name in [("start","Start here"),("trace","Explain a decision"),("sandbox","Try policy changes"),("evidence","Evidence ledger")]:
    page.locator("nav [data-page='"+nav+"']").click()
-   assert page.locator("#"+nav).is_visible()
+   page.locator("#"+nav).wait_for(state="visible",timeout=5000)
    overflow=page.evaluate("document.documentElement.scrollWidth>innerWidth+1")
    assert not overflow,(width,nav,"horizontal overflow")
   page.locator("nav [data-page='trace']").click()
+  page.locator("#trace").wait_for(state="visible")
   page.locator("#caseButtons button").first.wait_for()
   assert page.locator("#caseButtons button").count()==4
   decisions=[]
@@ -31,6 +32,7 @@ with sync_playwright() as p:
    page.locator("#downloadTrace").click()
   assert dl.value.suggested_filename=="cotext-audit-I4.json"
   page.locator("nav [data-page='sandbox']").click()
+  page.locator("#sandbox").wait_for(state="visible")
   page.locator("#simApprove").click();page.locator("#simRun").click();assert "USE GUIDANCE" in page.locator("#simResult").inner_text()
   page.locator("#simCaseProject").select_option("ARCHIVE");page.locator("#simRun").click();assert "Different project" in page.locator("#simResult").inner_text()
   page.locator("#simCaseProject").select_option("CIVIC");page.locator("#simCategory").select_option("pending-naturalization");page.locator("#simRun").click();assert "explicit exception" in page.locator("#simResult").inner_text()
@@ -40,10 +42,10 @@ with sync_playwright() as p:
   assert not errors,errors
   assert not failed,failed
   assert all(r.startswith(url) for r in requests),requests
-  page.locator("nav [data-page='start']").click();page.screenshot(path=f"qa-results/screens/judge-{width}.png",full_page=True)
+  page.locator("nav [data-page='start']").click();page.locator("#start").wait_for(state="visible");page.screenshot(path=f"qa-results/screens/judge-{width}.png",full_page=True)
   if width==1280:
-   page.locator("nav [data-page='trace']").click();page.screenshot(path="qa-results/screens/trace-desktop.png",full_page=True)
-  page.locator("nav [data-page='trace']").focus();page.keyboard.press("Enter");assert page.locator("#trace").is_visible()
+   page.locator("nav [data-page='trace']").click();page.locator("#trace").wait_for(state="visible");page.screenshot(path="qa-results/screens/trace-desktop.png",full_page=True)
+  page.locator("nav [data-page='trace']").focus();page.keyboard.press("Enter");page.locator("#trace").wait_for(state="visible")
   results.append({"viewport":width,"routes":4,"recorded_cases":4,"sandbox_paths":6,"download":"pass","keyboard":"pass","overflow":False,"errors":errors,"failed_requests":failed,"remote_calls":False})
   context.close()
  browser.close()
