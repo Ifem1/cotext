@@ -240,5 +240,38 @@
     "artifactIntegrity": true,
     "nativeTraces": 12,
     "agents": 3
+  },
+  "hostedBrowser": {
+    "date": "2026-12-28",
+    "previewOnly": true,
+    "approvedVersion": 1,
+    "approvalArtifact": "6838c25368052c106fce6a3645e447ee553dd38a90148e3acb0bf319970cfcb3",
+    "revokedVersion": 2,
+    "revocationArtifact": "7d5840fe4732beba88fa86eb356df6221c9838b11d07341fb466ea186123840f",
+    "checks": [
+      {
+        "case": "Relevant",
+        "expected": "USE_GUIDANCE",
+        "observed": "USE_GUIDANCE",
+        "trace": "7fcbfe9d2a4edbcd252b76d9b2e989b2",
+        "reconciled": true
+      },
+      {
+        "case": "Explicit exception",
+        "expected": "HOLD",
+        "observed": "HOLD",
+        "trace": "1ed00a9fe5140ef4e91881096f5ecb3a",
+        "reconciled": true
+      },
+      {
+        "case": "Revoked version",
+        "expected": "HOLD",
+        "observed": "HOLD",
+        "trace": "b8cbadd4be97687e88a2c2a6d0a9d170",
+        "reconciled": true
+      }
+    ],
+    "refreshRestoredOriginal": true,
+    "limitations": "Provider readback was delayed; three case results initially unresolved then reconciled without resubmitting. First unrepaired request returned 502 but independently found its native trace. Live cross-project, actual physical devices, public judge path remain outstanding."
   }
 }
